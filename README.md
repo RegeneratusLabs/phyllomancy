@@ -160,7 +160,8 @@ ones, their licences, and exactly how each count was verified.
   Phyllomancy is pending.
 - No packaging (`pyproject.toml`), because the checkout-relative root resolution above
   would need reworking first.
-- `tests/` is empty. The KB validator (`leafdx.cli check`) is the only automated check.
+- `tests/` holds only a README. The KB validator (`leafdx.cli check`) is the only
+  automated check.
 - 40 evaluation images is a small sample; the per-class numbers in
   `eval/zeroshot_results.json` are two images per class.
 
@@ -169,10 +170,14 @@ ones, their licences, and exactly how each count was verified.
 Code Apache-2.0. Model weights Apache-2.0 (openbmb). Dataset licences vary — per-dataset,
 verified in `docs/DATASETS.md`; check before redistributing anything derived from them.
 
-The demo photographs in `web/samples/` are PlantVillage images, served as **CC0-1.0** via
-the `geraldmc/plantvillage-full` mirror. Provenance is recorded with SHA-1 evidence in
-[`web/samples/README.md`](web/samples/README.md): both files hash onto records already in
-the training manifest, so this is a checked claim rather than a remembered one.
+The demo photographs in `web/samples/` are PlantVillage images, served via the
+`geraldmc/plantvillage-full` mirror, which tags itself CC0-1.0. Provenance is recorded with
+SHA-1 evidence in [`web/samples/README.md`](web/samples/README.md): both files hash onto
+records already in the training manifest, so this is a checked claim rather than a
+remembered one. The images sit **outside** this repository's Apache-2.0 grant — that
+mirror's tag disagrees with the CC-BY-SA-3.0 the same corpus carries under another mirror,
+and that note records the residual risk plus how to drop the images if you need a purely
+Apache-2.0 repository.
 
 No synthetic pesticide advice, and no home remedy presented as a cure. Regulatory
 statements are US-centric (USDA National Organic Program) with the explicit warning that

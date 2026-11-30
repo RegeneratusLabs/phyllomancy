@@ -68,17 +68,15 @@ def cmd_check(args: argparse.Namespace) -> int:
                 bad.append((c.id, tag))
         if c.type not in kb.TYPES:
             bad.append((c.id, f"type:{c.type}"))
+    for crop in kb.SHORTLIST:
+        for missing in (i for i in kb.SHORTLIST[crop] if i not in conds):
+            bad.append((crop, f"shortlist:{missing}"))
     if bad:
-        print("unknown tags/types:")
+        print("problems:")
         for row in bad:
             print("  ", row)
     else:
-        print("all tags and types valid")
-    for crop in kb.SHORTLIST:
-        names = kb.shortlist_for(crop)
-        missing = [i for i in kb.SHORTLIST[crop] if i not in conds]
-        if missing:
-            print(f"{crop}: missing shortlist ids {missing}")
+        print("all tags, types and shortlists valid")
     print("model:", "present" if (Path(__file__).resolve().parents[2] / "models/minicpm-v-4.7-1b/MiniCPM-V-4_7-1B-Q4_K_M.gguf").exists() else "missing")
     return 0 if not bad else 1
 
