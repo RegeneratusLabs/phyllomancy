@@ -2,7 +2,7 @@
 """Build the fine-tuning corpus from the manifest and the condition cards.
 
 The target is the same constrained observation JSON the runtime asks for. The
-prompt is byte-identical to `leafdx.vision._prompt`, so training and inference
+prompt is byte-identical to `phyllomancy.vision._prompt`, so training and inference
 cannot drift apart silently.
 """
 
@@ -14,9 +14,9 @@ import random
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from leafdx import kb
-from leafdx.taxonomy import TAGS, normalize_crop
-from leafdx.vision import _prompt
+from phyllomancy import kb
+from phyllomancy.taxonomy import TAGS, normalize_crop
+from phyllomancy.vision import _prompt
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "processed" / "manifest.jsonl"

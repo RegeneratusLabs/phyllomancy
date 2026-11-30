@@ -13,8 +13,8 @@ import random
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from leafdx import kb
-from leafdx.vision import VisionClient
+from phyllomancy import kb
+from phyllomancy.vision import VisionClient
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "data" / "processed" / "manifest.jsonl"

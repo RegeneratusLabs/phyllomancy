@@ -29,7 +29,7 @@ def cmd_analyze(args: argparse.Namespace) -> int:
         url = find_running([args.port]) if args.port else find_running()
         if not url:
             if args.no_start:
-                print("No local model server found. Start one with: leafdx serve", file=sys.stderr)
+                print("No local model server found. Start one with: phyllomancy serve", file=sys.stderr)
                 return 2
             handle = ensure_server(ctx=args.ctx, image_max_tokens=args.image_tokens)
             url = handle.url
@@ -88,7 +88,7 @@ def cmd_serve(args: argparse.Namespace) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    p = argparse.ArgumentParser(prog="leafdx", description="Local, offline leaf pest & disease diagnosis")
+    p = argparse.ArgumentParser(prog="phyllomancy", description="Local, offline leaf pest & disease diagnosis")
     sub = p.add_subparsers(dest="cmd", required=True)
 
     a = sub.add_parser("analyze", help="analyse one leaf photo")

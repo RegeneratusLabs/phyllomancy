@@ -41,7 +41,7 @@ suggests, so the gap is recorded here rather than papered over:
 Nothing inside this repository can settle that; it needs the PlantVillage authors' own
 statement. Treat the images as carrying PlantVillage's terms. **If you need a repository
 that is cleanly Apache-2.0-only, delete the seven JPEGs** (`web/samples/*.jpg` and the five
-copies in `data/cases/`): nothing depends on them, and `leafdx.cli analyze` works on any
+copies in `data/cases/`): nothing depends on them, and `phyllomancy.cli analyze` works on any
 leaf photo you supply.
 
 PlantVillage is a separate scholarly resource; cite the original dataset if you use these

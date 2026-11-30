@@ -67,7 +67,7 @@ it should not be used to make a spraying decision.
 ## Layout
 
 ```
-src/leafdx/          the engine
+src/phyllomancy/     the engine
   vision.py            llama.cpp lifecycle, constrained JSON schema, repair pass
   kb.py                condition cards, evidence weighting, differential scoring
   service.py           image gate + orchestration, shared by CLI and web
@@ -121,17 +121,17 @@ Then, from the repository root:
 export PYTHONPATH=src
 
 # validate the knowledge base: tag vocabulary, types, per-crop shortlists
-python -m leafdx.cli check
+python -m phyllomancy.cli check
 
 # what the engine can actually tell you about a crop
-python -m leafdx.cli conditions --crop tomato
+python -m phyllomancy.cli conditions --crop tomato
 
 # one photo, with or without the model in the loop
-python -m leafdx.cli analyze web/samples/tomato_late_blight.jpg --crop tomato --age old
-python -m leafdx.cli analyze web/samples/tomato_late_blight.jpg --no-model --pattern interveinal
+python -m phyllomancy.cli analyze web/samples/tomato_late_blight.jpg --crop tomato --age old
+python -m phyllomancy.cli analyze web/samples/tomato_late_blight.jpg --no-model --pattern interveinal
 
 # the local web app
-python -m leafdx.cli serve --open
+python -m phyllomancy.cli serve --open
 ```
 
 `PYTHONPATH=src` rather than `pip install` is intentional: the engine resolves `web/`,
@@ -149,18 +149,16 @@ python scripts/ingest.py          # datasets -> content-addressed images + manif
 python training/build_sft.py      # manifest + condition cards -> train/val JSONL
 ```
 
-`build_sft.py` reuses `leafdx.vision._prompt` verbatim, so the training prompt and the
+`build_sft.py` reuses `phyllomancy.vision._prompt` verbatim, so the training prompt and the
 inference prompt cannot drift apart silently. SFT data is ignored by git — it is derived,
 and the raw datasets have to be fetched first anyway. See `docs/DATASETS.md` for which
 ones, their licences, and exactly how each count was verified.
 
 ## Known gaps
 
-- The package is still named `leafdx` and the web UI is branded "Leafwise"; the rename to
-  Phyllomancy is pending.
 - No packaging (`pyproject.toml`), because the checkout-relative root resolution above
   would need reworking first.
-- `tests/` holds only a README. The KB validator (`leafdx.cli check`) is the only
+- `tests/` holds only a README. The KB validator (`phyllomancy.cli check`) is the only
   automated check.
 - 40 evaluation images is a small sample; the per-class numbers in
   `eval/zeroshot_results.json` are two images per class.

@@ -290,7 +290,7 @@
       const blob = new Blob([p.markdown || ""], { type: "text/markdown;charset=utf-8" });
       const a = document.createElement("a");
       a.href = URL.createObjectURL(blob);
-      a.download = `leafwise-${(p.crop || "leaf")}-${(top.id || "report")}.md`;
+      a.download = `phyllomancy-${(p.crop || "leaf")}-${(top.id || "report")}.md`;
       a.click();
       URL.revokeObjectURL(a.href);
     });

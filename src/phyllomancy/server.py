@@ -40,7 +40,7 @@ def _json(handler: BaseHTTPRequestHandler, obj, status: int = 200) -> None:
 
 
 class Handler(BaseHTTPRequestHandler):
-    server_version = "Leafwise/0.1"
+    server_version = "Phyllomancy/0.1"
 
     def log_message(self, fmt, *args):  # quieter than the default
         pass
@@ -165,7 +165,7 @@ def run(host: str = "127.0.0.1", port: int = 8000, no_model: bool = False, open_
     SERVICE = Service(client)
     httpd = ThreadingHTTPServer((host, port), Handler)
     url = f"http://{host}:{port}"
-    print(f"\nLeafwise running at {url}")
+    print(f"\nPhyllomancy running at {url}")
     print("Press Ctrl+C to stop.\n")
     if open_browser:
         threading.Timer(0.6, lambda: webbrowser.open(url)).start()
