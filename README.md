@@ -85,7 +85,7 @@ docs/                DATASETS.md, RESEARCH_MINERAL_PESTS.md
 scripts/ingest.py    normalise open datasets into one content-addressed manifest
 training/build_sft.py  build the SFT corpus from that manifest
 eval/                zero-shot evaluation results
-tests/               reserved
+tests/               reserved (see tests/README.md for what the validator covers)
 ```
 
 `docs/RESEARCH_MINERAL_PESTS.md` is the part worth reading even if you never run the
@@ -168,6 +168,11 @@ ones, their licences, and exactly how each count was verified.
 
 Code Apache-2.0. Model weights Apache-2.0 (openbmb). Dataset licences vary — per-dataset,
 verified in `docs/DATASETS.md`; check before redistributing anything derived from them.
+
+The demo photographs in `web/samples/` are PlantVillage images, served as **CC0-1.0** via
+the `geraldmc/plantvillage-full` mirror. Provenance is recorded with SHA-1 evidence in
+[`web/samples/README.md`](web/samples/README.md): both files hash onto records already in
+the training manifest, so this is a checked claim rather than a remembered one.
 
 No synthetic pesticide advice, and no home remedy presented as a cure. Regulatory
 statements are US-centric (USDA National Organic Program) with the explicit warning that
