@@ -1,0 +1,49 @@
+{
+  "id": "peach_bacterial_spot",
+  "name": "Peach bacterial spot",
+  "sci": "Xanthomonas arboricola pv. pruni",
+  "type": "bacterial",
+  "crops": [
+    "peach"
+  ],
+  "summary": "Small dark angular spots that drop out leaving shot-holes; fruit develops pitted spots.",
+  "tags": {
+    "necrotic_spots": 4,
+    "holes": 4,
+    "dark_spots": 3,
+    "fruit_damage": 2,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "peach_leaf_curl",
+    "anthracnose",
+    "calcium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium and K support tissue integrity; they do not control bacterial spot.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Angular spots that fall out, leaving shot-holes.",
+    "Fruit pitting; warm wet spring."
+  ],
+  "actions": [
+    "Choose resistant varieties; prune for airflow.",
+    "Copper at dormant/early season where permitted; avoid overhead irrigation.",
+    "Remove infected twigs and debris."
+  ],
+  "avoid": [
+    "Overhead irrigation.",
+    "Excess N."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/peach/bacterial-spot/"
+  ]
+}

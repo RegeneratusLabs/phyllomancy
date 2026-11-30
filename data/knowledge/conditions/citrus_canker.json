@@ -1,0 +1,44 @@
+{
+  "id": "citrus_canker",
+  "name": "Citrus canker",
+  "sci": "Xanthomonas citri",
+  "type": "bacterial",
+  "crops": [
+    "citrus"
+  ],
+  "summary": "Raised corky lesions with water-soaked margins and yellow halos on leaves and fruit; highly contagious and regulated.",
+  "tags": {
+    "necrotic_spots": 4,
+    "yellow_halo": 4,
+    "water_soaked": 2,
+    "fruit_damage": 3,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3
+  },
+  "confused_with": [
+    "citrus_greasy_spot",
+    "citrus_hlb",
+    "anthracnose"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Raised corky lesions with a yellow halo; leaf and fruit drop.",
+    "Lab confirmation is required; it is a regulated disease."
+  ],
+  "actions": [
+    "Report suspected canker to the state agriculture authority.",
+    "Do not move plant material or equipment off the property.",
+    "Copper is used in management programmes but does not cure; follow local rules.",
+    "Sanitise tools, boots and equipment."
+  ],
+  "avoid": [
+    "Moving citrus material between regions.",
+    "Assuming a photo diagnosis is enough for a regulated disease."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/citrus/citrus-canker/"
+  ]
+}

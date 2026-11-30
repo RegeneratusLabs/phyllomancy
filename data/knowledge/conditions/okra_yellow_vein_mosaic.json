@@ -1,0 +1,48 @@
+{
+  "id": "okra_yellow_vein_mosaic",
+  "name": "Okra yellow vein mosaic",
+  "sci": "Okra yellow vein mosaic virus",
+  "type": "viral",
+  "crops": [
+    "okra"
+  ],
+  "summary": "Yellow vein netting and mottling, leaf distortion and stunting; whitefly-vectored begomovirus.",
+  "tags": {
+    "mosaic": 4,
+    "curl_distortion": 3,
+    "stunting": 3,
+    "uniform_chlorosis": 2,
+    "blotchy_mottle": 2
+  },
+  "context": {
+    "warm_dry": 1
+  },
+  "confused_with": [
+    "nutrient_deficiency",
+    "thrips",
+    "spider_mites"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "High N supports whitefly but does not cause the virus.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Yellow vein netting; whiteflies present; stunting.",
+    "No response to fertilizer."
+  ],
+  "actions": [
+    "Remove infected plants; use tolerant varieties.",
+    "Manage whitefly with mesh, traps, oils/soaps and predator conservation.",
+    "Weed host removal; avoid overlapping crops."
+  ],
+  "avoid": [
+    "Keeping infected plants.",
+    "Saving seed."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/okra/"
+  ]
+}

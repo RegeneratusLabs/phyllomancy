@@ -1,0 +1,58 @@
+{
+  "id": "waterlogging",
+  "name": "Waterlogging / hypoxia",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Wilting, yellowing and root death in saturated soil; leaves may look like drought or root rot.",
+  "tags": {
+    "wilting": 4,
+    "uniform_chlorosis": 3,
+    "stunting": 3,
+    "old_leaves_first": 2,
+    "soft_rot": 1
+  },
+  "context": {
+    "waterlogged": 5,
+    "compacted": 4,
+    "clay": 3
+  },
+  "confused_with": [
+    "drought",
+    "root_rot",
+    "nitrogen_deficiency",
+    "salt_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Waterlogging kills roots and blocks N uptake; adding N before drainage is wasted.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Fe",
+      "relation": "Waterlogging induces Fe deficiency-like chlorosis and Mn toxicity.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Saturated soil, wilting in the afternoon, yellow lower leaves.",
+    "Dig a hole: free water or a grey/black root zone."
+  ],
+  "actions": [
+    "Improve surface and subsurface drainage; raised beds.",
+    "Deep-rooted cover crops and reduced traffic.",
+    "Do not apply N until roots are working again.",
+    "Foliar seaweed/compost extract may help the plant through the stress (limited evidence)."
+  ],
+  "avoid": [
+    "Working or driving on wet soil.",
+    "Adding fertilizer to waterlogged ground.",
+    "Assuming wilting means drought."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

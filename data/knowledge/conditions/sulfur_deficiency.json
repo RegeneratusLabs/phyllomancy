@@ -1,0 +1,49 @@
+{
+  "id": "sulfur_deficiency",
+  "name": "Sulfur deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Uniform pale yellowing of young leaves, similar to N but starting at the top; often on low-organic-matter or sandy soil.",
+  "tags": {
+    "uniform_chlorosis": 4,
+    "young_leaves_first": 5,
+    "stunting": 2,
+    "bilateral_symmetry": 3
+  },
+  "context": {
+    "low_om": 3,
+    "sandy": 2
+  },
+  "confused_with": [
+    "nitrogen_deficiency",
+    "iron_deficiency",
+    "manganese_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "S",
+      "relation": "Deficiency pales young leaves evenly; N deficiency starts old.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Young leaves pale, old leaves greener — the reverse of N.",
+    "Soil sulfate-S low; leaf S test if available."
+  ],
+  "actions": [
+    "Gypsum or elemental S on low-OM soils; compost/manure supply S.",
+    "Elemental S also acidifies — check pH before using.",
+    "Do not confuse with N; adding N will not fix S."
+  ],
+  "avoid": [
+    "Adding N for a sulfur problem.",
+    "Elemental S on already-acid soil without accounting for pH."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "S"
+}

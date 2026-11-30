@@ -1,0 +1,53 @@
+{
+  "id": "drought",
+  "name": "Drought / heat stress",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Wilting, leaf rolling, marginal scorch and early leaf drop; often patchy or edge-biased.",
+  "tags": {
+    "wilting": 4,
+    "leaf_roll": 3,
+    "marginal_necrosis": 3,
+    "premature_drop": 2,
+    "stunting": 2,
+    "sunscald": 1
+  },
+  "context": {
+    "drought": 5,
+    "warm_dry": 4,
+    "sandy": 2
+  },
+  "confused_with": [
+    "waterlogging",
+    "root_rot",
+    "potassium_deficiency",
+    "salt_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Drought and K deficiency both cause marginal scorch; drought is a water problem first.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Soil dry at depth; wilting recovers overnight at first, then not.",
+    "Hot dry weather and no irrigation."
+  ],
+  "actions": [
+    "Irrigate deeply and mulch; water in the morning.",
+    "Reduce leaf area only if the plant is collapsing; do not over-defoliate.",
+    "Shade cloth for sensitive crops.",
+    "Check EC and drainage before adding fertilizer."
+  ],
+  "avoid": [
+    "Light, frequent sprinkling that wets only the surface.",
+    "Over-defoliating to 'save water'."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

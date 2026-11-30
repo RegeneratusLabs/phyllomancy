@@ -1,0 +1,54 @@
+{
+  "id": "sheath_blight",
+  "name": "Rice sheath blight",
+  "sci": "Rhizoctonia solani",
+  "type": "fungal",
+  "crops": [
+    "rice"
+  ],
+  "summary": "Oval greenish-grey banded lesions on leaf sheaths near the water line, spreading upward; lodging.",
+  "tags": {
+    "necrotic_spots": 3,
+    "water_soaked": 2,
+    "marginal_necrosis": 2,
+    "wilting": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 4,
+    "high_n": 3,
+    "dense_canopy": 3
+  },
+  "confused_with": [
+    "rice_blast",
+    "bacterial_leaf_blight",
+    "stem_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N increases sheath blight severity.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Si",
+      "relation": "Silicon reduces sheath blight in some trials.",
+      "grade": "L-M"
+    }
+  ],
+  "confirm": [
+    "Lesions on the sheath near the water line, banded",
+    "Sclerotia may be visible"
+  ],
+  "actions": [
+    "Reduce plant density and N; manage water.",
+    "Rotate and remove stubble.",
+    "Silicon where available."
+  ],
+  "avoid": [
+    "Excess N and dense stands."
+  ],
+  "sources": [
+    "https://www.lsuagcenter.com/topics/crops/rice/diseases"
+  ]
+}

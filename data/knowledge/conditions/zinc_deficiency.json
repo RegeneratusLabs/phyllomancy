@@ -1,0 +1,51 @@
+{
+  "id": "zinc_deficiency",
+  "name": "Zinc deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Small narrow leaves, short internodes and interveinal mottling on new growth; high pH and high P reduce uptake.",
+  "tags": {
+    "interveinal_chlorosis": 3,
+    "young_leaves_first": 4,
+    "stunting": 4,
+    "curl_distortion": 2,
+    "necrotic_spots": 1
+  },
+  "context": {
+    "high_ph": 4,
+    "low_om": 2
+  },
+  "confused_with": [
+    "iron_deficiency",
+    "herbicide_drift",
+    "virus_mosaic",
+    "calcium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Zn",
+      "relation": "High pH and high P reduce Zn availability; deficiency distorts new growth.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Small, narrow, mottled new leaves; short internodes.",
+    "Soil/leaf Zn low; pH high or P history high."
+  ],
+  "actions": [
+    "Correct pH and avoid excess P.",
+    "Foliar Zn for confirmed deficiency; soil Zn where appropriate.",
+    "Do not guess — Zn toxicity is possible."
+  ],
+  "avoid": [
+    "High-P fertilization.",
+    "Herbicide drift misdiagnosed as Zn deficiency."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "Zn"
+}

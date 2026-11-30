@@ -1,0 +1,57 @@
+{
+  "id": "lettuce_tipburn",
+  "name": "Lettuce tipburn",
+  "sci": "physiological calcium delivery",
+  "type": "abiotic",
+  "crops": [
+    "lettuce",
+    "brassica"
+  ],
+  "summary": "Brown necrotic margins on the inner, youngest head leaves. A calcium delivery problem, not usually a soil calcium shortage.",
+  "tags": {
+    "marginal_necrosis": 5,
+    "young_leaves_first": 4,
+    "bilateral_symmetry": 3,
+    "curl_distortion": 1
+  },
+  "context": {
+    "high_n": 2,
+    "humid": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "calcium_deficiency",
+    "downy_mildew",
+    "salt_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium is immobile; rapid growth with low transpiration starves the inner leaf margins even when soil Ca is adequate.",
+      "grade": "S"
+    },
+    {
+      "nutrient": "N",
+      "relation": "High N drives rapid growth and increases tipburn.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Inner, youngest leaves affected; outer leaves fine",
+    "Soil Ca is usually adequate; check irrigation and humidity"
+  ],
+  "actions": [
+    "Choose tipburn-tolerant varieties.",
+    "Steady irrigation and mulch; avoid wet-dry swings.",
+    "Reduce excess N; increase airflow and light.",
+    "Foliar calcium is weakly effective — fix water and growth rate first.",
+    "Harvest on time."
+  ],
+  "avoid": [
+    "Adding gypsum or calcium sprays as a reflex.",
+    "Letting the bed dry out between irrigations."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/lettuce/tipburn/"
+  ]
+}

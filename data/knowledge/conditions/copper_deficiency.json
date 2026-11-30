@@ -1,0 +1,54 @@
+{
+  "id": "copper_deficiency",
+  "name": "Copper deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Distorted young leaves, dieback of shoot tips, pale or blue-green foliage; most common on high-organic-matter or sandy soil.",
+  "tags": {
+    "curl_distortion": 3,
+    "young_leaves_first": 3,
+    "dieback": 3,
+    "uniform_chlorosis": 2,
+    "stunting": 2
+  },
+  "context": {
+    "low_om": 1,
+    "high_ph": 2,
+    "sandy": 2
+  },
+  "confused_with": [
+    "boron_deficiency",
+    "zinc_deficiency",
+    "herbicide_drift",
+    "fire_blight"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Cu",
+      "relation": "Deficiency distorts new growth; copper accumulates in soil and harms biology, so only correct a documented deficiency.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Distorted young leaves and tip dieback; soil/leaf Cu low.",
+    "Do not confuse with herbicide damage."
+  ],
+  "actions": [
+    "Test first. Correct only a documented deficiency.",
+    "Use the smallest effective amount; avoid repeated copper.",
+    "Improve organic matter and pH where appropriate.",
+    "Track soil copper over time."
+  ],
+  "avoid": [
+    "Routine copper sprays.",
+    "Guessing a rate.",
+    "Ignoring soil accumulation."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "Cu"
+}

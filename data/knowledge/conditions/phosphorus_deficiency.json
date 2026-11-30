@@ -1,0 +1,54 @@
+{
+  "id": "phosphorus_deficiency",
+  "name": "Phosphorus deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Stunted plants with dark green or purple-tinged older leaves; poor root growth. Cold soil mimics it.",
+  "tags": {
+    "purple_tint": 4,
+    "stunting": 4,
+    "old_leaves_first": 3,
+    "uniform_chlorosis": 1,
+    "thick_green": 2
+  },
+  "context": {
+    "low_ph": 3,
+    "cool_wet": 2,
+    "low_om": 2
+  },
+  "confused_with": [
+    "cold_soil",
+    "nitrogen_deficiency",
+    "magnesium_deficiency",
+    "herbicide_drift"
+  ],
+  "mineral": [
+    {
+      "nutrient": "P",
+      "relation": "Deficiency causes stunting and purpling; cold soil causes purpling without deficiency.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Soil P test (Olsen/Colwell) and soil temperature.",
+    "Purpling on old leaves with stunted roots; not corrected by warming alone."
+  ],
+  "actions": [
+    "Warm the soil / wait for spring before diagnosing cold-soil purpling.",
+    "On acid soil: rock phosphate plus compost plus time; mycorrhizae help.",
+    "On neutral/alkaline soil rock phosphate is nearly useless — rely on compost, manure history and mycorrhizae.",
+    "Do not expect a quick foliar fix."
+  ],
+  "avoid": [
+    "Guessing P deficiency from purple leaves in cold soil.",
+    "Rock phosphate on high-pH soil.",
+    "Over-applying P (it accumulates and can lock up Zn/Fe)."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "P"
+}

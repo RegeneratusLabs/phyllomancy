@@ -1,0 +1,48 @@
+{
+  "id": "cold_soil",
+  "name": "Cold-soil purpling",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Purple older leaves in cold spring soil, easily mistaken for phosphorus deficiency; roots are slow, not necessarily P-starved.",
+  "tags": {
+    "purple_tint": 5,
+    "stunting": 3,
+    "old_leaves_first": 3,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "cool_wet": 4,
+    "low_ph": 1
+  },
+  "confused_with": [
+    "phosphorus_deficiency",
+    "frost_damage",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "P",
+      "relation": "Cold soil reduces P uptake and causes purpling without low soil P.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Cold soil and air; purpling improves as soil warms.",
+    "Soil P test is adequate."
+  ],
+  "actions": [
+    "Warm the soil (mulch, cloches, wait).",
+    "Do not add P before a soil test.",
+    "Improve drainage and organic matter."
+  ],
+  "avoid": [
+    "Adding P for cold-soil purpling.",
+    "Confusing with a genetic purple variety."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

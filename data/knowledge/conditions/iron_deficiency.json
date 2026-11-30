@@ -1,0 +1,53 @@
+{
+  "id": "iron_deficiency",
+  "name": "Iron deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Clean interveinal chlorosis on young leaves; common on high-pH, calcareous or waterlogged soil.",
+  "tags": {
+    "interveinal_chlorosis": 5,
+    "young_leaves_first": 5,
+    "uniform_chlorosis": 1,
+    "bilateral_symmetry": 3
+  },
+  "context": {
+    "high_ph": 4,
+    "waterlogged": 3,
+    "saline": 1
+  },
+  "confused_with": [
+    "manganese_deficiency",
+    "magnesium_deficiency",
+    "zinc_deficiency",
+    "virus_mosaic"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Fe",
+      "relation": "High pH, bicarbonate and waterlogging reduce Fe availability; the durable fix is the soil environment, not sprays.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Young leaves yellow between green veins, no necrotic flecks (Mn often has flecks).",
+    "Soil pH above 7, or waterlogging/compaction."
+  ],
+  "actions": [
+    "Lower pH with elemental S and organic matter where appropriate.",
+    "Improve drainage; avoid overwatering.",
+    "Fe-EDDHA (not EDTA) for high-pH soil; foliar Fe is symptom relief only.",
+    "Choose tolerant rootstocks/cultivars."
+  ],
+  "avoid": [
+    "Fe-EDTA on high-pH soil.",
+    "Foliar Fe as a permanent fix.",
+    "Overwatering."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "Fe"
+}

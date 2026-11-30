@@ -1,0 +1,50 @@
+{
+  "id": "cassava_mosaic",
+  "name": "Cassava mosaic disease",
+  "sci": "African cassava mosaic begomoviruses",
+  "type": "viral",
+  "crops": [
+    "cassava"
+  ],
+  "summary": "Pale yellow to white mosaic patches, distorted small leaves and stunting; whitefly-vectored and cutting-borne.",
+  "tags": {
+    "mosaic": 5,
+    "blotchy_mottle": 3,
+    "curl_distortion": 3,
+    "stunting": 3,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "warm_dry": 2
+  },
+  "confused_with": [
+    "cassava_green_mite",
+    "nitrogen_deficiency",
+    "cassava_brown_streak"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Plant vigour affects symptom expression, not infection.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Mosaic pattern near the leaf base; distorted leaflets",
+    "Whiteflies present",
+    "Clean planting material is the only effective control"
+  ],
+  "actions": [
+    "Use certified clean cuttings — the single most effective control.",
+    "Rogue and destroy severely affected plants.",
+    "Manage whitefly with oils/soaps and conserve predators.",
+    "Do not move cuttings between regions."
+  ],
+  "avoid": [
+    "Saving cuttings from affected plants.",
+    "Moving planting material between regions."
+  ],
+  "sources": [
+    "https://cgspace.cgiar.org/bitstreams/e4f234f2-ad73-4579-9485-7e93c2d1b8fc/download"
+  ]
+}

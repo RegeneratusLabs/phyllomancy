@@ -1,0 +1,57 @@
+{
+  "id": "calcium_deficiency",
+  "name": "Calcium deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Distorted new growth, tipburn and fruit-end rot; usually a delivery problem (water/transpiration), not a soil shortage.",
+  "tags": {
+    "marginal_necrosis": 4,
+    "young_leaves_first": 4,
+    "curl_distortion": 3,
+    "fruit_damage": 3,
+    "stunting": 2,
+    "bilateral_symmetry": 2
+  },
+  "context": {
+    "drought": 2,
+    "humid": 2,
+    "high_n": 2,
+    "saline": 1
+  },
+  "confused_with": [
+    "lettuce_tipburn",
+    "boron_deficiency",
+    "blossom_end_rot",
+    "salt_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium is immobile; rapid growth, low transpiration or irregular water starves growing tips even when soil Ca is adequate.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Young leaves or fruit ends affected; soil Ca often adequate.",
+    "Check irrigation consistency, humidity and root health."
+  ],
+  "actions": [
+    "Lead with steady irrigation, mulch and airflow — not gypsum or calcium sprays.",
+    "Reduce excess N and growth flushes.",
+    "Gypsum is for sodic soil structure; lime is for pH; neither reliably moves Ca into fruit.",
+    "Foliar Ca is weakly effective; use only as a stopgap."
+  ],
+  "avoid": [
+    "Adding gypsum as a reflex.",
+    "Calcium sprays as a substitute for water management.",
+    "Over-liming."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/lettuce/tipburn/",
+    "https://www.rhs.org.uk/problems/blossom-end-rot"
+  ],
+  "nutrient": "Ca"
+}

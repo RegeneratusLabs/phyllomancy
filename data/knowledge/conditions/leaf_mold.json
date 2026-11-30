@@ -1,0 +1,53 @@
+{
+  "id": "leaf_mold",
+  "name": "Tomato leaf mold",
+  "sci": "Passalora fulva (Cladosporium fulvum)",
+  "type": "fungal",
+  "crops": [
+    "tomato"
+  ],
+  "summary": "Pale yellow patches on the upper leaf, olive-green to grey-brown velvety mould on the underside; classic in humid greenhouses.",
+  "tags": {
+    "uniform_chlorosis": 2,
+    "dark_spots": 2,
+    "downy_underside": 5,
+    "grey_fuzz": 3,
+    "curl_distortion": 1
+  },
+  "context": {
+    "humid": 4,
+    "greenhouse": 3,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "downy_mildew",
+    "late_blight",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense canopy keep humidity high; no mineral cure.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Velvety olive mould on the underside, not white",
+    "Humid, still air and condensation"
+  ],
+  "actions": [
+    "Increase ventilation and spacing; prune lower leaves.",
+    "Water at the base in the morning; avoid wetting foliage.",
+    "Remove affected leaves and clean greenhouse surfaces.",
+    "Use resistant varieties where available.",
+    "Potassium bicarbonate or Bacillus subtilis for suppression, not eradication."
+  ],
+  "avoid": [
+    "Misting the canopy.",
+    "Packing plants together.",
+    "Composting infected leaves."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/tomato-leaf-mold/"
+  ]
+}

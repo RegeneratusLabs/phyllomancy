@@ -1,0 +1,313 @@
+{
+ "crop": "apple",
+ "tier": "A",
+ "observations": {
+  "vision_tags": {
+   "necrotic_spots": 1.0,
+   "dark_spots": 1.0,
+   "downy_underside": 1.0,
+   "powdery_white": 1.0,
+   "old_leaves_first": 1.0,
+   "asymmetric": 1.0
+  },
+  "answer_tags": {
+   "old_leaves_first": 1.0,
+   "necrotic_spots": 1.0,
+   "dark_spots": 1.0
+  },
+  "tier": "A"
+ },
+ "context": {
+  "cool_wet": "cool_wet",
+  "loam": "loam"
+ },
+ "hypotheses": [
+  {
+   "id": "apple_scab",
+   "name": "Apple scab",
+   "sci": "Venturia inaequalis",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.",
+   "confidence": 0.488,
+   "confidence_label": "Moderate lead",
+   "matched": [
+    "Dark spots or blotches",
+    "Dead brown or black spots"
+   ],
+   "missing": [
+    "Premature leaf or fruit drop",
+    "Fruit lesions or damage",
+    "Same pattern on both sides of the midrib and many leaves"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "downy_mildew",
+   "name": "Downy mildew",
+   "sci": "Pseudoperonospora/Plasmopara/Bremia spp.",
+   "type": "oomycete",
+   "type_label": "Water-mould disease",
+   "summary": "Angular yellow lesions bounded by veins with grey-purple downy growth on the underside; needs leaf wetness.",
+   "confidence": 0.132,
+   "confidence_label": "Possible",
+   "matched": [
+    "Fuzzy grey/purple growth on the underside"
+   ],
+   "missing": [
+    "Angular lesions bounded by veins",
+    "Yellow halo around a lesion",
+    "White fuzzy mould",
+    "Even yellowing or paling of the whole leaf"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "apple_black_rot",
+   "name": "Apple black rot / frogeye leaf spot",
+   "sci": "Botryosphaeria obtusa",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Frogeye leaf spots (grey centre, purple margin) and firm brown fruit rot with concentric rings; dead wood is the reservoir.",
+   "confidence": 0.098,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Concentric rings inside a lesion",
+    "Fruit lesions or damage",
+    "Sunken cankers on stems or fruit"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "cold_soil",
+   "name": "Cold-soil purpling",
+   "sci": "",
+   "type": "abiotic",
+   "type_label": "Environmental / abiotic",
+   "summary": "Purple older leaves in cold spring soil, easily mistaken for phosphorus deficiency; roots are slow, not necessarily P-starved.",
+   "confidence": 0.097,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Worst on older, lower leaves"
+   ],
+   "missing": [
+    "Purple or reddish tint",
+    "Stunted growth",
+    "Even yellowing or paling of the whole leaf"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "cedar_apple_rust",
+   "name": "Cedar apple rust",
+   "sci": "Gymnosporangium juniperi-virginianae",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Bright orange-yellow spots on the upper leaf with orange pustules underneath; requires a juniper/cedar alternate host nearby.",
+   "confidence": 0.093,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots"
+   ],
+   "missing": [
+    "Orange/brown powdery pustules",
+    "Yellow halo around a lesion",
+    "Fruit lesions or damage"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "manganese_toxicity",
+   "name": "Manganese toxicity",
+   "sci": "",
+   "type": "abiotic",
+   "type_label": "Environmental / abiotic",
+   "summary": "Brown speckling and chlorosis on older leaves, usually on very acid or waterlogged soil.",
+   "confidence": 0.092,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Worst on older, lower leaves"
+   ],
+   "missing": [
+    "Fine pale dots or stippling",
+    "Even yellowing or paling of the whole leaf"
+   ],
+   "nutrient": null
+  }
+ ],
+ "minerals": {
+  "nutrients": [
+   {
+    "nutrient": "N",
+    "links": [
+     {
+      "relation": "Lush N-driven growth is more susceptible to scab.",
+      "grade": "L",
+      "condition": "Apple scab"
+     },
+     {
+      "relation": "Dense N-driven canopy holds humidity; no reliable mineral cure.",
+      "grade": "L",
+      "condition": "Downy mildew"
+     }
+    ],
+    "weight": 0.56,
+    "name": "Nitrogen",
+    "role": "Proteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.",
+    "test": "Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.",
+    "mobile": true
+   },
+   {
+    "nutrient": "K",
+    "links": [
+     {
+      "relation": "Potassium and calcium affect fruit skin quality, not scab infection.",
+      "grade": "L",
+      "condition": "Apple scab"
+     }
+    ],
+    "weight": 0.49,
+    "name": "Potassium",
+    "role": "Turgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.",
+    "test": "Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.",
+    "mobile": true
+   },
+   {
+    "nutrient": "Ca",
+    "links": [
+     {
+      "relation": "Bitter pit is a calcium delivery disorder and can be confused with fruit rots; it does not cause black rot.",
+      "grade": "L",
+      "condition": "Apple black rot / frogeye leaf spot"
+     }
+    ],
+    "weight": 0.07,
+    "name": "Calcium",
+    "role": "Cell walls and membranes. Deficiency distorts new growth and causes tipburn, blossom-end rot and bitter pit; it is usually a delivery problem, not a soil supply problem.",
+    "test": "Soil pH and Ca, plus fruit/tissue Ca. Check irrigation consistency and root health.",
+    "mobile": false
+   },
+   {
+    "nutrient": "P",
+    "links": [
+     {
+      "relation": "Cold soil reduces P uptake and causes purpling without low soil P.",
+      "grade": "M",
+      "condition": "Cold-soil purpling"
+     }
+    ],
+    "weight": 0.07,
+    "name": "Phosphorus",
+    "role": "Energy transfer and roots. Deficiency stunts plants and tints older leaves purple, but cold soil causes the same colour without deficiency.",
+    "test": "Soil Olsen/Colwell P (or leaf P). On calcareous soil, P is fixed and rock phosphate will not help quickly.",
+    "mobile": true
+   }
+  ],
+  "top": {
+   "nutrient": "N",
+   "links": [
+    {
+     "relation": "Lush N-driven growth is more susceptible to scab.",
+     "grade": "L",
+     "condition": "Apple scab"
+    },
+    {
+     "relation": "Dense N-driven canopy holds humidity; no reliable mineral cure.",
+     "grade": "L",
+     "condition": "Downy mildew"
+    }
+   ],
+   "weight": 0.56,
+   "name": "Nitrogen",
+   "role": "Proteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.",
+   "test": "Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.",
+   "mobile": true
+  }
+ },
+ "confirm": [
+  "Velvety olive-brown spots, not orange pustules",
+  "Fruit lesions become corky and cracked",
+  "Angular lesions limited by veins.",
+  "Downy growth on the underside in humid mornings.",
+  "Frogeye spots: grey centre with a purple halo",
+  "Fruit rot is firm with concentric rings, unlike soft rot"
+ ],
+ "actions": [
+  "Rake and remove fallen leaves in autumn \u2014 this is the main inoculum source.",
+  "Prune for airflow and light; avoid overhead irrigation.",
+  "Choose scab-resistant cultivars where possible.",
+  "Apply sulfur or lime sulfur on a protectant schedule from bud break; copper only dormant.",
+  "Bacillus subtilis and Trichoderma can be part of a rotation.",
+  "Improve airflow; water at the base in the morning.",
+  "Remove infected leaves; destroy litter.",
+  "Copper protectants where permitted; potassium bicarbonate and Bacillus subtilis for suppression."
+ ],
+ "avoid": [
+  "Leaving infected leaf litter under the tree.",
+  "Excessive nitrogen.",
+  "Expecting a cure after symptoms appear.",
+  "Evening overhead irrigation.",
+  "Dense canopy.",
+  "Expecting copper to cure an established epidemic."
+ ],
+ "safe_anyway": [
+  "Remove and bin badly affected leaves or fruit; do not compost diseased material.",
+  "Improve airflow and stop overhead irrigation while you confirm the cause.",
+  "Check the underside of a few leaves with a hand lens before spraying anything."
+ ],
+ "hard_blocks": [],
+ "sources": [
+  "https://ipm.ucanr.edu/agriculture/apple/apple-scab/",
+  "https://ipm.ucanr.edu/agriculture/cucurbits/downy-mildew/",
+  "https://ipm.ucanr.edu/agriculture/apple/black-rot/"
+ ],
+ "tier_note": "Photo and description only. This is a ranked differential, not a confirmed diagnosis.",
+ "crop_name": "Apple",
+ "image": {
+  "ok": false,
+  "width": 256,
+  "height": 256,
+  "brightness": 123.1,
+  "contrast": 39.1,
+  "sharpness": 25.8,
+  "issues": [
+   "Low resolution \u2014 a close-up of at least 800 px helps."
+  ]
+ },
+ "filename": "apple_scab.jpg",
+ "elapsed_s": 8.5,
+ "vision": {
+  "crop": "apple",
+  "affected_age": "old_leaves",
+  "pattern": "spots",
+  "signs": [
+   "downy_growth",
+   "powdery_coating"
+  ],
+  "asymmetry": "patchy",
+  "severity": "moderate",
+  "description": "brown spots with concentric rings",
+  "likely_cause": "Apple scab",
+  "confidence": 0.8,
+  "error": null
+ },
+ "model": "MiniCPM-V 4.7 1B (Q4_K_M, llama.cpp)",
+ "shortlist": [
+  "Apple scab",
+  "Apple black rot / frogeye leaf spot",
+  "Cedar apple rust",
+  "Fire blight",
+  "Powdery mildew",
+  "Aphids",
+  "Scale insects",
+  "Calcium deficiency",
+  "No problem detected"
+ ],
+ "markdown": "# Leaf diagnosis \u2014 Apple\n\n*Image: `apple_scab.jpg`*\n*Evidence tier A: Photo and description only. This is a ranked differential, not a confirmed diagnosis.*\n\n## Most consistent with: Apple scab\n**Fungal disease** \u00b7 Moderate lead (49% relative) \u00b7 Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.\n\n## Ranked differential\n\n1. **Apple scab** \u2014 Fungal disease \u2014 Moderate lead (49%)\n   - Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.\n   - Supports: Dark spots or blotches; Dead brown or black spots\n   - Not seen (would strengthen): Premature leaf or fruit drop; Fruit lesions or damage; Same pattern on both sides of the midrib and many leaves\n2. **Downy mildew** \u2014 Water-mould disease \u2014 Possible (13%)\n   - Angular yellow lesions bounded by veins with grey-purple downy growth on the underside; needs leaf wetness.\n   - Supports: Fuzzy grey/purple growth on the underside\n   - Not seen (would strengthen): Angular lesions bounded by veins; Yellow halo around a lesion; White fuzzy mould; Even yellowing or paling of the whole leaf\n3. **Apple black rot / frogeye leaf spot** \u2014 Fungal disease \u2014 Low confidence (10%)\n   - Frogeye leaf spots (grey centre, purple margin) and firm brown fruit rot with concentric rings; dead wood is the reservoir.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Concentric rings inside a lesion; Fruit lesions or damage; Sunken cankers on stems or fruit\n4. **Cold-soil purpling** \u2014 Environmental / abiotic \u2014 Low confidence (10%)\n   - Purple older leaves in cold spring soil, easily mistaken for phosphorus deficiency; roots are slow, not necessarily P-starved.\n   - Supports: Worst on older, lower leaves\n   - Not seen (would strengthen): Purple or reddish tint; Stunted growth; Even yellowing or paling of the whole leaf\n5. **Cedar apple rust** \u2014 Fungal disease \u2014 Low confidence (9%)\n   - Bright orange-yellow spots on the upper leaf with orange pustules underneath; requires a juniper/cedar alternate host nearby.\n   - Supports: Dead brown or black spots\n   - Not seen (would strengthen): Orange/brown powdery pustules; Yellow halo around a lesion; Fruit lesions or damage\n6. **Manganese toxicity** \u2014 Environmental / abiotic \u2014 Low confidence (9%)\n   - Brown speckling and chlorosis on older leaves, usually on very acid or waterlogged soil.\n   - Supports: Dead brown or black spots; Worst on older, lower leaves\n   - Not seen (would strengthen): Fine pale dots or stippling; Even yellowing or paling of the whole leaf\n\n## Mineral / soil angle\n\n### Nitrogen (N)\nProteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.\n- Lush N-driven growth is more susceptible to scab. (evidence L) \u2014 linked via Apple scab\n- Dense N-driven canopy holds humidity; no reliable mineral cure. (evidence L) \u2014 linked via Downy mildew\n- **Test:** Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.\n\n### Potassium (K)\nTurgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.\n- Potassium and calcium affect fruit skin quality, not scab infection. (evidence L) \u2014 linked via Apple scab\n- **Test:** Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.\n\n### Calcium (Ca)\nCell walls and membranes. Deficiency distorts new growth and causes tipburn, blossom-end rot and bitter pit; it is usually a delivery problem, not a soil supply problem.\n- Bitter pit is a calcium delivery disorder and can be confused with fruit rots; it does not cause black rot. (evidence L) \u2014 linked via Apple black rot / frogeye leaf spot\n- **Test:** Soil pH and Ca, plus fruit/tissue Ca. Check irrigation consistency and root health.\n\n## Confirm before you treat\n- Velvety olive-brown spots, not orange pustules\n- Fruit lesions become corky and cracked\n- Angular lesions limited by veins.\n- Downy growth on the underside in humid mornings.\n- Frogeye spots: grey centre with a purple halo\n- Fruit rot is firm with concentric rings, unlike soft rot\n\n## Organic / regenerative plan\n1. Rake and remove fallen leaves in autumn \u2014 this is the main inoculum source.\n2. Prune for airflow and light; avoid overhead irrigation.\n3. Choose scab-resistant cultivars where possible.\n4. Apply sulfur or lime sulfur on a protectant schedule from bud break; copper only dormant.\n5. Bacillus subtilis and Trichoderma can be part of a rotation.\n6. Improve airflow; water at the base in the morning.\n7. Remove infected leaves; destroy litter.\n8. Copper protectants where permitted; potassium bicarbonate and Bacillus subtilis for suppression.\n\n## Do not\n- Leaving infected leaf litter under the tree.\n- Excessive nitrogen.\n- Expecting a cure after symptoms appear.\n- Evening overhead irrigation.\n- Dense canopy.\n- Expecting copper to cure an established epidemic.\n\n## Safe anyway\n- Remove and bin badly affected leaves or fruit; do not compost diseased material.\n- Improve airflow and stop overhead irrigation while you confirm the cause.\n- Check the underside of a few leaves with a hand lens before spraying anything.\n\n## Sources\n- https://ipm.ucanr.edu/agriculture/apple/apple-scab/\n- https://ipm.ucanr.edu/agriculture/cucurbits/downy-mildew/\n- https://ipm.ucanr.edu/agriculture/apple/black-rot/\n\n---\nThis is a local, offline decision aid. A photograph shows a pattern, not a cause. Confirm with a soil/tissue test, a hand lens, or your local extension service before spending money or using any input. Organic rules differ by jurisdiction.",
+ "case_id": "20261128-170430-9205f8"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "peach_leaf_curl",
+  "name": "Peach leaf curl",
+  "sci": "Taphrina deformans",
+  "type": "fungal",
+  "crops": [
+    "peach"
+  ],
+  "summary": "Red, puckered, thickened leaves in spring, later white bloom and leaf drop; infections happen at bud break.",
+  "tags": {
+    "curl_distortion": 5,
+    "purple_tint": 4,
+    "premature_drop": 3,
+    "stunting": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3
+  },
+  "confused_with": [
+    "herbicide_drift",
+    "aphids",
+    "calcium_deficiency"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Red, blistered, thickened leaves in spring.",
+    "White bloom on the leaf surface later."
+  ],
+  "actions": [
+    "Remove and bin infected leaves; do not compost.",
+    "Apply copper or lime sulfur at bud break/dormancy (timing is critical).",
+    "Choose resistant varieties; improve airflow.",
+    "Avoid overhead irrigation in spring."
+  ],
+  "avoid": [
+    "Spraying after symptoms appear (too late).",
+    "Composting infected leaves."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/peach/peach-leaf-curl/"
+  ]
+}

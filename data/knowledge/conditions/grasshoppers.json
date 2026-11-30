@@ -1,0 +1,41 @@
+{
+  "id": "grasshoppers",
+  "name": "Grasshoppers",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Large chewed holes and stripped leaves; damage at field edges on hot dry days.",
+  "tags": {
+    "holes": 4,
+    "skeletonized": 3,
+    "visible_insects": 3
+  },
+  "context": {
+    "warm_dry": 4
+  },
+  "confused_with": [
+    "caterpillars",
+    "beetles_epilachna",
+    "flea_beetle"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Large irregular chewing damage; grasshoppers seen sunning at edges.",
+    "Damage starts at edges."
+  ],
+  "actions": [
+    "Manage tall grass/weed margins where eggs are laid.",
+    "Encourage birds; chicken/duck foraging in orchards.",
+    "Kaolin or garlic/chilli repellents on high-value plants (limited evidence).",
+    "Trap crops at margins."
+  ],
+  "avoid": [
+    "Mowing margins during peak egg-laying.",
+    "Ignoring edge populations."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7433.html"
+  ]
+}

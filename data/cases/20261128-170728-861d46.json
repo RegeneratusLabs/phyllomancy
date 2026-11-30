@@ -1,0 +1,322 @@
+{
+ "crop": "tomato",
+ "tier": "A",
+ "observations": {
+  "vision_tags": {
+   "necrotic_spots": 1.0,
+   "dark_spots": 1.0,
+   "webbing": 0.55,
+   "holes": 0.55,
+   "rust_pustules": 0.55,
+   "old_leaves_first": 1.0,
+   "asymmetric": 1.0
+  },
+  "answer_tags": {
+   "old_leaves_first": 1.0,
+   "necrotic_spots": 1.0,
+   "dark_spots": 1.0
+  },
+  "tier": "A"
+ },
+ "context": {
+  "cool_wet": "cool_wet"
+ },
+ "hypotheses": [
+  {
+   "id": "septoria_leaf_spot",
+   "name": "Septoria leaf spot",
+   "sci": "Septoria lycopersici",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Many small circular spots with pale centres and dark margins, starting low in the canopy; tiny black dots (pycnidia) in the centre.",
+   "confidence": 0.449,
+   "confidence_label": "Moderate lead",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches",
+    "Worst on older, lower leaves"
+   ],
+   "missing": [
+    "Yellow halo around a lesion",
+    "Premature leaf or fruit drop"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "late_blight",
+   "name": "Late blight",
+   "sci": "Phytophthora infestans",
+   "type": "oomycete",
+   "type_label": "Water-mould disease",
+   "summary": "Fast-spreading greasy grey-green lesions with white fuzzy growth underneath in humid weather. A crop can collapse in days.",
+   "confidence": 0.133,
+   "confidence_label": "Possible",
+   "matched": [
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Water-soaked, greasy or translucent lesions",
+    "White fuzzy mould",
+    "Fuzzy grey/purple growth on the underside",
+    "Wilting despite adequate water"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "verticillium_wilt",
+   "name": "Verticillium wilt",
+   "sci": "Verticillium spp.",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "One-sided yellowing and wilting, often starting on lower leaves; vascular discolouration. Soil-borne and persistent.",
+   "confidence": 0.117,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Worst on older, lower leaves",
+    "Affects one side of the leaf or scattered plants"
+   ],
+   "missing": [
+    "Wilting despite adequate water",
+    "Even yellowing or paling of the whole leaf",
+    "Shoot or twig dieback",
+    "Stunted growth"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "bacterial_spot",
+   "name": "Bacterial spot / speck",
+   "sci": "Xanthomonas spp.; Pseudomonas syringae pv. tomato",
+   "type": "bacterial",
+   "type_label": "Bacterial disease",
+   "summary": "Small dark water-soaked spots with yellow halos, dense on younger leaves; fruit may show raised scabby specks.",
+   "confidence": 0.102,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Water-soaked, greasy or translucent lesions",
+    "Yellow halo around a lesion",
+    "Worst on young, upper leaves or growing tips"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "anthracnose",
+   "name": "Anthracnose",
+   "sci": "Colletotrichum spp.",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Sunken dark lesions with black pinhead acervuli, often on fruit and stems; warm wet weather.",
+   "confidence": 0.1,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Soft, mushy rot",
+    "Fruit lesions or damage",
+    "Sunken cankers on stems or fruit",
+    "Water-soaked, greasy or translucent lesions"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "early_blight",
+   "name": "Early blight",
+   "sci": "Alternaria solani",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Dark leathery spots with concentric rings, starting on older leaves. The classic target-board lesion.",
+   "confidence": 0.099,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Worst on older, lower leaves"
+   ],
+   "missing": [
+    "Concentric rings inside a lesion",
+    "Yellow halo around a lesion",
+    "Premature leaf or fruit drop"
+   ],
+   "nutrient": null
+  }
+ ],
+ "minerals": {
+  "nutrients": [],
+  "weak": [
+   {
+    "nutrient": "K",
+    "links": [
+     {
+      "relation": "Adequate K supports leaf longevity; deficiency makes the canopy senesce early.",
+      "grade": "L",
+      "condition": "Septoria leaf spot"
+     },
+     {
+      "relation": "Balanced K improves resilience but does not control the pathogen.",
+      "grade": "L",
+      "condition": "Verticillium wilt"
+     }
+    ],
+    "weight": 0.52,
+    "best": 2,
+    "name": "Potassium",
+    "role": "Turgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.",
+    "test": "Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.",
+    "mobile": true
+   },
+   {
+    "nutrient": "N",
+    "links": [
+     {
+      "relation": "Excess N and a dense canopy raise humidity; nutrition does not stop an epidemic.",
+      "grade": "L",
+      "condition": "Late blight"
+     },
+     {
+      "relation": "Excess N softens tissue and can increase splash-driven spread.",
+      "grade": "L",
+      "condition": "Bacterial spot / speck"
+     }
+    ],
+    "weight": 0.15,
+    "best": 2,
+    "name": "Nitrogen",
+    "role": "Proteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.",
+    "test": "Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.",
+    "mobile": true
+   },
+   {
+    "nutrient": "Ca",
+    "links": [
+     {
+      "relation": "Calcium and potassium affect tissue robustness at the margin only.",
+      "grade": "L",
+      "condition": "Late blight"
+     },
+     {
+      "relation": "Calcium supports membrane and wall integrity; it does not cure an established bacterial infection.",
+      "grade": "L",
+      "condition": "Bacterial spot / speck"
+     }
+    ],
+    "weight": 0.15,
+    "best": 2,
+    "name": "Calcium",
+    "role": "Cell walls and membranes. Deficiency distorts new growth and causes tipburn, blossom-end rot and bitter pit; it is usually a delivery problem, not a soil supply problem.",
+    "test": "Soil pH and Ca, plus fruit/tissue Ca. Check irrigation consistency and root health.",
+    "mobile": false
+   }
+  ],
+  "top": {
+   "nutrient": "K",
+   "links": [
+    {
+     "relation": "Adequate K supports leaf longevity; deficiency makes the canopy senesce early.",
+     "grade": "L",
+     "condition": "Septoria leaf spot"
+    },
+    {
+     "relation": "Balanced K improves resilience but does not control the pathogen.",
+     "grade": "L",
+     "condition": "Verticillium wilt"
+    }
+   ],
+   "weight": 0.52,
+   "best": 2,
+   "name": "Potassium",
+   "role": "Turgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.",
+   "test": "Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.",
+   "mobile": true
+  },
+  "has_strong": false
+ },
+ "confirm": [
+  "10x lens: tiny black pycnidia in the pale centre",
+  "Spots stay small (2-6 mm) and numerous",
+  "White sporulation on the underside in a humid bag overnight",
+  "Lesions cross veins freely, unlike early blight",
+  "Ask extension: it is a regulated/notifiable disease in many regions",
+  "Cut stem: discoloured vascular tissue, often one-sided."
+ ],
+ "actions": [
+  "Remove lower infected leaves and bin them.",
+  "Mulch and water at soil level.",
+  "Increase spacing and airflow.",
+  "Rotate with non-solanaceous crops for two years.",
+  "Bacillus subtilis or potassium bicarbonate as protectants where pressure is high.",
+  "Remove and destroy infected plants; do not compost.",
+  "Stop overhead irrigation, increase airflow, harvest promptly.",
+  "Destroy cull piles and volunteer potatoes."
+ ],
+ "avoid": [
+  "Working among wet plants.",
+  "Saving seed from affected fruit.",
+  "Composting infected material.",
+  "Saving seed potatoes from an affected crop.",
+  "Waiting for a confirmed diagnosis before removing hotspots.",
+  "Replanting susceptible crops."
+ ],
+ "safe_anyway": [
+  "Remove and bin badly affected leaves or fruit; do not compost diseased material.",
+  "Improve airflow and stop overhead irrigation while you confirm the cause.",
+  "Check the underside of a few leaves with a hand lens before spraying anything."
+ ],
+ "hard_blocks": [],
+ "sources": [
+  "https://ipm.ucanr.edu/agriculture/tomato/septoria-leaf-spot/",
+  "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+  "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+  "https://ipm.ucanr.edu/agriculture/tomato/verticillium-wilt/"
+ ],
+ "tier_note": "Photo and description only. This is a ranked differential, not a confirmed diagnosis.",
+ "crop_name": "Tomato",
+ "image": {
+  "ok": false,
+  "width": 256,
+  "height": 256,
+  "brightness": 118.1,
+  "contrast": 57.2,
+  "sharpness": 43.7,
+  "issues": [
+   "Low resolution \u2014 a close-up of at least 800 px helps."
+  ]
+ },
+ "filename": "tomato_late_blight.jpg",
+ "elapsed_s": 9.4,
+ "vision": {
+  "crop": "tomato",
+  "affected_age": "old_leaves",
+  "pattern": "spots",
+  "signs": [
+   "webbing",
+   "silk",
+   "rust_pustules"
+  ],
+  "asymmetry": "patchy",
+  "severity": "moderate",
+  "description": "brown, necrotic, and possibly rust-like lesions on older leaf",
+  "likely_cause": "Septoria leaf spot",
+  "confidence": 0.6,
+  "error": null
+ },
+ "model": "MiniCPM-V 4.7 1B (Q4_K_M, llama.cpp)",
+ "shortlist": [
+  "Late blight",
+  "Early blight",
+  "Septoria leaf spot",
+  "Bacterial spot / speck",
+  "Tomato leaf mold",
+  "Tomato yellow leaf curl virus",
+  "Fusarium wilt",
+  "Spider mites",
+  "Magnesium deficiency",
+  "Calcium deficiency"
+ ],
+ "markdown": "# Leaf diagnosis \u2014 Tomato\n\n*Image: `tomato_late_blight.jpg`*\n*Evidence tier A: Photo and description only. This is a ranked differential, not a confirmed diagnosis.*\n\n## Most consistent with: Septoria leaf spot\n**Fungal disease** \u00b7 Moderate lead (45% relative) \u00b7 Many small circular spots with pale centres and dark margins, starting low in the canopy; tiny black dots (pycnidia) in the centre.\n\n## Ranked differential\n\n1. **Septoria leaf spot** \u2014 Fungal disease \u2014 Moderate lead (45%)\n   - Many small circular spots with pale centres and dark margins, starting low in the canopy; tiny black dots (pycnidia) in the centre.\n   - Supports: Dead brown or black spots; Dark spots or blotches; Worst on older, lower leaves\n   - Not seen (would strengthen): Yellow halo around a lesion; Premature leaf or fruit drop\n2. **Late blight** \u2014 Water-mould disease \u2014 Possible (13%)\n   - Fast-spreading greasy grey-green lesions with white fuzzy growth underneath in humid weather. A crop can collapse in days.\n   - Supports: Dark spots or blotches\n   - Not seen (would strengthen): Water-soaked, greasy or translucent lesions; White fuzzy mould; Fuzzy grey/purple growth on the underside; Wilting despite adequate water\n3. **Verticillium wilt** \u2014 Fungal disease \u2014 Low confidence (12%)\n   - One-sided yellowing and wilting, often starting on lower leaves; vascular discolouration. Soil-borne and persistent.\n   - Supports: Worst on older, lower leaves; Affects one side of the leaf or scattered plants\n   - Not seen (would strengthen): Wilting despite adequate water; Even yellowing or paling of the whole leaf; Shoot or twig dieback; Stunted growth\n4. **Bacterial spot / speck** \u2014 Bacterial disease \u2014 Low confidence (10%)\n   - Small dark water-soaked spots with yellow halos, dense on younger leaves; fruit may show raised scabby specks.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Water-soaked, greasy or translucent lesions; Yellow halo around a lesion; Worst on young, upper leaves or growing tips\n5. **Anthracnose** \u2014 Fungal disease \u2014 Low confidence (10%)\n   - Sunken dark lesions with black pinhead acervuli, often on fruit and stems; warm wet weather.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Soft, mushy rot; Fruit lesions or damage; Sunken cankers on stems or fruit; Water-soaked, greasy or translucent lesions\n6. **Early blight** \u2014 Fungal disease \u2014 Low confidence (10%)\n   - Dark leathery spots with concentric rings, starting on older leaves. The classic target-board lesion.\n   - Supports: Dead brown or black spots; Worst on older, lower leaves\n   - Not seen (would strengthen): Concentric rings inside a lesion; Yellow halo around a lesion; Premature leaf or fruit drop\n\n## Mineral / soil angle\n\nNo mineral link graded M or S in the leading hypotheses. Do not add nutrients blindly; a soil test is cheaper than a guess.\nWeak or indirect signals worth checking, not treating: Potassium, Nitrogen, Calcium.\n\n## Confirm before you treat\n- 10x lens: tiny black pycnidia in the pale centre\n- Spots stay small (2-6 mm) and numerous\n- White sporulation on the underside in a humid bag overnight\n- Lesions cross veins freely, unlike early blight\n- Ask extension: it is a regulated/notifiable disease in many regions\n- Cut stem: discoloured vascular tissue, often one-sided.\n\n## Organic / regenerative plan\n1. Remove lower infected leaves and bin them.\n2. Mulch and water at soil level.\n3. Increase spacing and airflow.\n4. Rotate with non-solanaceous crops for two years.\n5. Bacillus subtilis or potassium bicarbonate as protectants where pressure is high.\n6. Remove and destroy infected plants; do not compost.\n7. Stop overhead irrigation, increase airflow, harvest promptly.\n8. Destroy cull piles and volunteer potatoes.\n\n## Do not\n- Working among wet plants.\n- Saving seed from affected fruit.\n- Composting infected material.\n- Saving seed potatoes from an affected crop.\n- Waiting for a confirmed diagnosis before removing hotspots.\n- Replanting susceptible crops.\n\n## Safe anyway\n- Remove and bin badly affected leaves or fruit; do not compost diseased material.\n- Improve airflow and stop overhead irrigation while you confirm the cause.\n- Check the underside of a few leaves with a hand lens before spraying anything.\n\n## Sources\n- https://ipm.ucanr.edu/agriculture/tomato/septoria-leaf-spot/\n- https://ipm.ucanr.edu/agriculture/tomato/late-blight/\n- https://ipm.ucanr.edu/agriculture/potato/late-blight/\n- https://ipm.ucanr.edu/agriculture/tomato/verticillium-wilt/\n\n---\nThis is a local, offline decision aid. A photograph shows a pattern, not a cause. Confirm with a soil/tissue test, a hand lens, or your local extension service before spending money or using any input. Organic rules differ by jurisdiction.",
+ "case_id": "20261128-170728-861d46"
+}

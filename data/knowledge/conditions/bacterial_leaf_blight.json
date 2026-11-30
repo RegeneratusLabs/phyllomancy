@@ -1,0 +1,55 @@
+{
+  "id": "bacterial_leaf_blight",
+  "name": "Bacterial leaf blight (rice)",
+  "sci": "Xanthomonas oryzae pv. oryzae",
+  "type": "bacterial",
+  "crops": [
+    "rice"
+  ],
+  "summary": "Water-soaked streaks from the leaf tip or margin that turn yellow-white; wilting seedlings and milky ooze.",
+  "tags": {
+    "water_soaked": 4,
+    "marginal_necrosis": 3,
+    "uniform_chlorosis": 2,
+    "wilting": 2,
+    "v_shape_lesion": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3,
+    "high_n": 2
+  },
+  "confused_with": [
+    "rice_blast",
+    "brown_spot",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N increases bacterial blight severity.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "K",
+      "relation": "Adequate K improves resistance in some trials.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Lesions start at the leaf tip/margin and run down the vein",
+    "Milky ooze in early morning"
+  ],
+  "actions": [
+    "Use resistant varieties and clean seed.",
+    "Balanced N and K; avoid excess N.",
+    "Drain fields where appropriate; remove infected stubble."
+  ],
+  "avoid": [
+    "Excess N.",
+    "Moving water between paddies."
+  ],
+  "sources": [
+    "https://www.lsuagcenter.com/topics/crops/rice/diseases"
+  ]
+}

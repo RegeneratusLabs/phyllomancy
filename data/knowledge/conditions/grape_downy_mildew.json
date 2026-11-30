@@ -1,0 +1,51 @@
+{
+  "id": "grape_downy_mildew",
+  "name": "Grape downy mildew",
+  "sci": "Plasmopara viticola",
+  "type": "oomycete",
+  "crops": [
+    "grape"
+  ],
+  "summary": "Yellow oil spots on the upper leaf and white downy growth underneath; berries brown and shrivel. Needs rain and leaf wetness.",
+  "tags": {
+    "yellow_halo": 3,
+    "water_soaked": 2,
+    "downy_underside": 5,
+    "white_fuzz": 3,
+    "fruit_damage": 3
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "overhead_irrigation": 2
+  },
+  "confused_with": [
+    "grape_powdery_mildew",
+    "botrytis",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Dense canopy holds humidity; no reliable mineral cure.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "White downy growth on the underside, not powder on top",
+    "Oil spots bounded by veins"
+  ],
+  "actions": [
+    "Open the canopy and remove leaves around the fruit zone.",
+    "Destroy leaf litter; avoid overhead irrigation.",
+    "Copper is the mainstay — mind soil accumulation and local limits.",
+    "Potassium bicarbonate and Bacillus subtilis for suppression."
+  ],
+  "avoid": [
+    "Dense rows and shaded fruit.",
+    "Copper without tracking soil loading."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/downy-mildew/"
+  ]
+}

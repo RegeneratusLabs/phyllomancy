@@ -1,0 +1,49 @@
+{
+  "id": "scale_insects",
+  "name": "Scale insects",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "citrus",
+    "apple",
+    "grape",
+    "olive",
+    "*"
+  ],
+  "summary": "Waxy or armoured bumps on stems and leaves, honeydew, sooty mould, yellowing and dieback.",
+  "tags": {
+    "visible_insects": 3,
+    "honeydew": 3,
+    "sooty_mold": 3,
+    "dieback": 2,
+    "uniform_chlorosis": 2,
+    "cankers": 1
+  },
+  "context": {
+    "warm_dry": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "mealybugs",
+    "whitefly",
+    "aphids"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Scrape a bump: scale insects leave a waxy/armoured cover; often on stems and undersides.",
+    "Ants attending honeydew."
+  ],
+  "actions": [
+    "Prune out heavily infested shoots; improve airflow.",
+    "Horticultural oil at the crawler stage (monitor timing).",
+    "Conserve parasitoids (Encarsia, Aphytis) and predators; control ants.",
+    "Avoid broad-spectrum sprays."
+  ],
+  "avoid": [
+    "Oil in hot weather or on drought-stressed plants.",
+    "Killing parasitoids with broad-spectrum sprays."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7408.html"
+  ]
+}

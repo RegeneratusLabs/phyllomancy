@@ -1,0 +1,49 @@
+{
+  "id": "strawberry_leaf_scorch",
+  "name": "Strawberry leaf scorch",
+  "sci": "Diplocarpon earlianum",
+  "type": "fungal",
+  "crops": [
+    "strawberry"
+  ],
+  "summary": "Small purple spots that enlarge and coalesce, giving the leaf a scorched look; small black fruiting bodies.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 3,
+    "purple_tint": 2,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_wet": 2,
+    "humid": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "anthracnose",
+    "botrytis",
+    "potassium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Adequate K supports leaf longevity; no direct control.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Purple spots enlarging and coalescing; black dots in the lesions.",
+    "Older leaves scorched; not fruit rot."
+  ],
+  "actions": [
+    "Remove old infected leaves; improve airflow.",
+    "Avoid overhead irrigation; straw mulch.",
+    "Copper or sulfur where permitted; rotate."
+  ],
+  "avoid": [
+    "Dense beds and overhead water.",
+    "Leaving old leaves."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/strawberry/leaf-scorch/"
+  ]
+}

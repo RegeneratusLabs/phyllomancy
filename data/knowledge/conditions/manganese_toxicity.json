@@ -1,0 +1,49 @@
+{
+  "id": "manganese_toxicity",
+  "name": "Manganese toxicity",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Brown speckling and chlorosis on older leaves, usually on very acid or waterlogged soil.",
+  "tags": {
+    "necrotic_spots": 4,
+    "stippling": 3,
+    "uniform_chlorosis": 2,
+    "old_leaves_first": 3
+  },
+  "context": {
+    "low_ph": 4,
+    "waterlogged": 4
+  },
+  "confused_with": [
+    "manganese_deficiency",
+    "spider_mites",
+    "leafhoppers",
+    "rust_generic"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Mn",
+      "relation": "Acid, waterlogged soil increases Mn solubility to toxic levels.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Soil pH low (below 5.5) and/or waterlogged; brown speckling on older leaves.",
+    "Leaf Mn high."
+  ],
+  "actions": [
+    "Raise pH with lime where appropriate; improve drainage.",
+    "Do not add Mn.",
+    "Add organic matter and avoid flooding."
+  ],
+  "avoid": [
+    "Adding Mn for speckling.",
+    "Liming without checking the crop's pH preference."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ]
+}

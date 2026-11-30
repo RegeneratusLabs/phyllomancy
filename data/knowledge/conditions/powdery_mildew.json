@@ -1,0 +1,60 @@
+{
+  "id": "powdery_mildew",
+  "name": "Powdery mildew",
+  "sci": "Podosphaera/Erysiphe spp.",
+  "type": "fungal",
+  "crops": [
+    "*"
+  ],
+  "summary": "White powdery patches on the upper surface, yellowing underneath, early leaf senescence. Does not need free water.",
+  "tags": {
+    "powdery_white": 5,
+    "uniform_chlorosis": 1,
+    "premature_drop": 2,
+    "curl_distortion": 1,
+    "fruit_damage": 1
+  },
+  "context": {
+    "humid": 3,
+    "warm_dry": 1,
+    "dense_canopy": 2,
+    "high_n": 1
+  },
+  "confused_with": [
+    "downy_mildew",
+    "dust",
+    "manganese_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense shade increase severity.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Si",
+      "relation": "Silicon reduces powdery mildew in cucumber and wheat; most dicots respond little.",
+      "grade": "S-L"
+    }
+  ],
+  "confirm": [
+    "White powder rubs off on the upper surface.",
+    "No free water needed; worse in shade and still air."
+  ],
+  "actions": [
+    "Open the canopy; remove heavily infected leaves.",
+    "Potassium bicarbonate, sulfur or horticultural oil on a protectant rotation.",
+    "Silicon for responsive crops (cucumber, wheat, rice, sugarcane).",
+    "Resistant varieties.",
+    "Reduce excess N."
+  ],
+  "avoid": [
+    "Sulfur above 30 C or on sensitive varieties.",
+    "Oil and sulfur together.",
+    "Expecting one spray to cure an established infection."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/cucurbits/powdery-mildew/",
+    "https://doi.org/10.1093/jxb/ers329"
+  ]
+}

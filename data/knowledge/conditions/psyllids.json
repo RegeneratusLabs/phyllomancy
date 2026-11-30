@@ -1,0 +1,46 @@
+{
+  "id": "psyllids",
+  "name": "Psyllids (citrus and others)",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "citrus",
+    "tomato",
+    "potato"
+  ],
+  "summary": "Tiny jumping insects on new flush, honeydew, sooty mould, distorted shoots; vectors of HLB and zebra chip.",
+  "tags": {
+    "visible_insects": 3,
+    "honeydew": 2,
+    "sooty_mold": 2,
+    "curl_distortion": 2,
+    "dieback": 1,
+    "young_leaves_first": 2
+  },
+  "context": {
+    "warm_dry": 2
+  },
+  "confused_with": [
+    "whitefly",
+    "aphids",
+    "leafhoppers"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Psyllids on new flush; waxy tubules and honeydew.",
+    "Monitor flush with a hand lens or beat tray."
+  ],
+  "actions": [
+    "Monitor new flush; conserve Tamarixia radiata and generalist predators.",
+    "Horticultural oil/soap on nymphs; kaolin as a repellent.",
+    "Remove heavily infested flush on young trees; use clean nursery stock.",
+    "For citrus, coordinate with area-wide HLB management."
+  ],
+  "avoid": [
+    "Broad-spectrum sprays.",
+    "Ignoring new flush."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/citrus/asian-citrus-psyllid/"
+  ]
+}

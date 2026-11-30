@@ -1,0 +1,55 @@
+{
+  "id": "root_rot",
+  "name": "Root rot (Phytophthora/Pythium/Rhizoctonia)",
+  "sci": "",
+  "type": "oomycete",
+  "crops": [
+    "*"
+  ],
+  "summary": "Wilting and yellowing with brown, soft roots; wet soil and poor drainage are the drivers.",
+  "tags": {
+    "wilting": 4,
+    "uniform_chlorosis": 3,
+    "stunting": 3,
+    "soft_rot": 2,
+    "dieback": 1
+  },
+  "context": {
+    "waterlogged": 5,
+    "compacted": 3,
+    "clay": 3,
+    "humid": 1
+  },
+  "confused_with": [
+    "waterlogging",
+    "drought",
+    "fusarium_wilt",
+    "damping_off"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium and pH affect root rot severity, but drainage is the dominant lever.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Dig up a plant: brown, soft roots; healthy roots are white.",
+    "Wet soil, low spot, or a history of the disease."
+  ],
+  "actions": [
+    "Improve drainage; raised beds; reduce irrigation.",
+    "Remove severely affected plants with roots.",
+    "Add compost and mulch to improve soil biology.",
+    "Trichoderma/Bacillus as part of an integrated plan.",
+    "Rotate with non-hosts."
+  ],
+  "avoid": [
+    "Adding water to a wilting plant without checking roots.",
+    "Fertilizing before roots recover.",
+    "Replanting the same susceptible crop."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

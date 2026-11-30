@@ -1,0 +1,65 @@
+{
+  "id": "botrytis",
+  "name": "Grey mould / Botrytis",
+  "sci": "Botrytis cinerea",
+  "type": "fungal",
+  "crops": [
+    "grape",
+    "strawberry",
+    "tomato",
+    "pepper",
+    "cucumber",
+    "lettuce"
+  ],
+  "summary": "Soft brown rot with grey fuzzy mould, usually starting at wounds, flowers or tight fruit clusters.",
+  "tags": {
+    "soft_rot": 4,
+    "grey_fuzz": 5,
+    "fruit_damage": 4,
+    "flower_damage": 2,
+    "water_soaked": 2
+  },
+  "context": {
+    "cool_wet": 3,
+    "humid": 4,
+    "dense_canopy": 3,
+    "high_n": 1
+  },
+  "confused_with": [
+    "anthracnose",
+    "sclerotinia_white_mold",
+    "bacterial_soft_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense canopies create the humid microclimate Botrytis needs.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium affects berry/fruit skin strength; delivery matters more than soil supply.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Grey fuzzy sporulation on soft tissue",
+    "Starts at wounds, split fruit or senescent flowers"
+  ],
+  "actions": [
+    "Remove dead flowers, leaves and infected fruit promptly.",
+    "Open the canopy; leaf-pluck grapes and straw-mulch strawberries.",
+    "Harvest in dry conditions and cool promptly.",
+    "Biologicals: Trichoderma, Aureobasidium pullulans, Bacillus subtilis.",
+    "Potassium bicarbonate and oils as protectants."
+  ],
+  "avoid": [
+    "Overhead irrigation during flowering.",
+    "High N.",
+    "Leaving infected fruit in the canopy."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/botrytis-bunch-rot/",
+    "https://ipm.ucanr.edu/agriculture/strawberry/botrytis-fruit-rot/"
+  ]
+}

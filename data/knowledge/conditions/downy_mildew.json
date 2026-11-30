@@ -1,0 +1,55 @@
+{
+  "id": "downy_mildew",
+  "name": "Downy mildew",
+  "sci": "Pseudoperonospora/Plasmopara/Bremia spp.",
+  "type": "oomycete",
+  "crops": [
+    "*"
+  ],
+  "summary": "Angular yellow lesions bounded by veins with grey-purple downy growth on the underside; needs leaf wetness.",
+  "tags": {
+    "angular_lesion": 3,
+    "yellow_halo": 2,
+    "downy_underside": 5,
+    "white_fuzz": 2,
+    "uniform_chlorosis": 1,
+    "premature_drop": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 4,
+    "overhead_irrigation": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "powdery_mildew",
+    "late_blight",
+    "leaf_mold",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Dense N-driven canopy holds humidity; no reliable mineral cure.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Angular lesions limited by veins.",
+    "Downy growth on the underside in humid mornings."
+  ],
+  "actions": [
+    "Improve airflow; water at the base in the morning.",
+    "Remove infected leaves; destroy litter.",
+    "Copper protectants where permitted; potassium bicarbonate and Bacillus subtilis for suppression.",
+    "Resistant varieties; avoid dense planting."
+  ],
+  "avoid": [
+    "Evening overhead irrigation.",
+    "Dense canopy.",
+    "Expecting copper to cure an established epidemic."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/cucurbits/downy-mildew/"
+  ]
+}

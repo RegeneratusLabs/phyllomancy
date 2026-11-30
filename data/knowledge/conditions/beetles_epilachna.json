@@ -1,0 +1,45 @@
+{
+  "id": "beetles_epilachna",
+  "name": "Leaf beetles / epilachna",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "bean",
+    "eggplant",
+    "potato",
+    "cucumber",
+    "*"
+  ],
+  "summary": "Lacy skeletonised leaves, yellow eggs in clusters, spiny larvae; ladybird-like adults.",
+  "tags": {
+    "skeletonized": 5,
+    "holes": 3,
+    "visible_insects": 3,
+    "eggs_or_skins": 2
+  },
+  "context": {
+    "warm_wet": 2
+  },
+  "confused_with": [
+    "colorado_potato_beetle",
+    "caterpillars",
+    "flea_beetle"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Skeletonised leaves with veins intact; yellow egg clusters and spiny larvae.",
+    "Adults resemble ladybirds but feed on leaves."
+  ],
+  "actions": [
+    "Handpick eggs/larvae/adults; crush egg clusters.",
+    "Row covers; remove residue; rotate.",
+    "Encourage predators; neem for larvae where permitted."
+  ],
+  "avoid": [
+    "Confusing them with beneficial ladybirds.",
+    "Leaving residue."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7439.html"
+  ]
+}

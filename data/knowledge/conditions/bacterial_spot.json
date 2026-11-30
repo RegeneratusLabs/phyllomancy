@@ -1,0 +1,60 @@
+{
+  "id": "bacterial_spot",
+  "name": "Bacterial spot / speck",
+  "sci": "Xanthomonas spp.; Pseudomonas syringae pv. tomato",
+  "type": "bacterial",
+  "crops": [
+    "tomato",
+    "pepper"
+  ],
+  "summary": "Small dark water-soaked spots with yellow halos, dense on younger leaves; fruit may show raised scabby specks.",
+  "tags": {
+    "necrotic_spots": 3,
+    "dark_spots": 3,
+    "water_soaked": 3,
+    "yellow_halo": 3,
+    "young_leaves_first": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "overhead_irrigation": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "septoria_leaf_spot",
+    "early_blight",
+    "bacterial_speck"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium supports membrane and wall integrity; it does not cure an established bacterial infection.",
+      "grade": "L"
+    },
+    {
+      "nutrient": "N",
+      "relation": "Excess N softens tissue and can increase splash-driven spread.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Spots are small (2-3 mm) and do not develop concentric rings",
+    "A water-soak test or lab isolation is the only certain confirmation"
+  ],
+  "actions": [
+    "Use certified, pelleted or hot-water-treated seed.",
+    "Avoid working in wet foliage; switch to drip.",
+    "Rotate and remove solanaceous debris.",
+    "Remove severely affected transplants rather than trying to rescue them.",
+    "Copper is only marginally effective and selects resistance; use only as part of a rotation and check local rules."
+  ],
+  "avoid": [
+    "Overhead irrigation.",
+    "Saving seed from affected plants.",
+    "Copper-only programmes."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/",
+    "https://ipm.ucanr.edu/agriculture/tomato/bacterial-speck/"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "rice_blast",
+  "name": "Rice blast",
+  "sci": "Magnaporthe oryzae",
+  "type": "fungal",
+  "crops": [
+    "rice"
+  ],
+  "summary": "Diamond/spindle-shaped lesions with grey centres and brown margins; neck blast causes white heads and lodging.",
+  "tags": {
+    "diamond_lesion": 5,
+    "necrotic_spots": 3,
+    "dark_spots": 2,
+    "dieback": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 4,
+    "high_n": 4
+  },
+  "confused_with": [
+    "brown_spot",
+    "bacterial_leaf_blight",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N is one of the best-documented nutritional predisposers to blast.",
+      "grade": "S"
+    },
+    {
+      "nutrient": "Si",
+      "relation": "Silicon reduces blast severity in rice — the strongest Si-disease evidence.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Diamond-shaped lesions with grey centre",
+    "Neck lesions and white heads"
+  ],
+  "actions": [
+    "Split N applications; avoid excess N.",
+    "Apply silicon (slag or silicate) where the crop responds.",
+    "Use resistant varieties and balanced water management.",
+    "Avoid dense sowing."
+  ],
+  "avoid": [
+    "Single heavy N top-dress.",
+    "Dense sowing and continuous flooding stress."
+  ],
+  "sources": [
+    "https://www.lsuagcenter.com/topics/crops/rice/diseases"
+  ]
+}

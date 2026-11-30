@@ -1,0 +1,50 @@
+{
+  "id": "grape_black_rot",
+  "name": "Grape black rot",
+  "sci": "Guignardia bidwellii",
+  "type": "fungal",
+  "crops": [
+    "grape"
+  ],
+  "summary": "Tan leaf spots with dark margins and black pycnidia; berries turn brown, shrivel and become black mummies.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 3,
+    "fruit_damage": 4,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "grape_downy_mildew",
+    "grape_powdery_mildew",
+    "anthracnose",
+    "botrytis"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Vine vigour and K affect berry quality; black rot is driven by inoculum and wet weather.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Tan spots with black dots (pycnidia) in the centre.",
+    "Berries shrivel into hard black mummies."
+  ],
+  "actions": [
+    "Remove mummies and dead wood; improve airflow.",
+    "Copper or sulfur protectants from early season; timing matters.",
+    "Keep the canopy open and avoid overhead irrigation."
+  ],
+  "avoid": [
+    "Leaving mummies on the vine or ground.",
+    "Spraying after berries are infected."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/black-rot/"
+  ]
+}

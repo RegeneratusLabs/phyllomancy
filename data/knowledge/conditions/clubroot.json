@@ -1,0 +1,58 @@
+{
+  "id": "clubroot",
+  "name": "Clubroot (brassicas)",
+  "sci": "Plasmodiophora brassicae",
+  "type": "fungal",
+  "crops": [
+    "brassica"
+  ],
+  "summary": "Wilting in heat, yellowing and stunting with swollen distorted roots; acid wet soil and long-lived spores.",
+  "tags": {
+    "wilting": 4,
+    "uniform_chlorosis": 3,
+    "stunting": 4,
+    "marginal_necrosis": 1
+  },
+  "context": {
+    "low_ph": 4,
+    "waterlogged": 3,
+    "monoculture": 3
+  },
+  "confused_with": [
+    "black_rot_brassica",
+    "boron_deficiency",
+    "root_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Liming to pH ~7 reduces clubroot severity; Ca and pH are the strongest environmental levers.",
+      "grade": "S"
+    },
+    {
+      "nutrient": "B",
+      "relation": "Boron is secondary; do not confuse with boron deficiency.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Swollen, distorted roots; plants pull easily",
+    "Soil pH below 6.5 and wet conditions"
+  ],
+  "actions": [
+    "Lime to raise pH toward 7 (but do not lime potatoes in the same rotation).",
+    "Rotate at least 4 years, ideally 7.",
+    "Improve drainage; control brassica weeds; sanitise boots and tools.",
+    "Choose resistant varieties.",
+    "Trichoderma/Bacillus are suppressive at best."
+  ],
+  "avoid": [
+    "Lime on potato land.",
+    "Moving soil on boots/machinery.",
+    "Short rotations."
+  ],
+  "sources": [
+    "https://www.extension.umd.edu/resource/club-root-found-brassica-crops",
+    "https://ipm.cahnr.uconn.edu/black-rot-on-cole-crop-transplants/"
+  ]
+}

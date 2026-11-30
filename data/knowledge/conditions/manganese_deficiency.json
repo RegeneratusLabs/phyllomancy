@@ -1,0 +1,53 @@
+{
+  "id": "manganese_deficiency",
+  "name": "Manganese deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Interveinal chlorosis on young leaves, often with necrotic flecks; high pH and high organic matter reduce availability.",
+  "tags": {
+    "interveinal_chlorosis": 4,
+    "young_leaves_first": 4,
+    "necrotic_spots": 2,
+    "stippling": 1,
+    "bilateral_symmetry": 2
+  },
+  "context": {
+    "high_ph": 4,
+    "low_om": 1,
+    "waterlogged": 1
+  },
+  "confused_with": [
+    "iron_deficiency",
+    "zinc_deficiency",
+    "manganese_toxicity",
+    "spider_mites"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Mn",
+      "relation": "High pH reduces Mn availability; Mn toxicity is also possible on acid/waterlogged soil.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Young leaves: interveinal chlorosis with necrotic flecks.",
+    "Soil pH high; leaf Mn low.",
+    "Toxicity shows brown speckling on older leaves on very acid soil."
+  ],
+  "actions": [
+    "Correct pH (usually lower it) and organic matter.",
+    "Foliar Mn for confirmed deficiency; soil application is largely wasted at high pH.",
+    "Do not apply Mn without a test — toxicity is real."
+  ],
+  "avoid": [
+    "Assuming Fe whenever young leaves are yellow.",
+    "Mn sprays on acid/waterlogged soil without a test."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "Mn"
+}

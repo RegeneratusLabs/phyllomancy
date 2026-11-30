@@ -1,0 +1,50 @@
+{
+  "id": "bacterial_soft_rot",
+  "name": "Bacterial soft rot",
+  "sci": "Pectobacterium/Dickeya spp.",
+  "type": "bacterial",
+  "crops": [
+    "*"
+  ],
+  "summary": "Mushy, foul-smelling rot, often after wounding or waterlogging; no fuzzy mould.",
+  "tags": {
+    "soft_rot": 5,
+    "water_soaked": 3,
+    "wilting": 2,
+    "fruit_damage": 3
+  },
+  "context": {
+    "warm_wet": 3,
+    "waterlogged": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "botrytis",
+    "sclerotinia_white_mold",
+    "anthracnose"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Low apoplastic calcium permits pectolytic maceration; delivery and handling matter more than sprays.",
+      "grade": "M-L"
+    }
+  ],
+  "confirm": [
+    "Foul smell, mushy tissue, no fuzzy mould.",
+    "Often starts at a wound or after heavy water."
+  ],
+  "actions": [
+    "Remove and destroy affected tissue; do not compost.",
+    "Improve drainage and airflow; avoid wounding and working wet.",
+    "Harvest and store in dry, cool conditions.",
+    "Clean containers and tools."
+  ],
+  "avoid": [
+    "Washing/soaking harvested produce in contaminated water.",
+    "Wounding wet tissue."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/bacterial-soft-rot/"
+  ]
+}

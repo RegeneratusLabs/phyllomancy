@@ -1,0 +1,50 @@
+{
+  "id": "cercospora_leaf_spot",
+  "name": "Cercospora leaf spot",
+  "sci": "Cercospora spp.",
+  "type": "fungal",
+  "crops": [
+    "soybean",
+    "beet",
+    "corn",
+    "*"
+  ],
+  "summary": "Circular spots with grey centres and dark margins; warm humid weather and residue-borne.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 2,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 3
+  },
+  "confused_with": [
+    "frogeye_leaf_spot",
+    "alternaria_leaf_spot",
+    "septoria_leaf_spot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "K sufficiency is associated with lower severity.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Grey centre with a dark margin, often with a tiny dot in the centre.",
+    "Warm humid weather."
+  ],
+  "actions": [
+    "Rotate and bury residue; choose resistant varieties.",
+    "Balanced K; avoid dense canopy.",
+    "No reliable organic fungicide — sanitation and genetics."
+  ],
+  "avoid": [
+    "Continuous host crop.",
+    "Overhead irrigation."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/frogeye-leaf-spot-of-soybean"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "frost_damage",
+  "name": "Frost / cold injury",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Water-soaked or blackened young tissue after a cold night; recovery depends on the growing point.",
+  "tags": {
+    "water_soaked": 3,
+    "dark_spots": 3,
+    "dieback": 2,
+    "young_leaves_first": 2,
+    "purple_tint": 2
+  },
+  "context": {
+    "cool_dry": 4
+  },
+  "confused_with": [
+    "late_blight",
+    "bacterial_spot",
+    "phosphorus_deficiency",
+    "cold_soil"
+  ],
+  "mineral": [
+    {
+      "nutrient": "P",
+      "relation": "Cold soil causes purple leaves that mimic P deficiency; warm the soil before diagnosing.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Cold night followed by collapse of exposed tissue.",
+    "Damage on the exposed face, not uniform across the field."
+  ],
+  "actions": [
+    "Protect with row covers, windbreaks and irrigation timing.",
+    "Do not fertilize damaged plants to 'push' recovery.",
+    "Prune dead tissue once new growth is visible; check the growing point.",
+    "Wait for recovery before replanting."
+  ],
+  "avoid": [
+    "Fertilizing a cold-damaged crop.",
+    "Replanting before the risk has passed."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

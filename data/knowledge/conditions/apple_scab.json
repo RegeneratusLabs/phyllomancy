@@ -1,0 +1,59 @@
+{
+  "id": "apple_scab",
+  "name": "Apple scab",
+  "sci": "Venturia inaequalis",
+  "type": "fungal",
+  "crops": [
+    "apple"
+  ],
+  "summary": "Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.",
+  "tags": {
+    "dark_spots": 4,
+    "necrotic_spots": 3,
+    "olive_spots": 0,
+    "premature_drop": 2,
+    "fruit_damage": 3,
+    "bilateral_symmetry": 1
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "overhead_irrigation": 1
+  },
+  "confused_with": [
+    "cedar_apple_rust",
+    "powdery_mildew",
+    "apple_black_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Lush N-driven growth is more susceptible to scab.",
+      "grade": "L"
+    },
+    {
+      "nutrient": "K",
+      "relation": "Potassium and calcium affect fruit skin quality, not scab infection.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Velvety olive-brown spots, not orange pustules",
+    "Fruit lesions become corky and cracked"
+  ],
+  "actions": [
+    "Rake and remove fallen leaves in autumn — this is the main inoculum source.",
+    "Prune for airflow and light; avoid overhead irrigation.",
+    "Choose scab-resistant cultivars where possible.",
+    "Apply sulfur or lime sulfur on a protectant schedule from bud break; copper only dormant.",
+    "Bacillus subtilis and Trichoderma can be part of a rotation."
+  ],
+  "avoid": [
+    "Leaving infected leaf litter under the tree.",
+    "Excessive nitrogen.",
+    "Expecting a cure after symptoms appear."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/apple/apple-scab/"
+  ]
+}

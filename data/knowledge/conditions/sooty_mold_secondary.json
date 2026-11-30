@@ -1,0 +1,45 @@
+{
+  "id": "sooty_mold_secondary",
+  "name": "Sooty mould (secondary)",
+  "sci": "Capnodium spp.",
+  "type": "fungal",
+  "crops": [
+    "*"
+  ],
+  "summary": "Black sooty coating on leaves and fruit growing on honeydew from sap-sucking insects. Treat the insect, not the mould.",
+  "tags": {
+    "sooty_mold": 5,
+    "honeydew": 3,
+    "visible_insects": 1,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "warm_dry": 1,
+    "humid": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "aphids",
+    "whitefly",
+    "scale_insects",
+    "mealybugs"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Black coating rubs off to reveal green leaf; sticky honeydew.",
+    "Look above for aphids, whitefly, scale or mealybugs."
+  ],
+  "actions": [
+    "Find and manage the honeydew producer (see aphid/whitefly/scale cards).",
+    "Wash the sooty mould off with a gentle soap spray if it is blocking light.",
+    "Control ants, which protect the insects.",
+    "Improve airflow."
+  ],
+  "avoid": [
+    "Spraying fungicides for sooty mould.",
+    "Ignoring the insects above."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7401.html"
+  ]
+}

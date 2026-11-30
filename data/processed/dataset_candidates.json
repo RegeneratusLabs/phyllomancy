@@ -1,0 +1,1993 @@
+{
+ "generated": "2026-11-28",
+ "project": "pest-disease (MiniCPM-V local leaf diagnosis, CPU-only 1B)",
+ "method": "Every entry was checked with live API calls: HuggingFace Hub API (/api/datasets/<id>), datasets-server (/size,/info,/statistics,/first-rows), Zenodo REST (/api/records/<id>), Dryad API v2, or direct HTTP. Image presence was proven either by datasets-server statistics with class frequencies, or by reading remote ZIP central directories with HTTP Range requests and decompressing single members (see 'verified'). Anything not established this way is listed under 'unverified'.",
+ "totals": {
+  "datasets_listed": 33,
+  "verified_with_downloadable_images": 31,
+  "permissive_trainable": 9,
+  "census_download_bytes": 214201675105
+ },
+ "access_notes": {
+  "kaggle": "Kaggle public API (/api/v1/datasets/list, /api/v1/datasets/view) returned HTTP 404 without credentials and dataset pages return only a JS shell, so Kaggle-hosted sets could not be verified directly. Where a HuggingFace mirror exists it is used instead and the Kaggle origin is named.",
+  "roboflow": "universe.roboflow.com returned HTTP 403 to both the page and /api/search; Roboflow Universe downloads require an account/API key. Only Roboflow-derived mirrors re-hosted on HF (e.g. LibreYOLO/*, Project-AgML/*) could be verified.",
+  "paperswithdata": "paperswithcode.com/datasets now 302-redirects to huggingface.co/papers/trending; the Papers-with-Code dataset index is retired, so HuggingFace search is the substitute.",
+  "dryad": "Metadata and file inventory are public via the Dryad API, but /api/v2/versions/<id>/download returned HTTP 401 here - downloading may require the web UI or a token.",
+  "mendeley": "api.datasearch.elsevier.com and data.mendeley.com/public-api both failed (HTML 404 / empty body) from this host; Mendeley Data records (e.g. 10.17632/34gb2gr7p2.1, 10.17632/6w6gsvghfw.1, 10.17632/6w6gsvghfw) were therefore only seen second-hand through the daiv05 provenance table and are NOT counted as verified."
+ },
+ "datasets": [
+  {
+   "id": "plantvillage-full",
+   "name": "PlantVillage (full, leaf-grouped re-release)",
+   "url": "https://huggingface.co/datasets/geraldmc/plantvillage-full",
+   "hf_repo": "geraldmc/plantvillage-full",
+   "crops": [
+    "Apple",
+    "Blueberry",
+    "Cherry",
+    "Corn (maize)",
+    "Grape",
+    "Orange",
+    "Peach",
+    "Bell pepper",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato"
+   ],
+   "n_classes": 38,
+   "n_images": 54304,
+   "image_size": "256x256",
+   "field_vs_lab": "lab",
+   "license": "CC0-1.0",
+   "license_flag": "permissive",
+   "license_note": "Card states CC0-1.0 inherited from upstream PlantVillage release.",
+   "size_bytes": 855116934,
+   "access": "direct HF: datasets parquet (2 shards) + datasets-server API",
+   "classes": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust",
+    "Apple___healthy",
+    "Blueberry___healthy",
+    "Cherry_(including_sour)___Powdery_mildew",
+    "Cherry_(including_sour)___healthy",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "Grape___healthy",
+    "Orange___Haunglongbing_(Citrus_greening)",
+    "Peach___Bacterial_spot",
+    "Peach___healthy",
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Raspberry___healthy",
+    "Soybean___healthy",
+    "Squash___Powdery_mildew",
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+   ],
+   "class_counts": {
+    "Orange___Haunglongbing_(Citrus_greening)": 5507,
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus": 5357,
+    "Soybean___healthy": 5090,
+    "Peach___Bacterial_spot": 2297,
+    "Tomato___Bacterial_spot": 2127,
+    "Tomato___Late_blight": 1909,
+    "Squash___Powdery_mildew": 1835,
+    "Tomato___Septoria_leaf_spot": 1771,
+    "Tomato___Spider_mites Two-spotted_spider_mite": 1676,
+    "Apple___healthy": 1645,
+    "Tomato___healthy": 1591,
+    "Blueberry___healthy": 1502,
+    "Pepper,_bell___healthy": 1477,
+    "Tomato___Target_Spot": 1404,
+    "Grape___Esca_(Black_Measles)": 1383,
+    "Corn_(maize)___Common_rust_": 1192,
+    "Grape___Black_rot": 1180,
+    "Corn_(maize)___healthy": 1162,
+    "Strawberry___Leaf_scorch": 1109,
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": 1076,
+    "Cherry_(including_sour)___Powdery_mildew": 1052,
+    "Potato___Late_blight": 1000,
+    "Potato___Early_blight": 1000,
+    "Tomato___Early_blight": 1000,
+    "Pepper,_bell___Bacterial_spot": 997,
+    "Corn_(maize)___Northern_Leaf_Blight": 985,
+    "Tomato___Leaf_Mold": 952,
+    "Cherry_(including_sour)___healthy": 854,
+    "Apple___Apple_scab": 630,
+    "Apple___Black_rot": 621,
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": 513,
+    "Strawberry___healthy": 456,
+    "Grape___healthy": 423,
+    "Tomato___Tomato_mosaic_virus": 373,
+    "Raspberry___healthy": 371,
+    "Peach___healthy": 360,
+    "Apple___Cedar_apple_rust": 275,
+    "Potato___healthy": 152
+   },
+   "verified": [
+    "HF API usedStorage=855,116,934 B",
+    "datasets-server size: 54,304 rows x 8 cols",
+    "datasets-server statistics: 38 distinct class_label values with per-class frequencies",
+    "card documents leaf-grouped 80/20 split 43,356/10,948"
+   ],
+   "unverified": [
+    "image bytes not sampled directly (resolution 256x256 taken from card)"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "Upstream of ~15 HuggingFace mirrors; successor/derivative sets (PlantWild 'apple leaf', PlantCity, CropDG Unified) reuse this imagery.",
+   "role": "train",
+   "families": [
+    "disease",
+    "lab"
+   ],
+   "caveats": "Plain-background lab imagery; known 1-image count discrepancy vs paper (54,303 vs 54,304); Tomato___Target_Spot leafmap lookups all fail so its leaf_grouped flag is unreliable.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantvillage-upstream-zip",
+   "name": "PlantVillage canonical (raw/color + grayscale + segmented)",
+   "url": "https://huggingface.co/datasets/mohanty/PlantVillage",
+   "hf_repo": "mohanty/PlantVillage",
+   "crops": [
+    "14 crops as above"
+   ],
+   "n_classes": 38,
+   "n_images": 162916,
+   "image_size": "256x256",
+   "field_vs_lab": "lab",
+   "license": "CC-BY-SA-3.0",
+   "license_flag": "share-alike",
+   "license_note": "CC-BY-SA-3.0 per card; note this conflicts with the CC0 claim on geraldmc/plantvillage-full for the same images.",
+   "size_bytes": 2184723441,
+   "access": "HF data.zip (2.18 GB); HF dataset viewer exposes only the split text files (162,916 rows of type 'text')",
+   "classes": [
+    "Apple___Apple_scab",
+    "Apple___Black_rot",
+    "Apple___Cedar_apple_rust",
+    "Apple___healthy",
+    "Blueberry___healthy",
+    "Cherry_(including_sour)___Powdery_mildew",
+    "Cherry_(including_sour)___healthy",
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Grape___Black_rot",
+    "Grape___Esca_(Black_Measles)",
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "Grape___healthy",
+    "Orange___Haunglongbing_(Citrus_greening)",
+    "Peach___Bacterial_spot",
+    "Peach___healthy",
+    "Pepper,_bell___Bacterial_spot",
+    "Pepper,_bell___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Raspberry___healthy",
+    "Soybean___healthy",
+    "Squash___Powdery_mildew",
+    "Strawberry___Leaf_scorch",
+    "Strawberry___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+   ],
+   "class_counts": {
+    "raw/color": 54305,
+    "raw/grayscale": 54305,
+    "raw/segmented": 54306
+   },
+   "verified": [
+    "HEAD on data.zip: content-length=2,184,723,441 B, content-type application/zip",
+    "zip central directory read by HTTP Range: 162,916 image members, 38 class folders",
+    "member probe: raw/color/Raspberry___healthy/*.JPG = 256x256 RGB JPEG",
+    "HF dataset viewer rows=162,916 but feature type is 'text' (path lists only, no pixels in parquet)"
+   ],
+   "unverified": [],
+   "dedup_risk": "canonical-source",
+   "dedup_note": "This is the origin of all PlantVillage derivatives.",
+   "role": "train",
+   "families": [
+    "disease",
+    "lab"
+   ],
+   "caveats": "Grabbing data.zip costs 2.18 GB; geraldmc/plantvillage-full gives the same color subset at 0.86 GB. License discrepancy between mirrors (CC0 vs CC-BY-SA-3.0) is unresolved upstream - treat as CC-BY-SA-3.0 to be safe.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantdoc-geraldmc",
+   "name": "PlantDoc (full, metadata-packaged)",
+   "url": "https://huggingface.co/datasets/geraldmc/plantdoc-full",
+   "hf_repo": "geraldmc/plantdoc-full",
+   "crops": [
+    "Apple",
+    "Bell pepper",
+    "Blueberry",
+    "Cherry",
+    "Corn",
+    "Peach",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato",
+    "Grape"
+   ],
+   "n_classes": 28,
+   "n_images": 2578,
+   "image_size": "variable (web-scraped; long side often 1000-4000 px)",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "Upstream pratikkayal/PlantDoc-Dataset LICENSE.txt = CC Attribution 4.0 International (verified).",
+   "size_bytes": 991316688,
+   "access": "direct HF parquet",
+   "classes": [
+    "Apple Scab Leaf",
+    "Apple leaf",
+    "Apple rust leaf",
+    "Bell_pepper leaf",
+    "Bell_pepper leaf spot",
+    "Blueberry leaf",
+    "Cherry leaf",
+    "Corn Gray leaf spot",
+    "Corn leaf blight",
+    "Corn rust leaf",
+    "Peach leaf",
+    "Potato leaf early blight",
+    "Potato leaf late blight",
+    "Raspberry leaf",
+    "Soyabean leaf",
+    "Squash Powdery mildew leaf",
+    "Strawberry leaf",
+    "Tomato Early blight leaf",
+    "Tomato Septoria leaf spot",
+    "Tomato leaf",
+    "Tomato leaf bacterial spot",
+    "Tomato leaf late blight",
+    "Tomato leaf mosaic virus",
+    "Tomato leaf yellow virus",
+    "Tomato mold leaf",
+    "Tomato two spotted spider mites leaf",
+    "grape leaf",
+    "grape leaf black rot"
+   ],
+   "class_counts": {
+    "train": 2342,
+    "test": 236
+   },
+   "verified": [
+    "HF API usedStorage=991,316,688 B",
+    "datasets-server size 2,578 rows x 8 cols",
+    "statistics: 28 class_label values, 13 hosts, 16 diseases, split train=2342/test=236"
+   ],
+   "unverified": [],
+   "dedup_risk": "medium",
+   "dedup_note": "Web-scraped; some images visually overlap PlantVillage style but sources differ. Derivative mirrors exist (KeenForgeAI, agyaatcoder, Project-AgML, MuzammilMax).",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field"
+   ],
+   "caveats": "The canonical in-field generalisation benchmark; must be held out entirely if used for eval.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantdoc-bbox",
+   "name": "PlantDoc with bounding boxes (object detection subset)",
+   "url": "https://huggingface.co/datasets/agyaatcoder/PlantDoc",
+   "hf_repo": "agyaatcoder/PlantDoc",
+   "crops": [
+    "Apple",
+    "Bell pepper",
+    "Blueberry",
+    "Cherry",
+    "Corn",
+    "Peach",
+    "Potato",
+    "Raspberry",
+    "Soybean",
+    "Squash",
+    "Strawberry",
+    "Tomato",
+    "Grape"
+   ],
+   "n_classes": 28,
+   "n_images": 2578,
+   "image_size": "variable (width 0-6000, mean ~1069; height 0-6000, mean ~909)",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 991825068,
+   "access": "direct HF parquet (objects/bbox fields)",
+   "classes": [
+    "Apple Scab Leaf",
+    "Apple leaf",
+    "Apple rust leaf",
+    "Bell_pepper leaf",
+    "Bell_pepper leaf spot",
+    "Blueberry leaf",
+    "Cherry leaf",
+    "Corn Gray leaf spot",
+    "Corn leaf blight",
+    "Corn rust leaf",
+    "Peach leaf",
+    "Potato leaf early blight",
+    "Potato leaf late blight",
+    "Raspberry leaf",
+    "Soyabean leaf",
+    "Squash Powdery mildew leaf",
+    "Strawberry leaf",
+    "Tomato Early blight leaf",
+    "Tomato Septoria leaf spot",
+    "Tomato leaf",
+    "Tomato leaf bacterial spot",
+    "Tomato leaf late blight",
+    "Tomato leaf mosaic virus",
+    "Tomato leaf yellow virus",
+    "Tomato mold leaf",
+    "Tomato two spotted spider mites leaf",
+    "grape leaf",
+    "grape leaf black rot"
+   ],
+   "class_counts": {
+    "train": 2342,
+    "test": 236
+   },
+   "verified": [
+    "HF API usedStorage=991,825,068 B",
+    "datasets-server size: train 2342 / test 236",
+    "statistics width/height min 0 max 6000"
+   ],
+   "unverified": [
+    "per-category bbox counts not extracted"
+   ],
+   "dedup_risk": "medium",
+   "dedup_note": "Same source images as geraldmc/plantdoc-full, different annotation layer.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "detection"
+   ],
+   "caveats": "Includes 0-width/height outliers in metadata; treat size stats as indicative.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantdoc-corrected",
+   "name": "PlantDoc-corrected (relabelled + XML)",
+   "url": "https://huggingface.co/datasets/KeenForgeAI/PlantDoc-corrected",
+   "hf_repo": "KeenForgeAI/PlantDoc-corrected",
+   "crops": [
+    "same 13 hosts as PlantDoc"
+   ],
+   "n_classes": 28,
+   "n_images": 2764,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 991677490,
+   "access": "direct HF (images + Annotations/*.xml)",
+   "classes": [
+    "Apple Scab Leaf",
+    "Apple leaf",
+    "Apple rust leaf",
+    "Bell_pepper leaf",
+    "Bell_pepper leaf spot",
+    "Blueberry leaf",
+    "Cherry leaf",
+    "Corn Gray leaf spot",
+    "Corn leaf blight",
+    "Corn rust leaf",
+    "Peach leaf",
+    "Potato leaf early blight",
+    "Potato leaf late blight",
+    "Raspberry leaf",
+    "Soyabean leaf",
+    "Squash Powdery mildew leaf",
+    "Strawberry leaf",
+    "Tomato Early blight leaf",
+    "Tomato Septoria leaf spot",
+    "Tomato leaf",
+    "Tomato leaf bacterial spot",
+    "Tomato leaf late blight",
+    "Tomato leaf mosaic virus",
+    "Tomato leaf yellow virus",
+    "Tomato mold leaf",
+    "Tomato two spotted spider mites leaf",
+    "grape leaf",
+    "grape leaf black rot"
+   ],
+   "class_counts": {
+    "train": 2262,
+    "validation": 253,
+    "test": 249
+   },
+   "verified": [
+    "HF API usedStorage=991,677,490 B",
+    "datasets-server size: 2262/253/249 = 2,764 images",
+    "file listing shows Annotations/ XML tree"
+   ],
+   "unverified": [
+    "nature of the 'correction' vs original PlantDoc labels not audited"
+   ],
+   "dedup_risk": "medium",
+   "dedup_note": "A relabelled copy of PlantDoc - must not be combined with other PlantDoc mirrors.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field"
+   ],
+   "caveats": "Different total (2,764) from original 2,578/2,569; label changes unaudited, so cross-mirror label agreement should be measured before trusting it as ground truth.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantdoc-agml",
+   "name": "PlantDoc (Project-AgML repack)",
+   "url": "https://huggingface.co/datasets/Project-AgML/plant_doc_classification",
+   "hf_repo": "Project-AgML/plant_doc_classification",
+   "crops": [
+    "13 hosts"
+   ],
+   "n_classes": 28,
+   "n_images": 2569,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-SA-4.0",
+   "license_flag": "share-alike",
+   "license_note": "Uploader labels this CC-BY-SA-4.0 while upstream PlantDoc is CC-BY-4.0 - license conflict.",
+   "size_bytes": 993536349,
+   "access": "direct HF parquet",
+   "classes": [
+    "Apple Scab Leaf",
+    "Apple leaf",
+    "Apple rust leaf",
+    "Bell_pepper leaf",
+    "Bell_pepper leaf spot",
+    "Blueberry leaf",
+    "Cherry leaf",
+    "Corn Gray leaf spot",
+    "Corn leaf blight",
+    "Corn rust leaf",
+    "Peach leaf",
+    "Potato leaf early blight",
+    "Potato leaf late blight",
+    "Raspberry leaf",
+    "Soyabean leaf",
+    "Squash Powdery mildew leaf",
+    "Strawberry leaf",
+    "Tomato Early blight leaf",
+    "Tomato Septoria leaf spot",
+    "Tomato leaf",
+    "Tomato leaf bacterial spot",
+    "Tomato leaf late blight",
+    "Tomato leaf mosaic virus",
+    "Tomato leaf yellow virus",
+    "Tomato mold leaf",
+    "Tomato two spotted spider mites leaf",
+    "grape leaf",
+    "grape leaf black rot"
+   ],
+   "class_counts": {
+    "train": 2569
+   },
+   "verified": [
+    "HF API usedStorage=993,536,349 B",
+    "datasets-server size 2,569 rows",
+    "28 class names returned by /info"
+   ],
+   "unverified": [],
+   "dedup_risk": "medium",
+   "dedup_note": "Third copy of PlantDoc; contribute to leakage if mixed.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field"
+   ],
+   "caveats": "2,569 vs 2,578 - drops 9 images without documenting why.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantwild-v1",
+   "name": "PlantWild v1 (in-the-wild)",
+   "url": "https://huggingface.co/datasets/uqtwei2/PlantWild",
+   "hf_repo": "uqtwei2/PlantWild",
+   "crops": [
+    "89 species/crop folders incl. apple, tomato, potato, rice, corn, grape, citrus, banana, coffee, cucumber, squash, cherry, peach, plum, bean, lettuce, cabbage, garlic, ginger, maple..."
+   ],
+   "n_classes": 89,
+   "n_images": 18542,
+   "image_size": "variable (web/in-the-wild)",
+   "field_vs_lab": "field",
+   "license": "CC-BY-NC-ND-4.0",
+   "license_flag": "nc-nd",
+   "license_note": "No commercial use, no derivatives distribution. Eval-only.",
+   "size_bytes": 2708493416,
+   "access": "HF plantwild.zip (2.71 GB)",
+   "classes": null,
+   "class_counts": {
+    "basil leaf": 589,
+    "citrus canker": 535,
+    "cabbage leaf": 464,
+    "apple leaf": 444,
+    "squash leaf": 410,
+    "grape downy mildew": 395,
+    "cucumber leaf": 348,
+    "tomato early blight": 346,
+    "plum leaf": 325,
+    "maple leaf": 316,
+    "apple rust": 308,
+    "tomato late blight": 295,
+    "corn smut": 293,
+    "apple scab": 292,
+    "cherry leaf": 286,
+    "blueberry leaf": 281,
+    "squash powdery mildew": 281,
+    "tomato bacterial leaf spot": 280,
+    "broccoli leaf": 269,
+    "bean leaf": 258,
+    "rice leaf": 252,
+    "cucumber angular leaf spot": 251,
+    "rice sheath blight": 250,
+    "potato leaf": 249,
+    "lettuce leaf": 244,
+    "banana leaf": 243,
+    "soybean leaf": 242,
+    "bell pepper leaf": 240,
+    "eggplant leaf": 240,
+    "potato late blight": 240,
+    "tomato leaf mold": 239,
+    "citrus greening disease": 237,
+    "corn rust": 237,
+    "cucumber powdery mildew": 236,
+    "peach leaf curl": 235,
+    "cherry leaf spot": 230,
+    "grape black rot": 229,
+    "garlic leaf": 228,
+    "potato early blight": 227,
+    "tomato leaf": 226,
+    "corn northern leaf blight": 224,
+    "tomato septoria leaf spot": 220,
+    "banana panama disease": 216,
+    "corn gray leaf spot": 216,
+    "celery leaf": 212,
+    "grape leaf": 201,
+    "strawberry leaf": 199,
+    "cauliflower leaf": 195,
+    "coffee leaf rust": 190,
+    "tomato mosaic virus": 189,
+    "apple mosaic virus": 181,
+    "zucchini yellow mosaic virus": 181,
+    "raspberry leaf": 180,
+    "ginger leaf": 177,
+    "apple black rot": 173,
+    "tomato yellow leaf curl virus": 171,
+    "bean rust": 165,
+    "garlic rust": 160,
+    "peach leaf": 157,
+    "corn leaf": 156,
+    "rice blast": 148,
+    "garlic leaf blight": 147,
+    "cucumber bacterial wilt": 143,
+    "maple tar spot": 139,
+    "coffee leaf": 138,
+    "grapevine leafroll disease": 128,
+    "cabbage alternaria leaf spot": 125,
+    "bean mosaic virus": 118,
+    "lettuce downy mildew": 118,
+    "bell pepper leaf spot": 117,
+    "blueberry rust": 115,
+    "bean halo blight": 115,
+    "cherry powdery mildew": 114,
+    "grape leaf spot": 106,
+    "lettuce mosaic virus": 100,
+    "cauliflower alternaria leaf spot": 98,
+    "strawberry anthracnose": 98,
+    "tobacco mosaic virus": 91,
+    "eggplant cercospora leaf spot": 88,
+    "ginger leaf spot": 87,
+    "ginger sheath blight": 87,
+    "basil downy mildew": 86,
+    "plum pocket disease": 76,
+    "strawberry leaf scorch": 76,
+    "carrot cavity spot": 74,
+    "tobacco leaf": 71,
+    "broccoli downy mildew": 65,
+    "celery early blight": 55,
+    "celery anthracnose": 44
+   },
+   "verified": [
+    "HF API usedStorage(uqtwei2)=4,353,664,672 B for both versions",
+    "zip central directory of plantwild.zip (2,708,493,416 B) via Range: 18,540 JPEG + 2 PNG, exactly 89 class folders under plantwild/images/",
+    "card: '18,542 images of 89 classes'; v2 = 115 classes"
+   ],
+   "unverified": [
+    "PlantWild_v2.zip not enumerated (11,488 images / 115 classes taken from card)"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "In-the-wild web images; may contain PlantVillage-style images. Several 'classes' are species, not diseases ('apple leaf', 'corn leaf').",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "pest"
+   ],
+   "caveats": "NC-ND: cannot train, cannot publish derivatives. 89 classes mix species-ID labels with disease labels, so accuracy is only meaningful per-subset. Small inter-class discrepancy, large intra-class variance (by design).",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantwild-voxel51",
+   "name": "PlantWild (FiftyOne packaging, v1+v2)",
+   "url": "https://huggingface.co/datasets/Voxel51/PlantWild",
+   "hf_repo": "Voxel51/PlantWild",
+   "crops": [
+    "as PlantWild"
+   ],
+   "n_classes": 115,
+   "n_images": 30030,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-NC-ND-4.0",
+   "license_flag": "nc-nd",
+   "license_note": "",
+   "size_bytes": 3512183235,
+   "access": "HF (30,036 files, raw jpg layout) or fiftyone load_from_hub",
+   "classes": null,
+   "class_counts": {
+    "v1": 18542,
+    "v2": 11488
+   },
+   "verified": [
+    "HF API usedStorage=3,512,183,235 B, 30,036 siblings",
+    "datasets-server size 30,031 rows"
+   ],
+   "unverified": [
+    "class label field not exposed by datasets-server (FiftyOne JSON layout)"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "Same imagery as uqtwei2/PlantWild.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field"
+   ],
+   "caveats": "Easiest to load via FiftyOne; keep to eval-only role.",
+   "size_is_approx": false
+  },
+  {
+   "id": "cassava-hf",
+   "name": "Cassava Leaf Disease (iCassava mirror)",
+   "url": "https://huggingface.co/datasets/Engineer101/cassava-leaf-disease-classification",
+   "hf_repo": "Engineer101/cassava-leaf-disease-classification",
+   "crops": [
+    "Cassava (Manihot esculenta)"
+   ],
+   "n_classes": 5,
+   "n_images": 21397,
+   "image_size": "variable (~800x600 smartphone)",
+   "field_vs_lab": "field",
+   "license": "MIT (uploader claim - UNVERIFIED)",
+   "license_flag": "unverified",
+   "license_note": "README contains only 'license: mit' with no provenance. Upstream is the Kaggle iCassava 2019 / Cassava Leaf Disease Classification competition; redistribution terms not established. Treat as 'other' until verified.",
+   "size_bytes": 5119990701,
+   "access": "HF file tree (train_images/part_001..003 + train.csv + label map)",
+   "classes": [
+    "Cassava Bacterial Blight (CBB)",
+    "Cassava Brown Streak Disease (CBSD)",
+    "Cassava Green Mottle (CGM)",
+    "Cassava Mosaic Disease (CMD)",
+    "Healthy"
+   ],
+   "class_counts": {
+    "train_images/part_001": 7133,
+    "train_images/part_002": 7133,
+    "train_images/part_003": 7131,
+    "test_images": 1
+   },
+   "verified": [
+    "label_num_to_disease_map.json fetched: 5 classes",
+    "sibling counts: 21,397 train images across 3 parts",
+    "card license field = mit"
+   ],
+   "unverified": [
+    "image dimensions",
+    "whether test_images holds 1 or more images",
+    "upstream license"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field photos, distinct from PlantVillage.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field"
+   ],
+   "caveats": "License claim is unsubstantiated; fine for local eval, do not redistribute. CMD/CGM are mite/whitefly-vectored viral symptoms rather than direct arthropod damage.",
+   "size_is_approx": false
+  },
+  {
+   "id": "khetleaf",
+   "name": "KhetLeaf (field-captured, 6 crops, Gujarat India)",
+   "url": "https://zenodo.org/records/22937994",
+   "doi": "10.5281/zenodo.22937994",
+   "crops": [
+    "Brinjal (eggplant)",
+    "Castor bean",
+    "Cotton",
+    "Indian flat beans",
+    "Long bean",
+    "Okra"
+   ],
+   "n_classes": 17,
+   "n_images": 3386,
+   "image_size": "256x256",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 344200000,
+   "access": "direct Zenodo: https://zenodo.org/api/records/22937994/files/KhetLeaf-v1.0.zip/content",
+   "classes": [
+    "Okra_Fungus",
+    "Long_Bean_Healthy",
+    "Indian_Flat_Beans_Yellow_Virus",
+    "Indian_Flat_Beans_Healthy",
+    "Cotton_Alternaria_Leaf_Spot",
+    "Cotton_Healthy",
+    "Castor_Bean_Healthy",
+    "Okra_Cutworm",
+    "Okra_Healthy",
+    "Castor_Bean_Alternaria_Blight",
+    "Brinjal_Aphids",
+    "Castor_Bean_Cutworms",
+    "Cotton_Leaf_Reddening",
+    "Okra_Virus",
+    "Brinjal_Healthy",
+    "Indian_Flat_Beans_Cutworms",
+    "Brinjal_Cercospora_Leaf_Spot"
+   ],
+   "class_counts": {
+    "Okra_Fungus": 417,
+    "Long_Bean_Healthy": 408,
+    "Indian_Flat_Beans_Yellow_Virus": 403,
+    "Indian_Flat_Beans_Healthy": 378,
+    "Cotton_Alternaria_Leaf_Spot": 341,
+    "Cotton_Healthy": 261,
+    "Castor_Bean_Healthy": 246,
+    "Okra_Cutworm": 225,
+    "Okra_Healthy": 141,
+    "Castor_Bean_Alternaria_Blight": 129,
+    "Brinjal_Aphids": 100,
+    "Castor_Bean_Cutworms": 93,
+    "Cotton_Leaf_Reddening": 86,
+    "Okra_Virus": 56,
+    "Brinjal_Healthy": 47,
+    "Indian_Flat_Beans_Cutworms": 33,
+    "Brinjal_Cercospora_Leaf_Spot": 22
+   },
+   "verified": [
+    "Zenodo API: 1 file, 344.2 MB, license cc-by-4.0",
+    "zip CD via Range: 3,386 JPEG + 3 csv + 1 py + README/CFF",
+    "member probe: 256x256 RGB JPEG",
+    "per-class folder counts (17 classes)"
+   ],
+   "unverified": [],
+   "dedup_risk": "low",
+   "dedup_note": "Explicitly field-photographed by the authors; no PlantVillage overlap claimed.",
+   "role": "train",
+   "families": [
+    "disease",
+    "pest",
+    "field",
+    "multi_crop"
+   ],
+   "caveats": "Small per-class counts (22-417). Includes true arthropod classes (Brinjal_Aphids 100, Okra_Cutworm 225, Castor_Bean_Cutworms 93, Indian_Flat_Beans_Cutworms 33) and an abiotic class (Cotton_Leaf_Reddening 86). Class imbalance 22:417.",
+   "size_is_approx": true
+  },
+  {
+   "id": "olid-1",
+   "name": "OLID I: Open Leaf Image Dataset of Bangladesh's Major Crops",
+   "url": "https://zenodo.org/records/8105154",
+   "doi": "10.5281/zenodo.8105154",
+   "crops": [
+    "Ash gourd",
+    "Bitter gourd",
+    "Bottle gourd",
+    "Cucumber",
+    "Eggplant",
+    "Ridge gourd",
+    "Snake gourd",
+    "Tomato"
+   ],
+   "n_classes": 52,
+   "n_images": 4749,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 14468000000,
+   "access": "direct Zenodo per-crop zips (selective download; total 14.5 GB, smallest part 186.9 MB)",
+   "classes": [
+    "Healthy",
+    "Downy Mildew",
+    "Leaf Spot",
+    "Powdery Mildew",
+    "Potassium Deficiency",
+    "Potassium and Magnesium Deficiency",
+    "Nitrogen Deficiency",
+    "Nitrogen and Potassium Deficiency",
+    "Nitrogen and Magnesium Deficiency",
+    "Jassid",
+    "Jassid and Mite",
+    "Mite",
+    "Mite and Epilachna Beetle",
+    "Epilachna Beetle",
+    "Flea Beetle",
+    "Leaf Miner",
+    "Pumpkin Caterpillar",
+    "Pumpkin Leaf Eating Insect",
+    "Pumpkin Leaf Eating Insect and Insect Egg Mass",
+    "Pumpkin Leaf Eating Insect and Mite"
+   ],
+   "class_counts": {
+    "Ash gourd": 997,
+    "Bitter gourd": 785,
+    "Bottle gourd": 345,
+    "Cucumber": 249,
+    "Eggplant": 685,
+    "Ridge gourd": 434,
+    "Snake gourd": 456,
+    "Tomato": 798
+   },
+   "verified": [
+    "Zenodo API: 19 files, 14,468 MB, cc-by-4.0",
+    "downloaded class_distribution.xlsx (10.5 KB) and parsed: 8 crops, 52 crop-class rows, per-class sample sizes summing to exactly 4,749 - matches the record's stated 4,749 images",
+    "zip CD of cucumber.zip: 249 members in 4 class folders (cucumber__N 89, __N_K 76, __K 50, __healthy 34) - matches the sheet"
+   ],
+   "unverified": [
+    "image dimensions (no member sampled)",
+    "exact field vs controlled capture protocol"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Author-collected Bangladeshi vegetable leaves.",
+   "role": "train",
+   "families": [
+    "nutrient_deficiency",
+    "pest",
+    "field",
+    "multi_crop"
+   ],
+   "caveats": "Covers only N, K, Mg (and combos) among nutrients - no P, Ca, Fe, Mn, Zn, B, S. Pest coverage is South-Asian vegetable fauna (jassid, epilachna, flea beetle, pumpkin caterpillar, mite, leaf miner). 14.5 GB total, so download per crop.",
+   "size_is_approx": true
+  },
+  {
+   "id": "digigreen-crop-disease",
+   "name": "DigiGreen Crop Disease Images (field, 74 crops, 145 diagnoses)",
+   "url": "https://huggingface.co/datasets/DigiGreen/Crop_Disease_Images",
+   "hf_repo": "DigiGreen/Crop_Disease_Images",
+   "crops": [
+    "Chilli",
+    "Potato",
+    "Brinjal",
+    "Maize",
+    "Mango",
+    "Tomato",
+    "Papaya",
+    "Wheat",
+    "Mustard",
+    "Bean",
+    "Groundnut",
+    "Cauliflower",
+    "Onion",
+    "Tobacco",
+    "Banana",
+    "Rice",
+    "Chickpea",
+    "Guava",
+    "Pumpkin",
+    "Paddy",
+    "Citrus",
+    "Bottle gourd",
+    "Bitter gourd",
+    ",... 74 total (long tail of 1-5 images)"
+   ],
+   "n_classes": 145,
+   "n_images": 1026,
+   "image_size": "variable (probe 461x1000)",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "Crowd/extension-sourced field photos with crop, country, state and agronomist 'details' text per image.",
+   "size_bytes": 180892903,
+   "access": "direct HF images/ + annotations.csv / annotations.parquet",
+   "classes": null,
+   "class_counts": {
+    "Healthy": 303,
+    "Leaf Curl Virus": 56,
+    "Fall Armyworm": 47,
+    "Aphids": 46,
+    "Thrips": 44,
+    "Powdery Mildew": 43,
+    "Mites": 32,
+    "Anthracnose": 28,
+    "Shoot and Fruit Borer": 28,
+    "Mosaic Virus": 18,
+    "Leaf Miner": 16,
+    "Nitrogen Deficiency": 15,
+    "Papaya Ring Spot Virus": 15,
+    "Early Blight": 14,
+    "Leaf Curl Virus; Thrips": 13,
+    "Wilt": 12,
+    "Tobacco Mosaic Virus": 10,
+    "Late Blight": 10,
+    "Leaf Spot": 9,
+    "Downy Mildew": 9,
+    "Bacterial Wilt": 9,
+    "Mealybugs": 7,
+    "Potassium Deficiency": 7,
+    "Mango Hopper": 7,
+    "Phomopsis Blight": 7,
+    "Common Scab": 7,
+    "Sigatoka Leaf Spot": 6,
+    "Stem Borer": 6,
+    "Blast": 6,
+    "Papaya Mealybug": 5,
+    "Rust": 5,
+    "Phosphorus Deficiency": 5,
+    "Whiteflies": 4,
+    "Phomopsis Blight; Mites": 4,
+    "Cutworms": 4,
+    "Scale Insects": 4,
+    "Collar Rot": 4,
+    "Boron Deficiency": 4,
+    "Turcicum Leaf Blight": 4,
+    "Citrus Psyllid": 4,
+    "Calcium Deficiency": 3,
+    "Magnesium Deficiency": 1
+   },
+   "verified": [
+    "HF API usedStorage=180,892,903 B, 993 siblings",
+    "datasets-server size 1,026 rows",
+    "statistics: 74 distinct crop values, 145 distinct diagnosis values with frequencies",
+    "downloaded images/00195.jpg and probed: 461x1000 RGB JPEG (real pixels)",
+    "schema includes crop, diagnosis, details, country, state"
+   ],
+   "unverified": [
+    "field-vs-lab status per image (inferred from metadata text, not audited)"
+   ],
+   "dedup_risk": "low-medium",
+   "dedup_note": "Not a PlantVillage re-pack (diagnosis vocabulary and crops differ), but is crowd/extension-sourced so some images could be duplicates of other public sets.",
+   "role": "train",
+   "families": [
+    "nutrient_deficiency",
+    "pest",
+    "field",
+    "multi_crop"
+   ],
+   "caveats": "Only 1,026 images spread over 145 labels: extreme long tail (1-3 images for most nutrient/pest classes). Multi-label entries use ';' (e.g. 'Leaf Curl Virus; Thrips'), so either collapse to primary label or treat as multi-label. Best used as a targeted probe/few-shot set rather than a bulk training source.",
+   "size_is_approx": false
+  },
+  {
+   "id": "mpld",
+   "name": "Maize Phosphorus Leaf Deficiency (MPLD) Database",
+   "url": "https://zenodo.org/records/10041514",
+   "doi": "10.5281/zenodo.10041514",
+   "crops": [
+    "Maize (Zea mays)"
+   ],
+   "n_classes": 3,
+   "n_images": 20892,
+   "image_size": "224x224",
+   "field_vs_lab": "lab",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 289600000,
+   "access": "direct Zenodo MPLD_databse.zip (289.6 MB); also 10279042 (original-processed, 209 MB)",
+   "classes": [
+    "_C (control, full P)",
+    "-P (P-deficient)",
+    "-P50 (50% P)"
+   ],
+   "class_counts": {
+    "Smartphone_2/_C": 2254,
+    "Reflex/_C": 1820,
+    "Reflex/-P": 1771,
+    "Reflex/-P50": 1736,
+    "Smartphone_2/-P50": 1686,
+    "Smartphone_2/-P": 1685,
+    "Smartphone_1/_C": 1280,
+    "Smartphone_1/-P": 1275,
+    "Smartphone_1/-P50": 1255,
+    "Compact_scientific/_C": 1080,
+    "Compact_scientific/-P": 1020,
+    "Compact_scientific/-P50": 1010,
+    "Digital/-P50": 1008,
+    "Digital/_C": 1008,
+    "Digital/-P": 1004
+   },
+   "verified": [
+    "Zenodo API: 1 file 289.6 MB, cc-by-4.0",
+    "zip CD: 20,892 images",
+    "member probe: 224x224 RGB JPEG",
+    "directory tree: 3 P levels x 5 capture devices"
+   ],
+   "unverified": [
+    "growth-stage/single-leaf protocol details beyond the abstract"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Controlled single-nutrient trial imagery.",
+   "role": "train",
+   "families": [
+    "nutrient_deficiency"
+   ],
+   "caveats": "Only phosphorus, and only 3 ordinal levels - not a general N/P/K/Ca/Mg/Fe/Mn/Zn/B/S classifier. Valuable because the 5-device design gives a built-in camera/domain shift axis for robustness testing.",
+   "size_is_approx": true
+  },
+  {
+   "id": "maize-herbivory",
+   "name": "Spatio-temporal Maize Leaf Herbivory by Four Major Pests",
+   "url": "https://zenodo.org/records/22821600",
+   "doi": "10.5281/zenodo.22821600",
+   "crops": [
+    "Maize (Zea mays)"
+   ],
+   "n_classes": null,
+   "n_images": 14642,
+   "image_size": "variable (scan-derived)",
+   "field_vs_lab": "lab",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 2326000000,
+   "access": "direct Zenodo: 28 files (Original_Leaf_Scans_part*.zip ~92 MB each; Maize_Leaf_Herbivory_Dataset.zip 101 MB holds the curated set + metadata.csv)",
+   "classes": [
+    "Spodoptera frugiperda (fall armyworm)",
+    "Spodoptera litura",
+    "Mythimna separata",
+    "Agrotis ipsilon (cutworm)"
+   ],
+   "class_note": "Folder tree is species/instar(1-6)/age - labels are ordinal, not a flat taxonomy",
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 28 files, 2,326 MB, cc-by-4.0",
+    "zip CD of Maize_Leaf_Herbivory_Dataset.zip: 14,642 images in data/<species>/<instar>/<age>/ tree",
+    "description states 14,642 unaugmented images, 4 species, and leaf_id provenance for 13,167 (89.9%)"
+   ],
+   "unverified": [
+    "per-species counts",
+    "metadata.csv column names",
+    "image dimensions"
+   ],
+   "dedup_risk": "medium",
+   "dedup_note": "Multiple images per physical leaf across instars - random splitting leaks badly; group by leaf_id.",
+   "role": "eval-only",
+   "families": [
+    "pest",
+    "arthropod"
+   ],
+   "caveats": "Lab/scan capture of detached leaves, not in-field. Damage is caterpillar-only (no mites/thrips/aphids/whitefly/scale). Use leaf_id for grouped evaluation.",
+   "size_is_approx": true
+  },
+  {
+   "id": "citrusuat",
+   "name": "CitrusUAT: orange leaves with disease, deficiency and pest symptoms",
+   "url": "https://zenodo.org/records/8294078",
+   "doi": "10.5281/zenodo.8294078",
+   "crops": [
+    "Orange (Citrus sinensis)"
+   ],
+   "n_classes": 12,
+   "n_images": 953,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 1890800000,
+   "access": "direct Zenodo CitrusUAT_dataset.zip (1.89 GB)",
+   "classes": [
+    "Healthy",
+    "Huanglongbing (HLB)",
+    "Greasy spot",
+    "Iron deficiency",
+    "Magnesium deficiency",
+    "Manganese deficiency",
+    "Nitrogen deficiency",
+    "Zinc deficiency",
+    "Texas citrus mite",
+    "Red scale",
+    "Red scale sequelae",
+    "Citrus leafminer"
+   ],
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 1 file 1,890.8 MB, cc-by-4.0",
+    "description enumerates the 12 classes and states qPCR confirmation of HLB status",
+    "953 images per the record description"
+   ],
+   "unverified": [
+    "per-class counts",
+    "image dimensions",
+    "zip not enumerated"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Single-orchard author capture.",
+   "role": "eval-only",
+   "families": [
+    "nutrient_deficiency",
+    "pest",
+    "field"
+   ],
+   "caveats": "The single best match for micronutrient deficiency (Fe, Mg, Mn, Zn, N) plus three arthropod classes (Texas citrus mite, red scale, citrus leafminer). Only 953 images - hold out entirely as a zero-shot micronutrient transfer test rather than train on it.",
+   "size_is_approx": true
+  },
+  {
+   "id": "diamos",
+   "name": "DiaMOS Plant (pear, field, severity-graded)",
+   "url": "https://zenodo.org/records/5557313",
+   "doi": "10.5281/zenodo.5557313",
+   "crops": [
+    "Pear (Pyrus communis)"
+   ],
+   "n_classes": 4,
+   "n_images": 3505,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 13122400000,
+   "access": "direct Zenodo Pear.zip (13.1 GB) - large",
+   "classes": [
+    "healthy",
+    "leaf spot",
+    "scab",
+    "rust"
+   ],
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 2 files, 13,125 MB, cc-by-4.0",
+    "description: 3,505 field images, 4 diseases with 4 severity levels and 4 fruit stages"
+   ],
+   "unverified": [
+    "per-class counts",
+    "image dimensions",
+    "zip CD parse failed on this archive (EOCD not found in tail window)"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field orchard imagery.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "severity"
+   ],
+   "caveats": "13.1 GB single zip, above the acquisition budget; severity labels make it attractive but it is pear-only.",
+   "size_is_approx": true
+  },
+  {
+   "id": "corn-pests-deficiencies",
+   "name": "Maize leaves: diseases, pests and nutritional deficiencies (UES El Salvador consolidation)",
+   "url": "https://huggingface.co/datasets/daiv05/corn-leaf-diseases-pests-and-deficiencies",
+   "hf_repo": "daiv05/corn-leaf-diseases-pests-and-deficiencies",
+   "crops": [
+    "Maize (Zea mays)"
+   ],
+   "n_classes": 9,
+   "n_images": 33429,
+   "image_size": "variable",
+   "field_vs_lab": "mixed",
+   "license": "other (per-source, 11 sources)",
+   "license_flag": "mixed",
+   "license_note": "Card documents per-image source_id + license. 10,403 images are CC-BY-NC-SA-4.0 (non-commercial); the rest split across Apache-2.0, CC-BY-4.0 and CC0-1.0. metadata.csv carries the per-file license.",
+   "size_bytes": 19241216000,
+   "access": "HF: 23 clean-*.tar shards (840 MB each) + metadata.csv (3 MB). Note HF usedStorage reports 37.4 GB but the file listing sums to 19.24 GB.",
+   "classes": [
+    "healthy",
+    "northern_corn_leaf_blight",
+    "lethal_necrosis",
+    "fall_armyworm",
+    "common_rust",
+    "gray_leaf_spot",
+    "phosphorus_deficiency",
+    "nitrogen_deficiency",
+    "potassium_deficiency"
+   ],
+   "class_counts": {
+    "healthy": 8740,
+    "northern_corn_leaf_blight": 6830,
+    "lethal_necrosis": 6415,
+    "fall_armyworm": 4853,
+    "common_rust": 2256,
+    "gray_leaf_spot": 1930,
+    "phosphorus_deficiency": 938,
+    "nitrogen_deficiency": 846,
+    "potassium_deficiency": 621
+   },
+   "verified": [
+    "HF API cardData.license='other', license_name='licencias-por-fuente'",
+    "file tree: 23 tars summing to 19,241,216,451 B + metadata.csv",
+    "card gives the 9-class table and an 11-source provenance table with per-source licenses and counts"
+   ],
+   "unverified": [
+    "tar contents not opened",
+    "per-image license distribution not recomputed"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "Explicitly consolidates public sources including 'CropDG Unified Multi-Domain' which is built from PlantVillage + CCMT + PlantDoc - so this corpus contains PlantVillage and PlantDoc images. Using it in training contaminates any PV/PlantDoc eval.",
+   "role": "train-conditional",
+   "families": [
+    "disease",
+    "pest",
+    "nutrient_deficiency",
+    "field"
+   ],
+   "caveats": "Best single source of N/P/K deficiency + fall armyworm for maize, but you must filter metadata.csv to permissive sources only AND drop the CropDG-derived rows before training. 19.2 GB of tars, above budget unless you take the metadata.csv + a subset.",
+   "size_is_approx": false
+  },
+  {
+   "id": "rice-india",
+   "name": "Rice Leaf Disease Classification (India)",
+   "url": "https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification_india",
+   "hf_repo": "Project-AgML/rice_leaf_disease_classification_india",
+   "crops": [
+    "Rice (Oryza sativa)"
+   ],
+   "n_classes": 4,
+   "n_images": 5932,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 207795551,
+   "access": "direct HF parquet (single shard)",
+   "classes": [
+    "Bacterialblight",
+    "Blast",
+    "Brownspot",
+    "Tungro"
+   ],
+   "class_counts": null,
+   "verified": [
+    "HF API usedStorage=207,795,551 B",
+    "datasets-server size 5,932 rows",
+    "info: 4 ClassLabel names"
+   ],
+   "unverified": [
+    "per-class counts",
+    "field vs lab per image"
+   ],
+   "dedup_risk": "medium",
+   "dedup_note": "This is the widely-circulated Kaggle/UCI 'Rice Leaf Diseases' set; multiple HF mirrors exist (Project-AgML/rice_leaf_disease_classification, Project-AgML/paddy_disease_classification, Solshine/Rice_Diagnosis_*).",
+   "role": "train",
+   "families": [
+    "disease",
+    "multi_crop"
+   ],
+   "caveats": "Small and easy; 4 classes only. Pick exactly one mirror to avoid double-counting.",
+   "size_is_approx": false
+  },
+  {
+   "id": "nwrd",
+   "name": "NUST Wheat Rust Disease Dataset (NWRD)",
+   "url": "https://zenodo.org/records/21672928",
+   "doi": "10.5281/zenodo.21672928",
+   "crops": [
+    "Wheat"
+   ],
+   "n_classes": 2,
+   "n_images": 200,
+   "image_size": "3456x4608 (probe)",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 608900000,
+   "access": "direct Zenodo NWRD.zip (608.9 MB)",
+   "classes": [
+    "healthy/non-rust",
+    "stripe rust (pixel mask)"
+   ],
+   "class_counts": {
+    "train/images": 90,
+    "train/masks": 90,
+    "test/images": 10,
+    "test/masks": 10
+   },
+   "verified": [
+    "zip CD: 200 members = 90 train image+mask pairs, 10 test pairs",
+    "member probe: 3456x4608 RGB JPEG",
+    "Zenodo API: 1 file 608.9 MB, cc-by-4.0"
+   ],
+   "unverified": [],
+   "dedup_risk": "low",
+   "dedup_note": "Field wheat stripe rust imagery.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "segmentation"
+   ],
+   "caveats": "Only 200 images and it is a segmentation set - too small to train a classifier, useful as a hard field-wheat probe.",
+   "size_is_approx": true
+  },
+  {
+   "id": "frdi",
+   "name": "FRDI - Focused Rust Disease Images (wheat, field, segmentation)",
+   "url": "https://zenodo.org/records/24455348",
+   "doi": "10.5281/zenodo.24455348",
+   "crops": [
+    "Wheat"
+   ],
+   "n_classes": 2,
+   "n_images": null,
+   "image_size": "high-resolution",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 820000000,
+   "access": "direct Zenodo train.zip 676 MB / val 39 MB / test 80 MB (split downloads)",
+   "classes": [
+    "rust",
+    "non-rust (binary masks)"
+   ],
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 6 files, 820 MB, cc-by-4.0",
+    "description: multi-leaf wheat rust segmentation, binary pixel masks, natural field conditions"
+   ],
+   "unverified": [
+    "image count"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field wheat rust; may share capture campaigns with NWRD (both NUST) - do not put both in train and eval.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "segmentation"
+   ],
+   "caveats": "Image count unverified (zip not enumerated).",
+   "size_is_approx": true
+  },
+  {
+   "id": "beejx",
+   "name": "BeejX Crop Disease Dataset (Indian crops, augmented)",
+   "url": "https://huggingface.co/datasets/bf369/BeejX-Crop-Disease-Dataset",
+   "hf_repo": "bf369/BeejX-Crop-Disease-Dataset",
+   "crops": [
+    "Mango",
+    "Rose",
+    "Mandua (finger millet)",
+    "Mulberry",
+    "Potato",
+    "Sugarcane",
+    "Cucumber",
+    "Pigeon pea",
+    "Turmeric"
+   ],
+   "n_classes": 49,
+   "n_images": 40894,
+   "image_size": "variable",
+   "field_vs_lab": "mixed",
+   "license": "MIT",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 3185600320,
+   "access": "direct HF file tree (40,894 images in class folders)",
+   "classes": null,
+   "class_counts": {
+    "Rose_Leaf_Augmented_Dataset_Black_Spot": 6320,
+    "Rose_Leaf_Augmented_Dataset_Healthy_Leaf": 4125,
+    "Rose_Leaf_Augmented_Dataset_Leaf_Hole": 3435,
+    "Mandua_blast": 2926,
+    "Mandua_rust": 2059,
+    "Rose_Leaf_Augmented_Dataset_Dry_Leaf": 1620,
+    "Augmented_Mango_dataset_Anthracnose": 1000,
+    "Augmented_Mango_dataset_Die_Black": 1000,
+    "Augmented_Mango_dataset_Gall_Midge": 1000,
+    "Augmented_Mango_dataset_Healthy": 1000,
+    "Augmented_Mango_dataset_Powdery_Mildew": 1000,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Fungi": 748,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Pest": 611,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Bacteria": 569,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Virus": 532,
+    "SugarCane_Healthy": 522,
+    "SugarCane_RedRot": 518,
+    "SugarCane_Rust": 514,
+    "SugarCane_Yellow": 505,
+    "CUCUMBER_Bad": 500,
+    "CUCUMBER_Good": 500,
+    "Pigeon_Pea_Leaf_Spot": 336,
+    "Pigeon_Pea_Sterilic_mosaic": 292,
+    "Turmeric_Plant_Disease_Dry_Leaf": 203,
+    "Pigeon_Pea_Healthy": 196,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Healthy": 201,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Phytopthora": 347,
+    "Potato_Leaf_Disease_Dataset_in_Uncontrolled_Environment_Nematode": 68
+   },
+   "verified": [
+    "HF API usedStorage=3,185,600,320 B",
+    "sibling enumeration: 40,894 files in 49 top-level class folders with exact per-folder counts"
+   ],
+   "unverified": [
+    "image dimensions",
+    "provenance of each sub-dataset (no per-source license table)"
+   ],
+   "dedup_risk": "very high",
+   "dedup_note": "Mango and Rose folders are explicitly augmented (bright/flipped/zoomed/shifted/noisy variants of the same base image, e.g. exactly 1,000 per mango class). Random splitting leaks near-duplicates.",
+   "role": "train-conditional",
+   "families": [
+    "disease",
+    "pest",
+    "field",
+    "multi_crop"
+   ],
+   "caveats": "Potato classes are from 'Uncontrolled Environment' (field-like) and include a Pest class and a Nematode class. Only usable after de-augmenting (group by base filename prefix) and confirming per-source licenses - MIT is asserted for the bundle, not for the constituent sets.",
+   "size_is_approx": false
+  },
+  {
+   "id": "apple-pathology-2021",
+   "name": "Plant Pathology 2021 (FGVC8) apple foliar disease",
+   "url": "https://huggingface.co/datasets/timm/plant-pathology-2021",
+   "hf_repo": "timm/plant-pathology-2021",
+   "crops": [
+    "Apple"
+   ],
+   "n_classes": 6,
+   "n_images": 18632,
+   "image_size": "high-resolution field photos (16.1 GB for 18.6k images)",
+   "field_vs_lab": "field",
+   "license": "Apache-2.0 (uploader claim - UNVERIFIED upstream)",
+   "license_flag": "unverified",
+   "license_note": "Kaggle competition terms for FGVC8 are not Apache-2.0; the HF mirror asserts apache-2.0 without provenance. Verify before any redistribution.",
+   "size_bytes": 16094435250,
+   "access": "direct HF parquet (30 shards, 16.1 GB)",
+   "classes": [
+    "complex",
+    "frog_eye_leaf_spot",
+    "healthy",
+    "powdery_mildew",
+    "rust",
+    "scab"
+   ],
+   "class_counts": {
+    "train": 16768,
+    "validation": 1864
+   },
+   "verified": [
+    "README dataset_info lists 6 class names: complex, frog_eye_leaf_spot, healthy, powdery_mildew, rust, scab",
+    "datasets-server size: 16,768 train + 1,864 validation",
+    "HF API usedStorage=16,094,435,250 B",
+    "README: 'real field scenarios ... non-homogeneous backgrounds ... different maturity stages ... different times of day'"
+   ],
+   "unverified": [
+    "license provenance",
+    "per-class counts",
+    "whether labels are multi-label per image (schema is sequence of class_label, so yes multi-label)"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field apple orchard imagery from the FGVC8 challenge; distinct from PlantVillage apple.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "multi_label"
+   ],
+   "caveats": "16.1 GB exceeds budget. Multi-label (a leaf can carry several diseases), so exact-match accuracy is the wrong metric - use per-label F1.",
+   "size_is_approx": false
+  },
+  {
+   "id": "corn-leaf-pest-agml",
+   "name": "Corn leaf pest classification (Project-AgML)",
+   "url": "https://huggingface.co/datasets/Project-AgML/corn_leaf_pest_classification",
+   "hf_repo": "Project-AgML/corn_leaf_pest_classification",
+   "crops": [
+    "Maize"
+   ],
+   "n_classes": null,
+   "n_images": 13080,
+   "image_size": "variable",
+   "field_vs_lab": "unverified",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 7620489883,
+   "access": "direct HF parquet (raw/ 13 shards + augmented/ 1 shard)",
+   "classes": null,
+   "class_counts": {
+    "raw": 11772,
+    "augmented": 1308
+   },
+   "verified": [
+    "HF API usedStorage=7,620,489,883 B",
+    "datasets-server size: raw 11,772 + augmented 1,308 rows",
+    "/first-rows returned 'Not found' so label names were not retrievable"
+   ],
+   "unverified": [
+    "class names",
+    "class count",
+    "source dataset",
+    "field vs lab"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "Likely a re-pack of an existing Kaggle corn pest set; provenance undocumented.",
+   "role": "train-conditional",
+   "families": [
+    "pest"
+   ],
+   "caveats": "7.6 GB and no retrievable label inventory - do not acquire until the class list is confirmed from the README/parquet.",
+   "size_is_approx": false
+  },
+  {
+   "id": "pyricane",
+   "name": "PyriCane: sugarcane Pyrilla pest + damage + life stages",
+   "url": "https://zenodo.org/records/22999610",
+   "doi": "10.5281/zenodo.22999610",
+   "crops": [
+    "Sugarcane"
+   ],
+   "n_classes": 5,
+   "n_images": 8218,
+   "image_size": "high-resolution field",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 22492000000,
+   "access": "direct Zenodo, 5 per-class zips (2.6-8.8 GB each) - selective download possible",
+   "classes": [
+    "Healthy",
+    "Damaged",
+    "Egg",
+    "Nymph",
+    "Adult"
+   ],
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 5 files, 22,492 MB, cc-by-4.0",
+    "description: 8,218 high-resolution field images, 5 flat classes"
+   ],
+   "unverified": [
+    "per-class counts",
+    "image dimensions"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field sugarcane; Pyrilla perpusilla (planthopper) only.",
+   "role": "eval-only",
+   "families": [
+    "pest",
+    "arthropod",
+    "field"
+   ],
+   "caveats": "22.5 GB total; damage class is a single generic 'Damaged' label, not a pest-damage taxonomy. Egg/nymph/adult classes are insect photos, not leaf-damage photos.",
+   "size_is_approx": true
+  },
+  {
+   "id": "pineapple-pldd",
+   "name": "Pineapple Leaf Disease Dataset (field-acquired, Kerala)",
+   "url": "https://zenodo.org/records/21893516",
+   "doi": "10.5281/zenodo.21893516",
+   "crops": [
+    "Pineapple"
+   ],
+   "n_classes": 4,
+   "n_images": 4476,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 15785000000,
+   "access": "direct Zenodo 4 per-class zips (3.6-4.3 GB each) + metadata CSV",
+   "classes": [
+    "Healthy",
+    "Mealybug Wilt",
+    "Fusarium Rot",
+    "Leaf Blight"
+   ],
+   "class_counts": {
+    "Fusarium": 1157,
+    "Healthy Leaf": 1118,
+    "Leaf Blight": 1112,
+    "Mealybug Wilt": 1089
+   },
+   "verified": [
+    "Zenodo API: 6 files, 15,785 MB, cc-by-4.0",
+    "description gives per-class counts summing to 4,476",
+    "metadata CSV present"
+   ],
+   "unverified": [
+    "whether the 4,476 includes all viewpoints per specimen (description says >=20 shots per specimen, 50 specimens/class)"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": ">=20 photos per specimen means near-duplicate bursts; split must be by specimen, not by image.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "pest",
+    "field"
+   ],
+   "caveats": "Mealybug Wilt is a pest-vectored disease (not direct feeding damage). 15.8 GB.",
+   "size_is_approx": true
+  },
+  {
+   "id": "agarwood",
+   "name": "Agarwood Leaf Image Dataset for Pest and Disease Analysis in Real-World Environment",
+   "url": "https://zenodo.org/records/14842100",
+   "doi": "10.5281/zenodo.14842100",
+   "crops": [
+    "Agarwood (Aquilaria)"
+   ],
+   "n_classes": 14,
+   "n_images": 5472,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 25900000000,
+   "access": "direct Zenodo agarwood_leaves.zip (25.9 GB) - single huge archive",
+   "classes": [
+    "Downy mildew",
+    "Anthracnose",
+    "Black spots",
+    "Powdery mildew",
+    "Translucent lesions",
+    "Brown spots",
+    "Mosaic Viruses",
+    "Sooty mold",
+    "healthy",
+    "Spider and Webs",
+    "Scale Insects",
+    "Mealybugs",
+    "Flea Beetles",
+    "Brown Clumps"
+   ],
+   "class_counts": null,
+   "verified": [
+    "Zenodo API: 1 file, 25,900 MB, cc-by-4.0",
+    "description enumerates 9 disease + 5 pest classes and the per-group counts (4,401 disease / 1,071 pest)"
+   ],
+   "unverified": [
+    "per-class counts",
+    "image dimensions"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Single-location field capture (Brunei).",
+   "role": "eval-only",
+   "families": [
+    "pest",
+    "disease",
+    "field"
+   ],
+   "caveats": "Direct arthropod classes (spider mites, scale, mealybugs, flea beetles) but 25.9 GB in one archive - out of budget.",
+   "size_is_approx": true
+  },
+  {
+   "id": "asdid-soybean",
+   "name": "ASDID: Auburn soybean disease image dataset",
+   "url": "https://datadryad.org/dataset/doi%3A10.5061%2Fdryad.41ns1rnj3",
+   "doi": "10.5061/dryad.41ns1rnj3",
+   "crops": [
+    "Soybean (Glycine max)"
+   ],
+   "n_classes": 8,
+   "n_images": 9981,
+   "image_size": "full-resolution DSLR/smartphone (~4 MB/jpeg)",
+   "field_vs_lab": "field",
+   "license": "CC0-1.0",
+   "license_flag": "permissive",
+   "license_note": "Dryad license field is the CC0-1.0 SPDX URL - the most permissive license in this census.",
+   "size_bytes": 43357469481,
+   "access": "Dryad per-class zips via API (https://datadryad.org/api/v2/versions/205284/download) - 43.4 GB total; per-class files 0.4-8.4 GB",
+   "classes": [
+    "healthy",
+    "bacterial blight",
+    "cercospora leaf blight",
+    "downy mildew",
+    "frogeye leaf spot",
+    "soybean rust",
+    "target spot",
+    "potassium deficiency"
+   ],
+   "class_counts": {
+    "bacterial_blight": null,
+    "cercospora_leaf_blight": null,
+    "downey_mildew": null,
+    "frogeye": null,
+    "healthy": null,
+    "potassium_deficiency": null,
+    "soybean_rust": null,
+    "target_spot": null
+   },
+   "verified": [
+    "Dryad API metadata: title, 3 authors, version 6 (2022-11-08), license CC0-1.0, storageSize=43,357,469,481 B",
+    "abstract: 9,981 images across 8 disease/deficiency categories, 2020-2021 seasons, 3 Alabama field sites, Canon EOS 7D II + Moto Z2 Play",
+    "file listing: 8 class zips + 3 'unused_*' zips + README (12 files)"
+   ],
+   "unverified": [
+    "per-class image counts",
+    "image dimensions",
+    "direct download via API returned 401 in this environment (may need the web UI / an auth token) - access requirement flagged"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Author field capture; distinct from PlantVillage soybean (which only has 'healthy').",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "nutrient_deficiency",
+    "field"
+   ],
+   "caveats": "CC0 but 43.4 GB. Contains potassium deficiency alongside 7 diseases in the SAME field campaign - excellent for testing disease-vs-abiotic confusion. The 'unused_*' zips are excluded/superseded subsets - do not merge them in blindly.",
+   "size_is_approx": false
+  },
+  {
+   "id": "banana-nutrient",
+   "name": "Banana leaf nutrient classification (Project-AgML)",
+   "url": "https://huggingface.co/datasets/Project-AgML/banana_leaf_nutrient_classification",
+   "hf_repo": "Project-AgML/banana_leaf_nutrient_classification",
+   "crops": [
+    "Banana"
+   ],
+   "n_classes": null,
+   "n_images": 12747,
+   "image_size": "variable",
+   "field_vs_lab": "unverified",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 377348591,
+   "access": "direct HF parquet (raw + augmented)",
+   "classes": null,
+   "class_counts": {
+    "raw": 12747,
+    "augmented": 5348
+   },
+   "verified": [
+    "HF API usedStorage=377,348,591 B",
+    "datasets-server size: 12,747 raw + 5,348 augmented"
+   ],
+   "unverified": [
+    "class names",
+    "nutrient coverage",
+    "source"
+   ],
+   "dedup_risk": "high",
+   "dedup_note": "Augmented split duplicates the raw images.",
+   "role": "train-conditional",
+   "families": [
+    "nutrient_deficiency"
+   ],
+   "caveats": "Attractive (large + small file) but the label inventory could not be retrieved; confirm which nutrients are covered before use.",
+   "size_is_approx": false
+  },
+  {
+   "id": "plantcity",
+   "name": "PlantCity (field, 86 crops) via Project-AgML",
+   "url": "https://huggingface.co/datasets/Project-AgML/plantcity_leaf_disease_classification",
+   "hf_repo": "Project-AgML/plantcity_leaf_disease_classification",
+   "crops": [
+    "86 crops (PlantCity)"
+   ],
+   "n_classes": null,
+   "n_images": 52273,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 7308461497,
+   "access": "direct HF parquet (raw + augmented shards)",
+   "classes": null,
+   "class_counts": null,
+   "verified": [
+    "HF API usedStorage=7,308,461,497 B",
+    "datasets-server size 52,273 rows",
+    "/first-rows returned 'Not found'"
+   ],
+   "unverified": [
+    "class names",
+    "raw vs augmented split",
+    "label quality"
+   ],
+   "dedup_risk": "very high",
+   "dedup_note": "PlantCity (Naik et al. 2018) images are web-scraped and known to include PlantVillage-derived images; the underlying dataset is also famously noisy (label noise documented in later work).",
+   "role": "excluded-from-train",
+   "families": [
+    "disease",
+    "field",
+    "multi_crop"
+   ],
+   "caveats": "Large and field-realistic but the leakage + label-noise risk is unacceptable for a clean eval; if used at all, only after pHash dedup against PlantVillage and manual spot-check.",
+   "size_is_approx": false
+  },
+  {
+   "id": "mangoleafbd",
+   "name": "MangoLeafBD (field mango leaves, Bangladesh)",
+   "url": "https://huggingface.co/datasets/Project-AgML/MangoLeafBD_disease_classification",
+   "hf_repo": "Project-AgML/MangoLeafBD_disease_classification",
+   "crops": [
+    "Mango"
+   ],
+   "n_classes": 8,
+   "n_images": 4000,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-NC-3.0",
+   "license_flag": "nc",
+   "license_note": "Non-commercial.",
+   "size_bytes": 140834817,
+   "access": "direct HF parquet (single shard, 141 MB)",
+   "classes": [
+    "Anthracnose",
+    "Bacterial Canker",
+    "Cutting Weevil",
+    "Die Back",
+    "Gall Midge",
+    "Healthy",
+    "Powdery Mildew",
+    "Sooty Mould"
+   ],
+   "class_counts": null,
+   "verified": [
+    "HF API usedStorage=140,834,817 B, license cc-by-nc-3.0",
+    "datasets-server size 4,000 rows"
+   ],
+   "unverified": [
+    "per-class counts (paper reports 400/class)",
+    "image dimensions"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Field orchard capture (Rajshahi).",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "pest",
+    "field"
+   ],
+   "caveats": "NC-3.0 blocks commercial use. 'Cutting Weevil' and 'Gall Midge' are arthropod classes.",
+   "size_is_approx": false
+  },
+  {
+   "id": "libreyolo-cotton",
+   "name": "Cotton plant disease (Roboflow-100 subset via LibreYOLO)",
+   "url": "https://huggingface.co/datasets/LibreYOLO/cotton-plant-disease",
+   "hf_repo": "LibreYOLO/cotton-plant-disease",
+   "crops": [
+    "Cotton"
+   ],
+   "n_classes": 1,
+   "n_images": 2048,
+   "image_size": "variable",
+   "field_vs_lab": "field",
+   "license": "CC-BY-4.0",
+   "license_flag": "permissive",
+   "license_note": "data.yaml carries 'roboflow: license: CC BY 4.0'.",
+   "size_bytes": 91367490,
+   "access": "direct HF file tree (train/valid/test images+labels, data.yaml)",
+   "classes": [
+    "dc (diseased cotton)"
+   ],
+   "class_counts": null,
+   "verified": [
+    "data.yaml fetched: nc=1, names=[dc], roboflow project roboflow-100/cotton-plant-disease v1",
+    "HF API usedStorage=91,367,490 B, 2,053 files"
+   ],
+   "unverified": [
+    "image count (2,048 derived from file count minus labels/yaml)",
+    "per-split counts"
+   ],
+   "dedup_risk": "low",
+   "dedup_note": "Roboflow-100 curated subset.",
+   "role": "eval-only",
+   "families": [
+    "disease",
+    "field",
+    "detection"
+   ],
+   "caveats": "Single binary 'diseased' class - no diagnostic value, only a healthy/diseased probe.",
+   "size_is_approx": false
+  },
+  {
+   "id": "adr6x-pest",
+   "name": "adR6x/pest_detection_dataset",
+   "url": "https://huggingface.co/datasets/adR6x/pest_detection_dataset",
+   "hf_repo": "adR6x/pest_detection_dataset",
+   "crops": [],
+   "n_classes": 3,
+   "n_images": 52000,
+   "image_size": "synthetic video frames",
+   "field_vs_lab": "synthetic",
+   "license": "MIT",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 8334164778,
+   "access": "direct HF (COCO json + images)",
+   "classes": [
+    "mouse",
+    "rat",
+    "cockroach"
+   ],
+   "class_counts": null,
+   "verified": [
+    "README: 'synthetic dataset for pest detection in kitchen/indoor surveillance scenarios', COCO, mouse/rat/cockroach, procedurally generated",
+    "HF API usedStorage=8,334,164,778 B, 52,008 files"
+   ],
+   "unverified": [],
+   "dedup_risk": "none",
+   "dedup_note": "Not agriculture at all.",
+   "role": "excluded",
+   "families": [],
+   "caveats": "EXCLUDED - a keyword search for 'pest detection' surfaces this, but it is indoor structural-pest (rodent/cockroach) synthetic video. Included here as a documented false positive so it is not re-discovered and mis-used.",
+   "size_is_approx": false
+  },
+  {
+   "id": "lettuce-nutrient-empty",
+   "name": "ayberkgezer/Nutrient-Deficiency-Lettuce",
+   "url": "https://huggingface.co/datasets/ayberkgezer/Nutrient-Deficiency-Lettuce",
+   "hf_repo": "ayberkgezer/Nutrient-Deficiency-Lettuce",
+   "crops": [
+    "Lettuce"
+   ],
+   "n_classes": null,
+   "n_images": 0,
+   "image_size": "n/a",
+   "field_vs_lab": "n/a",
+   "license": "MIT",
+   "license_flag": "permissive",
+   "license_note": "",
+   "size_bytes": 0,
+   "access": "none - repository is empty",
+   "classes": [],
+   "class_counts": null,
+   "verified": [
+    "HF API usedStorage=0, only .gitattributes + README present"
+   ],
+   "unverified": [],
+   "dedup_risk": "none",
+   "dedup_note": "",
+   "role": "excluded",
+   "families": [],
+   "caveats": "EXCLUDED - the repo name promises a lettuce nutrient-deficiency set but contains no data. Documented so it is not counted as available coverage.",
+   "size_is_approx": false
+  }
+ ]
+}

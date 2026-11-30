@@ -1,0 +1,46 @@
+{
+  "id": "colorado_potato_beetle",
+  "name": "Colorado potato beetle",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "potato",
+    "tomato",
+    "eggplant",
+    "pepper"
+  ],
+  "summary": "Yellow-orange eggs in clusters, red humped larvae and striped adults; severe defoliation.",
+  "tags": {
+    "holes": 4,
+    "skeletonized": 4,
+    "visible_insects": 4,
+    "eggs_or_skins": 3,
+    "stunting": 1
+  },
+  "context": {
+    "warm_dry": 1
+  },
+  "confused_with": [
+    "beetles_epilachna",
+    "caterpillars",
+    "flea_beetle"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Orange egg clusters on the underside; red larvae and striped adults.",
+    "Defoliation starts at the field edge."
+  ],
+  "actions": [
+    "Handpick eggs, larvae and adults; crush egg clusters.",
+    "Rotate away from solanaceous crops; destroy residue.",
+    "Mulch and encourage ground beetles; trench traps at field edges.",
+    "Bt tenebrionis for young larvae; neem for larvae (check certifier)."
+  ],
+  "avoid": [
+    "Continuous potato/solanaceous crops.",
+    "Ignoring edge populations."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7438.html"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "leafhoppers",
+  "name": "Leafhoppers / jassids",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Pale stippling, hopperburn (marginal yellowing/browning), distorted growth; small hopping insects.",
+  "tags": {
+    "stippling": 3,
+    "marginal_necrosis": 3,
+    "curl_distortion": 2,
+    "visible_insects": 2,
+    "stunting": 2,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "warm_dry": 3
+  },
+  "confused_with": [
+    "thrips",
+    "spider_mites",
+    "potassium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Potassium deficiency and hopperburn look similar; check soil K before blaming the insect alone.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Small wedge-shaped insects that hop sideways when disturbed.",
+    "Stippling and marginal burn on older leaves."
+  ],
+  "actions": [
+    "Yellow sticky traps; sweep-net monitoring.",
+    "Encourage generalist predators; avoid broad-spectrum sprays.",
+    "Oils/soaps for nymphs; row covers on young plants.",
+    "Correct K deficiency if soil tests low."
+  ],
+  "avoid": [
+    "Confusing hopperburn with K deficiency.",
+    "Broad-spectrum sprays."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7425.html"
+  ]
+}

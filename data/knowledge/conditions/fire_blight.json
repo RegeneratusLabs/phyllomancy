@@ -1,0 +1,61 @@
+{
+  "id": "fire_blight",
+  "name": "Fire blight",
+  "sci": "Erwinia amylovora",
+  "type": "bacterial",
+  "crops": [
+    "apple",
+    "pear"
+  ],
+  "summary": "Sudden blackening of shoot tips with a shepherd's crook, milky ooze, and blackened fruit. A destructive bacterial disease.",
+  "tags": {
+    "dieback": 5,
+    "dark_spots": 3,
+    "wilting": 3,
+    "cankers": 3,
+    "fruit_damage": 2,
+    "young_leaves_first": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3,
+    "high_n": 2
+  },
+  "confused_with": [
+    "apple_black_rot",
+    "frost_damage",
+    "herbicide_drift"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and succulent growth increase fire blight susceptibility — one of the better-established links.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium nutrition affects tissue strength but does not control fire blight.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Shepherd's crook shoot tip and blackened leaves that stay attached",
+    "Milky bacterial ooze in humid weather",
+    "Lab confirmation for regulated areas"
+  ],
+  "actions": [
+    "Prune 30 cm below symptoms in dry weather; sterilise tools between cuts.",
+    "Remove cankers in winter; dispose of prunings away from the orchard.",
+    "Avoid heavy nitrogen and excessive pruning that forces succulent growth.",
+    "Bloom-time biological controls (Bacillus/Pseudomonas antagonists) where registered.",
+    "Copper dormant sprays only; streptomycin is not organic and is restricted."
+  ],
+  "avoid": [
+    "Pruning in wet weather.",
+    "High-N programs.",
+    "Composting prunings."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/apple/fire-blight/"
+  ]
+}

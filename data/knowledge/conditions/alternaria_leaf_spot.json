@@ -1,0 +1,50 @@
+{
+  "id": "alternaria_leaf_spot",
+  "name": "Alternaria leaf spot",
+  "sci": "Alternaria spp.",
+  "type": "fungal",
+  "crops": [
+    "*"
+  ],
+  "summary": "Brown spots with concentric rings and a yellow halo, often starting on older leaves; a large genus with many hosts.",
+  "tags": {
+    "necrotic_spots": 3,
+    "target_rings": 4,
+    "yellow_halo": 2,
+    "old_leaves_first": 2,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_wet": 2,
+    "humid": 2,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "early_blight",
+    "cercospora_leaf_spot",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Low K and senescence increase susceptibility in some crops.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Concentric rings under a lens.",
+    "Spots enlarge and coalesce on older leaves."
+  ],
+  "actions": [
+    "Remove lower infected leaves; mulch; stake.",
+    "Rotate and destroy residue.",
+    "Bacillus subtilis or potassium bicarbonate as protectants."
+  ],
+  "avoid": [
+    "Overhead watering.",
+    "Excess N."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/early-blight/"
+  ]
+}

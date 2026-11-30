@@ -1,0 +1,55 @@
+{
+  "id": "tylcv",
+  "name": "Tomato yellow leaf curl virus",
+  "sci": "TYLCV (begomovirus)",
+  "type": "viral",
+  "crops": [
+    "tomato"
+  ],
+  "summary": "Upward curling and yellowing of leaflet margins, small leaves, stunting and flower drop; vectored by whitefly.",
+  "tags": {
+    "curl_distortion": 5,
+    "marginal_necrosis": 2,
+    "uniform_chlorosis": 2,
+    "stunting": 3,
+    "flower_damage": 2,
+    "young_leaves_first": 2
+  },
+  "context": {
+    "warm_dry": 1,
+    "greenhouse": 2
+  },
+  "confused_with": [
+    "magnesium_deficiency",
+    "herbicide_drift",
+    "thrips"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Lush N-driven growth supports larger whitefly populations; it does not cause the virus.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Whiteflies present on the underside",
+    "Symptoms start on new growth and do not respond to feeding",
+    "Lab PCR for virus identity"
+  ],
+  "actions": [
+    "Remove infected plants — they are permanent virus sources.",
+    "Use virus-free transplants and resistant/tolerant varieties.",
+    "Exclude whitefly with mesh; use reflective mulch and yellow sticky traps for monitoring.",
+    "Conserve or release Encarsia/Eretmocerus parasitoids.",
+    "Insecticidal soap or oil against nymphs, repeated at 5-7 days; do not expect it to stop virus spread."
+  ],
+  "avoid": [
+    "Keeping 'maybe' infected plants to see what happens.",
+    "Broad-spectrum sprays that kill whitefly predators.",
+    "Planting next to an infested older crop."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+    "https://ipm.ucanr.edu/agriculture/tomato/whiteflies/"
+  ]
+}

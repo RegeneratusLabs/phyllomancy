@@ -1,0 +1,56 @@
+{
+  "id": "banana_black_sigatoka",
+  "name": "Banana black sigatoka",
+  "sci": "Pseudocercospora fijiensis",
+  "type": "fungal",
+  "crops": [
+    "banana"
+  ],
+  "summary": "Brown streaks and spots with grey centres and yellow halos, spreading rapidly in humid weather; defoliation.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 3,
+    "yellow_halo": 3,
+    "premature_drop": 3,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 4,
+    "dense_canopy": 3
+  },
+  "confused_with": [
+    "anthracnose",
+    "nutrient_deficiency",
+    "panama_disease"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Adequate K improves plant vigour and tolerance; it is not a cure.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Mg",
+      "relation": "Mg deficiency can mimic the yellowing; check the leaf pattern.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Streaks becoming spots with grey centres and yellow halos.",
+    "Humid weather and dense plantation."
+  ],
+  "actions": [
+    "Remove infected leaves; de-leaf regularly.",
+    "Improve airflow and spacing; avoid overhead irrigation.",
+    "Balanced K and Mg; organic approved protectants (copper/oil) where permitted.",
+    "Choose resistant varieties."
+  ],
+  "avoid": [
+    "Dense, unmanaged canopy.",
+    "Ignoring K and Mg status."
+  ],
+  "sources": [
+    "https://www.cgiar.org/"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "slugs_snails",
+  "name": "Slugs and snails",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "lettuce",
+    "brassica",
+    "strawberry",
+    "*"
+  ],
+  "summary": "Irregular holes and rasped edges, silver slime trails, damage worst in wet weather and at night.",
+  "tags": {
+    "holes": 4,
+    "skeletonized": 2,
+    "silvering": 2,
+    "stunting": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "waterlogged": 2
+  },
+  "confused_with": [
+    "caterpillars",
+    "flea_beetle",
+    "earwigs"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium is sometimes claimed to deter slugs; evidence is weak and inconsistent compared with moisture and habitat.",
+      "grade": "A"
+    }
+  ],
+  "confirm": [
+    "Silver slime trails and irregular rasped holes.",
+    "Night inspection with a torch; boards or traps."
+  ],
+  "actions": [
+    "Remove habitat: damp debris, long grass, boards.",
+    "Handpick at night; beer or yeast traps; copper tape on containers.",
+    "Encourage ground beetles, frogs and birds.",
+    "Water in the morning; reduce mulch right around seedlings."
+  ],
+  "avoid": [
+    "Leaving damp hiding places.",
+    "Evening irrigation."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7427.html"
+  ]
+}

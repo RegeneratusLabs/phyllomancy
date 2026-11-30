@@ -1,0 +1,56 @@
+{
+  "id": "nitrogen_deficiency",
+  "name": "Nitrogen deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Uniform pale-green to yellow older leaves; thin growth. Nitrogen is mobile, so old leaves give it up first.",
+  "tags": {
+    "uniform_chlorosis": 5,
+    "old_leaves_first": 5,
+    "stunting": 3,
+    "premature_drop": 2,
+    "bilateral_symmetry": 3
+  },
+  "context": {
+    "low_om": 3,
+    "waterlogged": 2,
+    "drought": 1,
+    "low_ph": 1
+  },
+  "confused_with": [
+    "sulfur_deficiency",
+    "magnesium_deficiency",
+    "root_rot",
+    "drought"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Deficiency causes the pattern; excess N is a separate problem that favours aphids and mildew.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Oldest leaves pale first, whole leaf evenly.",
+    "Soil nitrate low, or roots damaged/waterlogged.",
+    "Leaf N test confirms."
+  ],
+  "actions": [
+    "Test soil nitrate and organic matter before adding N.",
+    "Fix the cause: drainage, compaction, root disease, or genuinely low supply.",
+    "Compost/manure at agronomic rates; legume cover crop in the rotation; fish/alfalfa meal for a fast organic source.",
+    "Do not push N into an already dense canopy."
+  ],
+  "avoid": [
+    "Adding N without checking drainage or roots.",
+    "High-N 'rescue' doses during an aphid or mildew outbreak.",
+    "Assuming yellow = nitrogen."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "N"
+}

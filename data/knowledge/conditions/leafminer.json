@@ -1,0 +1,42 @@
+{
+  "id": "leafminer",
+  "name": "Leafminers",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Winding pale trails inside the leaf, made by larvae feeding between the surfaces.",
+  "tags": {
+    "mining": 5,
+    "visible_insects": 1,
+    "curl_distortion": 1,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_dry": 1
+  },
+  "confused_with": [
+    "leafhoppers",
+    "thrips",
+    "herbicide_drift"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Hold the leaf to the light: a winding gallery with a larva at the end.",
+    "Frass trail inside the mine."
+  ],
+  "actions": [
+    "Remove and bin mined leaves on small plots.",
+    "Conserve parasitoid wasps (many leafminers are controlled naturally).",
+    "Yellow sticky traps for monitoring; row covers for high-value crops.",
+    "Oils/soaps are only partially effective once larvae are inside the leaf."
+  ],
+  "avoid": [
+    "Broad-spectrum sprays that kill parasitoids.",
+    "Expecting contact sprays to reach larvae inside the leaf."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7420.html"
+  ]
+}

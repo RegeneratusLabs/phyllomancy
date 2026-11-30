@@ -1,0 +1,64 @@
+{
+  "id": "fusarium_wilt",
+  "name": "Fusarium wilt",
+  "sci": "Fusarium oxysporum f. sp. lycopersici",
+  "type": "fungal",
+  "crops": [
+    "tomato",
+    "pepper",
+    "eggplant",
+    "banana"
+  ],
+  "summary": "One-sided yellowing of lower leaves, then wilting; a brown vascular ring when the stem is cut. Soil-borne and persistent.",
+  "tags": {
+    "uniform_chlorosis": 2,
+    "wilting": 4,
+    "old_leaves_first": 3,
+    "dieback": 2,
+    "stunting": 2,
+    "asymmetric": 3
+  },
+  "context": {
+    "warm_wet": 1,
+    "monoculture": 2,
+    "low_ph": 1
+  },
+  "confused_with": [
+    "verticillium_wilt",
+    "bacterial_wilt",
+    "root_rot",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Low pH and poor calcium nutrition are associated with higher Fusarium severity in some systems.",
+      "grade": "L"
+    },
+    {
+      "nutrient": "K",
+      "relation": "Balanced K improves general plant resilience but is not a control.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Cut the stem: brown vascular ring",
+    "One-sided yellowing is characteristic",
+    "Lab isolation for certainty"
+  ],
+  "actions": [
+    "Remove wilted plants with roots and destroy them.",
+    "Choose resistant varieties — the only reliable control.",
+    "Rotate with non-hosts for several years.",
+    "Solarise or biofumigate only as part of an integrated plan.",
+    "Improve drainage and avoid root injury; control root-knot nematode."
+  ],
+  "avoid": [
+    "Replanting the same susceptible crop in the same bed.",
+    "Composting diseased roots.",
+    "Assuming a foliar feed will cure a vascular wilt."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/fusarium-wilt/"
+  ]
+}

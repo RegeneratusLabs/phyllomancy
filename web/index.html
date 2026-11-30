@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leafwise — local leaf diagnosis</title>
+<meta name="description" content="Offline pest, disease and nutrient diagnosis for plant leaves, with organic and regenerative actions.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M5 25C5 13 13 5 27 5c0 14-8 22-20 22' fill='%232f5d43'/%3E%3Cpath d='M7 24C12 18 18 12 25 7' stroke='%23f7f4ec' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/" aria-label="Leafwise home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 31C5 16 16 5 35 5c0 19-11 30-30 30Z" fill="currentColor"/><path d="M8 29C15 21 23 13 32 8" stroke="#f7f4ec" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+    <span>Leafwise</span>
+  </a>
+  <nav class="topnav">
+    <a href="#workspace">Diagnose</a>
+    <a href="#how">How it works</a>
+    <a href="#library">Library</a>
+  </nav>
+  <div class="status" id="status"><span class="dot"></span><span id="statusText">checking model…</span></div>
+</header>
+
+<main>
+  <section class="hero" id="workspace">
+    <div class="hero-copy">
+      <p class="eyebrow">Local · offline · no chemicals</p>
+      <h1>Read the leaf.<br><em>Fix the ground.</em></h1>
+      <p class="lede">A leaf photo plus a few answers gives you a ranked diagnosis, the mineral imbalance behind it, and a regenerative action plan. Everything runs on this machine — no cloud, no account, no upload.</p>
+      <div class="hero-meta">
+        <span>MiniCPM-V 4.7 1B</span><span id="condCount">112 conditions</span><span>75 cited sources</span>
+      </div>
+      <div class="hero-points">
+        <div><span>01</span><div><b>A ranked differential</b><em>Lookalikes stay visible; a single guess is never presented as fact.</em></div></div>
+        <div><span>02</span><div><b>The mineral story</b><em>Disease and pests read against soil, pH, water and biology — graded by evidence.</em></div></div>
+        <div><span>03</span><div><b>A plan without chemicals</b><em>Cultural, physical and biological first. Rates only where a test supports them.</em></div></div>
+      </div>
+    </div>
+
+    <div class="capture-card">
+      <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Choose a leaf photo">
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp" hidden>
+        <div class="dz-empty" id="dzEmpty">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 44V18a4 4 0 0 1 4-4h20l16 16v14a4 4 0 0 1-4 4H16a4 4 0 0 1-4-4Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M36 14v12h12" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M24 40c0-8 5-13 15-15-1 10-6 15-15 15Z" fill="currentColor" opacity=".18"/><path d="M25 39c4-4 8-7 12-9" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+          <strong>Drop a leaf photo</strong>
+          <span>or click to browse · JPG, PNG, WebP · up to 20 MB</span>
+        </div>
+        <img id="preview" alt="Selected leaf" hidden>
+        <button class="clear" id="clearBtn" type="button" hidden aria-label="Remove photo">×</button>
+      </div>
+
+      <div class="examples">
+        <span>Try a sample:</span>
+        <button type="button" data-sample="samples/apple_scab.jpg" data-name="apple_scab.jpg" data-crop="apple">Apple leaf</button>
+        <button type="button" data-sample="samples/tomato_late_blight.jpg" data-name="tomato_late_blight.jpg" data-crop="tomato">Tomato leaf</button>
+      </div>
+
+      <label class="field">
+        <span>Crop</span>
+        <select id="crop">
+          <option value="">Not sure — let the model infer</option>
+        </select>
+      </label>
+
+      <details class="questions" open>
+        <summary>What do you see? <span class="hint">optional, but it sharpens the answer</span></summary>
+
+        <div class="q">
+          <label>Which leaves are worst?</label>
+          <div class="chips" data-single="leaf_age">
+            <button type="button" data-value="old">Older / lower</button>
+            <button type="button" data-value="young">Younger / upper</button>
+            <button type="button" data-value="mixed">Mixed</button>
+          </div>
+        </div>
+
+        <div class="q">
+          <label>Main pattern</label>
+          <div class="chips" data-single="pattern">
+            <button type="button" data-value="spots">Spots</button>
+            <button type="button" data-value="rings">Rings</button>
+            <button type="button" data-value="interveinal">Interveinal yellow</button>
+            <button type="button" data-value="uniform">Even yellowing</button>
+            <button type="button" data-value="marginal">Burnt margins</button>
+            <button type="button" data-value="powdery">Powder</button>
+            <button type="button" data-value="mosaic">Mosaic</button>
+            <button type="button" data-value="distortion">Distortion</button>
+            <button type="button" data-value="stippling">Stippling</button>
+            <button type="button" data-value="holes">Chewed holes</button>
+            <button type="button" data-value="water_soaked">Water-soaked</button>
+            <button type="button" data-value="none">Nothing clear</button>
+          </div>
+        </div>
+
+        <div class="q">
+          <label>Signs you can see <span class="hint">pick all</span></label>
+          <div class="chips" data-multi="signs">
+            <button type="button" data-value="powdery">White powder</button>
+            <button type="button" data-value="fuzz_under">Fuzz underneath</button>
+            <button type="button" data-value="rust">Rust pustules</button>
+            <button type="button" data-value="sooty">Sooty black</button>
+            <button type="button" data-value="sticky">Sticky honeydew</button>
+            <button type="button" data-value="webbing">Webbing</button>
+            <button type="button" data-value="insects">Insects</button>
+            <button type="button" data-value="frass">Frass / droppings</button>
+            <button type="button" data-value="silver">Silvery scars</button>
+            <button type="button" data-value="galls">Blisters / galls</button>
+          </div>
+        </div>
+
+        <div class="grid2">
+          <label class="field">
+            <span>Weather lately</span>
+            <select id="weather">
+              <option value="">Not sure</option>
+              <option value="cool_wet">Cool and wet</option>
+              <option value="warm_wet">Warm and humid</option>
+              <option value="warm_dry">Hot and dry</option>
+              <option value="cool_dry">Cool and dry</option>
+              <option value="variable">Variable</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Soil / site</span>
+            <select id="soil">
+              <option value="unknown">Not sure</option>
+              <option value="clay">Heavy clay</option>
+              <option value="sandy">Sandy</option>
+              <option value="loam">Loam</option>
+              <option value="compacted">Compacted / waterlogged</option>
+              <option value="saline">Saline</option>
+              <option value="high_ph">Alkaline (pH &gt; 7)</option>
+              <option value="low_ph">Acid (pH &lt; 6)</option>
+              <option value="low_om">Low organic matter</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="q">
+          <label>How is it spread?</label>
+          <div class="chips" data-single="distribution">
+            <button type="button" data-value="patchy">Patchy</button>
+            <button type="button" data-value="uniform">Whole block</button>
+            <button type="button" data-value="edge">Field edge</button>
+            <button type="button" data-value="low_spot">Low / wet spot</button>
+          </div>
+        </div>
+
+        <div class="q">
+          <label>Recent management <span class="hint">pick all</span></label>
+          <div class="chips" data-multi="management">
+            <button type="button" data-value="high_n">Lots of nitrogen</button>
+            <button type="button" data-value="recent_manure">Fresh manure / compost</button>
+            <button type="button" data-value="overhead">Overhead irrigation</button>
+            <button type="button" data-value="dense">Dense canopy</button>
+            <button type="button" data-value="greenhouse">Greenhouse / indoors</button>
+            <button type="button" data-value="monoculture">Same crop for years</button>
+          </div>
+        </div>
+      </details>
+
+      <button class="primary" id="analyzeBtn" type="button" disabled>
+        <span>Diagnose leaf</span>
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p class="privacy">Photos stay on this device. The model runs from local files; nothing is sent anywhere.</p>
+    </div>
+  </section>
+
+  <section class="results" id="results" aria-live="polite">
+    <div class="empty" id="emptyState">
+      <div class="empty-art" aria-hidden="true">
+        <svg viewBox="0 0 220 160"><path d="M30 135C30 70 85 25 190 25c0 95-50 110-160 110Z" fill="#dfe8d2"/><path d="M40 128C80 92 125 55 180 38" stroke="#2f5d43" stroke-width="2" fill="none" opacity=".5"/><circle cx="82" cy="98" r="5" fill="#b5483d" opacity=".55"/><circle cx="104" cy="80" r="3.4" fill="#b5483d" opacity=".45"/><circle cx="70" cy="112" r="3" fill="#b5483d" opacity=".4"/><path d="M140 52c8 0 14 5 14 12" stroke="#8aa06a" stroke-width="2" fill="none"/></svg>
+      </div>
+      <h2>A photo and four answers.</h2>
+      <p>You get a ranked differential, the mineral story behind it, what to confirm first, and a plan that builds soil rather than dependence.</p>
+      <div class="empty-points">
+        <div><strong>1</strong><span>Photograph the worst leaf, top and underside if you can.</span></div>
+        <div><strong>2</strong><span>Answer what you know. “Not sure” is a valid answer.</span></div>
+        <div><strong>3</strong><span>Read the differential — never treat a single guess as fact.</span></div>
+      </div>
+    </div>
+
+    <div class="loading" id="loading" hidden>
+      <div class="scan"><div class="scan-line"></div><svg viewBox="0 0 120 120"><path d="M20 100C20 45 55 15 105 15c0 55-30 85-85 85Z" fill="#e6eedb" stroke="#2f5d43" stroke-width="2"/><path d="M28 94C50 70 74 45 98 28" stroke="#2f5d43" stroke-width="2" fill="none" opacity=".45"/></svg></div>
+      <h2 id="loadingTitle">Reading the leaf…</h2>
+      <p id="loadingSub">The local vision model is describing symptoms, not guessing a product.</p>
+      <div class="elapsed" id="elapsed">0.0 s</div>
+    </div>
+
+    <article class="report" id="report" hidden></article>
+  </section>
+</main>
+
+<section class="how" id="how">
+  <div class="how-head">
+    <p class="eyebrow">How it works</p>
+    <h2>Perception by model.<br>Judgement by rules.</h2>
+    <p>The vision model is only allowed to describe what it sees. The diagnosis is assembled by a deterministic engine from a curated evidence base — so you can inspect every step.</p>
+  </div>
+  <div class="how-grid">
+    <div class="step"><span>01</span><h3>See</h3><p>MiniCPM-V 4.7 1B extracts a controlled set of symptoms: pattern, leaf age, signs, symmetry.</p></div>
+    <div class="step"><span>02</span><h3>Reason</h3><p>112 condition cards score those observations, the crop and your context. Lookalikes stay in the differential.</p></div>
+    <div class="step"><span>03</span><h3>Connect</h3><p>Each candidate carries its mineral and soil links, graded by evidence strength — not asserted as fact.</p></div>
+    <div class="step"><span>04</span><h3>Act</h3><p>Cultural, physical and biological steps come first. Rates are omitted where a test is required.</p></div>
+  </div>
+</section>
+
+<section class="library" id="library">
+  <div class="library-head">
+    <p class="eyebrow">The evidence base</p>
+    <h2>Built to say “I don’t know”.</h2>
+  </div>
+  <div class="library-grid">
+    <div class="lib-card"><strong id="libCount">112</strong><span>condition cards with lookalikes and confirmation tests</span></div>
+    <div class="lib-card"><strong>75</strong><span>verified extension and peer-reviewed sources</span></div>
+    <div class="lib-card"><strong>3</strong><span>evidence tiers: photo, field test, laboratory</span></div>
+    <div class="lib-card"><strong>0</strong><span>cloud calls, accounts or hidden uploads</span></div>
+  </div>
+  <p class="library-note">Hard stops are built in: no boron, copper or molybdenum rate without a soil or tissue test; no confirmation of a notifiable disease from a photograph; no “cure” language for biological inputs.</p>
+</section>
+
+<footer>
+  <div class="foot-brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 31C5 16 16 5 35 5c0 19-11 30-30 30Z" fill="currentColor"/><path d="M8 29C15 21 23 13 32 8" stroke="#f7f4ec" stroke-width="2" fill="none"/></svg> Leafwise</div>
+  <p>A local decision aid, not a substitute for a soil test, a hand lens or your extension service. Organic rules differ by jurisdiction.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

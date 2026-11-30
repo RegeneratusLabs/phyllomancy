@@ -1,0 +1,42 @@
+{
+  "id": "cassava_brown_streak",
+  "name": "Cassava brown streak disease",
+  "sci": "Cassava brown streak viruses",
+  "type": "viral",
+  "crops": [
+    "cassava"
+  ],
+  "summary": "Subtle yellow leaf blotches plus diagnostic brown corky root necrosis; whitefly-vectored and cutting-borne.",
+  "tags": {
+    "mosaic": 3,
+    "blotchy_mottle": 2,
+    "uniform_chlorosis": 1,
+    "leaf_roll": 1,
+    "stunting": 2
+  },
+  "context": {
+    "warm_dry": 2
+  },
+  "confused_with": [
+    "cassava_mosaic",
+    "cassava_green_mite",
+    "nutrient_deficiency"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Brown corky necrosis in the storage root is diagnostic",
+    "Leaf symptoms are subtle; root inspection is essential"
+  ],
+  "actions": [
+    "Use clean certified cuttings and resistant varieties.",
+    "Rogue infected plants; destroy affected roots.",
+    "Regional movement restrictions must be respected."
+  ],
+  "avoid": [
+    "Selling or planting cuttings from affected fields.",
+    "Relying on leaf symptoms alone."
+  ],
+  "sources": [
+    "https://cgspace.cgiar.org/bitstreams/e4f234f2-ad73-4579-9485-7e93c2d1b8fc/download"
+  ]
+}

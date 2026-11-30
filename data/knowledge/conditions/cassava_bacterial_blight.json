@@ -1,0 +1,44 @@
+{
+  "id": "cassava_bacterial_blight",
+  "name": "Cassava bacterial blight",
+  "sci": "Xanthomonas axonopodis pv. manihotis",
+  "type": "bacterial",
+  "crops": [
+    "cassava"
+  ],
+  "summary": "Angular water-soaked leaf spots, blight, wilting and exudate droplets on stems; rain splash and contaminated tools.",
+  "tags": {
+    "angular_lesion": 3,
+    "water_soaked": 3,
+    "wilting": 3,
+    "dieback": 3,
+    "dark_spots": 2,
+    "cankers": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3
+  },
+  "confused_with": [
+    "cassava_mosaic",
+    "cassava_green_mite",
+    "nutrient_deficiency"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Angular water-soaked lesions and stem exudate",
+    "Dieback from the tips"
+  ],
+  "actions": [
+    "Use clean cuttings; disinfect tools.",
+    "Remove infected plants; rotate.",
+    "Avoid working in wet foliage."
+  ],
+  "avoid": [
+    "Moving infected cuttings.",
+    "Tools shared between fields without disinfection."
+  ],
+  "sources": [
+    "https://cgspace.cgiar.org/bitstreams/e4f234f2-ad73-4579-9485-7e93c2d1b8fc/download"
+  ]
+}

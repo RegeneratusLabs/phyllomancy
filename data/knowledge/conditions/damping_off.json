@@ -1,0 +1,46 @@
+{
+  "id": "damping_off",
+  "name": "Damping off",
+  "sci": "Pythium/Rhizoctonia/Phytophthora spp.",
+  "type": "oomycete",
+  "crops": [
+    "*"
+  ],
+  "summary": "Seedlings collapse at the soil line with a blackened stem; wet, cold soil and dense sowing.",
+  "tags": {
+    "black_leg": 5,
+    "wilting": 3,
+    "stunting": 2,
+    "soft_rot": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "waterlogged": 3,
+    "humid": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "root_rot",
+    "bacterial_soft_rot",
+    "sclerotinia_white_mold"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Seedlings topple at the base; blackened, water-soaked stem.",
+    "Patches of missing seedlings in a tray."
+  ],
+  "actions": [
+    "Use clean seed-raising mix and clean trays; do not overwater.",
+    "Improve drainage and airflow; bottom-water.",
+    "Sow thinly; keep soil warm.",
+    "Trichoderma or Bacillus seed/soil treatment; remove affected cells."
+  ],
+  "avoid": [
+    "Overwatering and cold soil.",
+    "Reusing contaminated trays/mix.",
+    "Dense sowing."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/vegetables/damping-off/"
+  ]
+}

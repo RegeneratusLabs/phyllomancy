@@ -1,0 +1,51 @@
+{
+  "id": "virus_mosaic",
+  "name": "Unspecified virus / mosaic",
+  "sci": "",
+  "type": "viral",
+  "crops": [
+    "*"
+  ],
+  "summary": "Mottled light/dark green mosaic, distortion and stunting; vectored by aphids, whiteflies or thrips depending on the virus.",
+  "tags": {
+    "mosaic": 5,
+    "blotchy_mottle": 4,
+    "curl_distortion": 3,
+    "stunting": 3,
+    "asymmetric": 2
+  },
+  "context": {
+    "warm_dry": 1
+  },
+  "confused_with": [
+    "magnesium_deficiency",
+    "manganese_deficiency",
+    "herbicide_drift",
+    "thrips"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "High N supports vector populations but does not cause the virus.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Mosaic is asymmetric and does not respect veins; no necrosis in early stages.",
+    "Vector insects present; lab PCR for identity."
+  ],
+  "actions": [
+    "Remove infected plants — there is no cure.",
+    "Control the vector (aphid/whitefly/thrips) and use clean planting material.",
+    "Choose resistant varieties; use mesh/row covers.",
+    "Do not save seed or cuttings from affected plants."
+  ],
+  "avoid": [
+    "Keeping infected plants.",
+    "Saving seed/cuttings.",
+    "Expecting a nutrient spray to cure a virus."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/tomato-mosaic-virus/"
+  ]
+}

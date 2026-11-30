@@ -1,0 +1,52 @@
+{
+  "id": "septoria_leaf_spot",
+  "name": "Septoria leaf spot",
+  "sci": "Septoria lycopersici",
+  "type": "fungal",
+  "crops": [
+    "tomato"
+  ],
+  "summary": "Many small circular spots with pale centres and dark margins, starting low in the canopy; tiny black dots (pycnidia) in the centre.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 3,
+    "yellow_halo": 2,
+    "old_leaves_first": 3,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_wet": 2,
+    "overhead_irrigation": 2,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "early_blight",
+    "bacterial_spot",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Adequate K supports leaf longevity; deficiency makes the canopy senesce early.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "10x lens: tiny black pycnidia in the pale centre",
+    "Spots stay small (2-6 mm) and numerous"
+  ],
+  "actions": [
+    "Remove lower infected leaves and bin them.",
+    "Mulch and water at soil level.",
+    "Increase spacing and airflow.",
+    "Rotate with non-solanaceous crops for two years.",
+    "Bacillus subtilis or potassium bicarbonate as protectants where pressure is high."
+  ],
+  "avoid": [
+    "Working among wet plants.",
+    "Saving seed from affected fruit."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/septoria-leaf-spot/"
+  ]
+}

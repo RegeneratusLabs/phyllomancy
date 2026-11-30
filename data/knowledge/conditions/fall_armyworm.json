@@ -1,0 +1,53 @@
+{
+  "id": "fall_armyworm",
+  "name": "Fall armyworm",
+  "sci": "Spodoptera frugiperda",
+  "type": "pest",
+  "crops": [
+    "corn",
+    "rice",
+    "sorghum",
+    "sugarcane",
+    "wheat"
+  ],
+  "summary": "Ragged whorl feeding, window-pane damage and moist frass in the whorl; a migratory moth pest.",
+  "tags": {
+    "holes": 4,
+    "frass": 5,
+    "skeletonized": 2,
+    "visible_insects": 2,
+    "stunting": 1
+  },
+  "context": {
+    "warm_wet": 2
+  },
+  "confused_with": [
+    "caterpillars",
+    "borers",
+    "grasshoppers"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Lush N-rich maize attracts egg-laying moths; it is not the cause of an outbreak.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Ragged holes and moist sawdust-like frass in the whorl.",
+    "Larva with an inverted Y on the head and four spots on the tail segment."
+  ],
+  "actions": [
+    "Scout whorls twice weekly when moths are flying.",
+    "Handpick on small plots; apply Bt to young larvae (before they enter the whorl).",
+    "Conserve predators and parasitoids; avoid broad-spectrum sprays.",
+    "Push-pull or trap crops; destroy residue."
+  ],
+  "avoid": [
+    "Spraying Bt on late-instar larvae deep in the whorl.",
+    "Ignoring early window-pane damage."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/corn/fall-armyworm/"
+  ]
+}

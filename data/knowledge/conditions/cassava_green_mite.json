@@ -1,0 +1,49 @@
+{
+  "id": "cassava_green_mite",
+  "name": "Cassava green mite",
+  "sci": "Mononychellus tanajoa",
+  "type": "pest",
+  "crops": [
+    "cassava"
+  ],
+  "summary": "Leaf chlorosis, downward curling and stunting at the terminal shoot; tiny mites need a lens.",
+  "tags": {
+    "stippling": 3,
+    "curl_distortion": 4,
+    "uniform_chlorosis": 3,
+    "stunting": 3,
+    "young_leaves_first": 3
+  },
+  "context": {
+    "warm_dry": 4,
+    "drought": 2
+  },
+  "confused_with": [
+    "cassava_mosaic",
+    "nitrogen_deficiency",
+    "spider_mites"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Drought and poor vigour worsen impact; no mineral cure.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Terminal leaves chlorotic and curled; mites ~0.8 mm under a lens.",
+    "Hot dry weather; wind dispersal."
+  ],
+  "actions": [
+    "Choose tolerant varieties; conserve predatory mites (Typhlodromalus aripo).",
+    "Avoid dusty conditions; maintain vigour.",
+    "Horticultural oil/soap on hotspots."
+  ],
+  "avoid": [
+    "Broad-spectrum sprays that kill predators.",
+    "Dusty roads and edges."
+  ],
+  "sources": [
+    "https://cgspace.cgiar.org/bitstreams/e4f234f2-ad73-4579-9485-7e93c2d1b8fc/download"
+  ]
+}

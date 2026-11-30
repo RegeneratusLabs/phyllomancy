@@ -1,0 +1,58 @@
+{
+  "id": "anthracnose",
+  "name": "Anthracnose",
+  "sci": "Colletotrichum spp.",
+  "type": "fungal",
+  "crops": [
+    "strawberry",
+    "bean",
+    "cucumber",
+    "tomato",
+    "grape",
+    "mango",
+    "*"
+  ],
+  "summary": "Sunken dark lesions with black pinhead acervuli, often on fruit and stems; warm wet weather.",
+  "tags": {
+    "necrotic_spots": 3,
+    "dark_spots": 3,
+    "soft_rot": 2,
+    "fruit_damage": 3,
+    "cankers": 2,
+    "water_soaked": 1
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3,
+    "overhead_irrigation": 2
+  },
+  "confused_with": [
+    "botrytis",
+    "bacterial_soft_rot",
+    "cercospora_leaf_spot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium affects fruit skin strength; it does not control anthracnose.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Black pinhead acervuli in a sunken lesion (10x lens).",
+    "Warm wet weather and splash dispersal."
+  ],
+  "actions": [
+    "Use certified plants/seed; rotate.",
+    "Remove infected fruit and plants; avoid overhead irrigation.",
+    "Mulch to reduce splash; improve airflow.",
+    "Copper is limited; sanitation is the main organic lever."
+  ],
+  "avoid": [
+    "Overhead irrigation.",
+    "Leaving infected fruit on the ground."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/strawberry/anthracnose/"
+  ]
+}

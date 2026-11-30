@@ -1,0 +1,57 @@
+{
+  "id": "cotton_leaf_reddening",
+  "name": "Cotton leaf reddening",
+  "sci": "abiotic / physiological",
+  "type": "abiotic",
+  "crops": [
+    "cotton"
+  ],
+  "summary": "Reddening of older leaves, often linked to K deficiency, water stress, salinity or root problems; a symptom, not a disease.",
+  "tags": {
+    "purple_tint": 5,
+    "marginal_necrosis": 2,
+    "old_leaves_first": 3,
+    "premature_drop": 2,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "drought": 2,
+    "saline": 2,
+    "low_k": 2,
+    "waterlogged": 1
+  },
+  "confused_with": [
+    "potassium_deficiency",
+    "salt_toxicity",
+    "drought",
+    "manganese_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "K deficiency is a common cause of cotton leaf reddening; check soil K and EC.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Mg",
+      "relation": "Mg deficiency can contribute to reddening in some fields.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Soil K and EC tests; check root health and water stress.",
+    "Pattern is usually uniform across the block, not patchy."
+  ],
+  "actions": [
+    "Test soil K and EC before adding fertilizer.",
+    "Fix irrigation and drainage; avoid drought stress.",
+    "Correct K only if the test is low; avoid salt-heavy inputs."
+  ],
+  "avoid": [
+    "Adding K without a test.",
+    "Irrigating with saline water."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

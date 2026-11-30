@@ -1,0 +1,50 @@
+{
+  "id": "apple_black_rot",
+  "name": "Apple black rot / frogeye leaf spot",
+  "sci": "Botryosphaeria obtusa",
+  "type": "fungal",
+  "crops": [
+    "apple"
+  ],
+  "summary": "Frogeye leaf spots (grey centre, purple margin) and firm brown fruit rot with concentric rings; dead wood is the reservoir.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 2,
+    "target_rings": 2,
+    "fruit_damage": 3,
+    "cankers": 2
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "apple_scab",
+    "cedar_apple_rust",
+    "bitter_pit"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Bitter pit is a calcium delivery disorder and can be confused with fruit rots; it does not cause black rot.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Frogeye spots: grey centre with a purple halo",
+    "Fruit rot is firm with concentric rings, unlike soft rot"
+  ],
+  "actions": [
+    "Prune out dead wood and cankers in dry weather.",
+    "Remove mummified fruit from the tree and ground.",
+    "Improve tree vigour and airflow.",
+    "Copper or sulfur during the dormant/early season; protect wounds."
+  ],
+  "avoid": [
+    "Leaving mummies and dead spurs in the canopy.",
+    "Over-fertilising with N."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/apple/black-rot/"
+  ]
+}

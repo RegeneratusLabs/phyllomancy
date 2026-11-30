@@ -1,0 +1,54 @@
+{
+  "id": "magnesium_deficiency",
+  "name": "Magnesium deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Interveinal yellowing of older leaves with green veins; in severe cases the margins die. Excess K or Ca can induce it.",
+  "tags": {
+    "interveinal_chlorosis": 5,
+    "old_leaves_first": 5,
+    "marginal_necrosis": 2,
+    "bilateral_symmetry": 3,
+    "premature_drop": 2
+  },
+  "context": {
+    "low_ph": 2,
+    "sandy": 2,
+    "high_n": 1
+  },
+  "confused_with": [
+    "iron_deficiency",
+    "manganese_deficiency",
+    "nitrogen_deficiency",
+    "virus_mosaic"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Mg",
+      "relation": "Deficiency causes interveinal chlorosis on old leaves; K/Ca antagonism can induce it even when soil Mg is adequate.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Old leaves: yellow between veins, veins green.",
+    "Soil Mg low and/or Ca:Mg or K:Mg strongly skewed; leaf Mg test."
+  ],
+  "actions": [
+    "If pH is low, dolomitic lime is the double-purpose fix.",
+    "If pH is adequate, correct with a tested Mg source; do not use Epsom salt as a tonic.",
+    "Look at K and Ca ratios, not just the Mg number.",
+    "Reduce excess K."
+  ],
+  "avoid": [
+    "Epsom salt as a universal cure.",
+    "Adding Mg without a test.",
+    "Ignoring high K."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "Mg"
+}

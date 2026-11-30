@@ -1,0 +1,48 @@
+{
+  "id": "wheat_stripe_rust",
+  "name": "Wheat stripe rust",
+  "sci": "Puccinia striiformis f. sp. tritici",
+  "type": "fungal",
+  "crops": [
+    "wheat"
+  ],
+  "summary": "Bright yellow-orange pustules arranged in stripes between veins; can kill the flag leaf.",
+  "tags": {
+    "rust_pustules": 5,
+    "interveinal_chlorosis": 2,
+    "marginal_necrosis": 1
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "high_n": 1
+  },
+  "confused_with": [
+    "wheat_leaf_rust",
+    "wheat_stem_rust",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N lengthens the susceptible period.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Pustules in stripes, not scattered",
+    "Cool (10-18 C) moist weather"
+  ],
+  "actions": [
+    "Choose currently resistant varieties (races change).",
+    "Plant early, avoid excess N.",
+    "Monitor and consult local extension forecasts."
+  ],
+  "avoid": [
+    "Excess N.",
+    "Assuming last year's resistant variety is still resistant."
+  ],
+  "sources": [
+    "https://wyoextension.org/agpubs/pubs/B-1345-stripe-rust_web.pdf"
+  ]
+}

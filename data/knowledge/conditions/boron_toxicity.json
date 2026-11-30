@@ -1,0 +1,49 @@
+{
+  "id": "boron_toxicity",
+  "name": "Boron toxicity",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Marginal and tip necrosis, yellowing and stunting from too much boron; easily caused by guessing a borax rate.",
+  "tags": {
+    "marginal_necrosis": 5,
+    "uniform_chlorosis": 3,
+    "necrotic_spots": 2,
+    "stunting": 3
+  },
+  "context": {
+    "saline": 2,
+    "low_om": 1
+  },
+  "confused_with": [
+    "boron_deficiency",
+    "salt_toxicity",
+    "potassium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "B",
+      "relation": "The window between deficiency and toxicity is narrow; toxicity is usually caused by over-application.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Marginal burn after a B application; soil hot-water B high.",
+    "Deficiency and toxicity can both distort growth — the test decides."
+  ],
+  "actions": [
+    "Stop all B inputs.",
+    "Leach where drainage allows; add organic matter.",
+    "Do not apply B again without a soil/tissue test.",
+    "Record the application rate and date."
+  ],
+  "avoid": [
+    "Guessing borax rates.",
+    "Repeating a B spray 'to be safe'."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ]
+}

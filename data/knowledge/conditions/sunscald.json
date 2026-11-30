@@ -1,0 +1,47 @@
+{
+  "id": "sunscald",
+  "name": "Sunscald",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "tomato",
+    "pepper",
+    "apple",
+    "grape",
+    "*"
+  ],
+  "summary": "Papery, bleached or white patches on the side exposed to sudden sun; fruit or leaves, sharp boundary.",
+  "tags": {
+    "sunscald": 5,
+    "necrotic_spots": 2,
+    "water_soaked": 1,
+    "fruit_damage": 3
+  },
+  "context": {
+    "warm_dry": 3,
+    "drought": 2
+  },
+  "confused_with": [
+    "bacterial_soft_rot",
+    "anthracnose",
+    "late_blight"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Papery, dry, sharply bounded patch on the exposed side; no sporulation.",
+    "Follows defoliation, pruning or a heatwave."
+  ],
+  "actions": [
+    "Maintain canopy cover; do not over-defoliate.",
+    "Shade cloth for exposed fruit.",
+    "Keep irrigation steady.",
+    "Remove badly damaged fruit."
+  ],
+  "avoid": [
+    "Over-pruning in heat.",
+    "Assuming every fruit patch is a disease."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

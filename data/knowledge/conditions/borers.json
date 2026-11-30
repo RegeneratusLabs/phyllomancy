@@ -1,0 +1,51 @@
+{
+  "id": "borers",
+  "name": "Stem / shoot / fruit borers",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "tomato",
+    "corn",
+    "rice",
+    "sugarcane",
+    "apple",
+    "peach",
+    "*"
+  ],
+  "summary": "Entry holes with frass, wilting shoots, dead hearts, tunnelled fruit or stems.",
+  "tags": {
+    "holes": 3,
+    "frass": 4,
+    "wilting": 3,
+    "dieback": 3,
+    "fruit_damage": 3,
+    "visible_insects": 1
+  },
+  "context": {
+    "warm_wet": 1,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "caterpillars",
+    "colorado_potato_beetle",
+    "stem_rot"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Entry hole with fresh frass; cut open the stem/fruit to find the larva.",
+    "Wilting shoot with a hollow stem."
+  ],
+  "actions": [
+    "Remove and destroy infested shoots/fruit; prune below the entry hole.",
+    "Pheromone traps and degree-day timing for moths.",
+    "Trichogramma releases; Bt for young larvae; entomopathogenic nematodes for soil stages.",
+    "Sanitation: destroy crop residue where larvae overwinter."
+  ],
+  "avoid": [
+    "Leaving infested fruit/shoots on the ground.",
+    "Spraying contact insecticides into closed stems."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7415.html"
+  ]
+}

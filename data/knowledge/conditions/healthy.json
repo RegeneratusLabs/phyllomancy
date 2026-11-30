@@ -1,0 +1,33 @@
+{
+  "id": "healthy",
+  "name": "No problem detected",
+  "sci": "",
+  "type": "healthy",
+  "crops": [
+    "*"
+  ],
+  "summary": "A healthy leaf with no clear pest, disease or nutrient pattern; continue monitoring.",
+  "tags": {
+    "bilateral_symmetry": 1
+  },
+  "context": {},
+  "confused_with": [
+    "mild_nutrient_deficiency",
+    "early_pest_damage"
+  ],
+  "mineral": [],
+  "confirm": [
+    "No lesions, no signs, even colour, turgid leaf."
+  ],
+  "actions": [
+    "Keep monitoring the underside and new growth weekly.",
+    "Maintain mulch, irrigation and balanced nutrition.",
+    "Photograph again if anything changes."
+  ],
+  "avoid": [
+    "Treating a healthy plant 'preventively' with inputs."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

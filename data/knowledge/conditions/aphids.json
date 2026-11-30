@@ -1,0 +1,56 @@
+{
+  "id": "aphids",
+  "name": "Aphids",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Colonies of small soft insects on young shoots and undersides, honeydew, sooty mould and curled new growth.",
+  "tags": {
+    "honeydew": 4,
+    "sooty_mold": 4,
+    "curl_distortion": 3,
+    "visible_insects": 3,
+    "stunting": 2,
+    "young_leaves_first": 2,
+    "eggs_or_skins": 2
+  },
+  "context": {
+    "warm_dry": 1,
+    "high_n": 3,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "whitefly",
+    "thrips",
+    "scale_insects",
+    "mealybugs"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N raises phloem amino acids and increases aphid fecundity — the best-supported nutrition-pest link.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Turn a leaf over: aphids cluster on new growth; ants often attend them.",
+    "Sooty mould and sticky honeydew are strong indirect signs."
+  ],
+  "actions": [
+    "Check new growth twice a week; squash small colonies by hand.",
+    "Strong water spray, then insecticidal soap or horticultural oil on the undersides.",
+    "Encourage ladybirds, hoverflies and Aphidius wasps; avoid broad-spectrum sprays.",
+    "Remove heavily infested tips; control ants.",
+    "Reduce excess N; do not 'feed through' an outbreak."
+  ],
+  "avoid": [
+    "Broad-spectrum sprays that kill predators.",
+    "High-N feeding during an outbreak.",
+    "Neem during bloom without checking pollinator risk."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7401.html"
+  ]
+}

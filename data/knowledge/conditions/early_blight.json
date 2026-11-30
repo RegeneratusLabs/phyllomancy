@@ -1,0 +1,60 @@
+{
+  "id": "early_blight",
+  "name": "Early blight",
+  "sci": "Alternaria solani",
+  "type": "fungal",
+  "crops": [
+    "tomato",
+    "potato",
+    "eggplant"
+  ],
+  "summary": "Dark leathery spots with concentric rings, starting on older leaves. The classic target-board lesion.",
+  "tags": {
+    "necrotic_spots": 3,
+    "target_rings": 5,
+    "yellow_halo": 3,
+    "old_leaves_first": 3,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_wet": 2,
+    "overhead_irrigation": 1,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "late_blight",
+    "septoria_leaf_spot",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Low K and unbalanced N accelerate leaf senescence and are associated with more severe early blight.",
+      "grade": "L-M"
+    },
+    {
+      "nutrient": "N",
+      "relation": "Excess N produces dense, shaded canopy that holds leaf wetness.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "10x lens: concentric rings and dark sporulation",
+    "Lesions begin on lower, older leaves and move up"
+  ],
+  "actions": [
+    "Remove and bin the lowest infected leaves; do not compost them.",
+    "Mulch under the plants to stop soil splash.",
+    "Stake or prune for airflow; water at the base in the morning.",
+    "Rotate away from tomato, potato and eggplant for at least two years.",
+    "If pressure is high, apply Bacillus subtilis or potassium bicarbonate on a protectant schedule; rotate modes of action."
+  ],
+  "avoid": [
+    "Overhead watering in the evening.",
+    "Heavy nitrogen to 'push' the crop through.",
+    "Repeated copper without a resistance plan."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/early-blight/"
+  ]
+}

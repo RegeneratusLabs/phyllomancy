@@ -1,0 +1,60 @@
+{
+  "id": "phytophthora_blight",
+  "name": "Phytophthora blight",
+  "sci": "Phytophthora capsici",
+  "type": "oomycete",
+  "crops": [
+    "pepper",
+    "cucumber",
+    "squash",
+    "tomato",
+    "eggplant"
+  ],
+  "summary": "Rapid wilting with a dark girdling stem lesion and white mould at the base; driven by saturated soil and surface water.",
+  "tags": {
+    "wilting": 5,
+    "dark_spots": 3,
+    "water_soaked": 2,
+    "white_fuzz": 2,
+    "soft_rot": 2,
+    "fruit_damage": 2,
+    "dieback": 2
+  },
+  "context": {
+    "waterlogged": 5,
+    "humid": 3,
+    "warm_wet": 2,
+    "clay": 2
+  },
+  "confused_with": [
+    "root_rot",
+    "fusarium_wilt",
+    "bacterial_wilt_cucurbit",
+    "drought"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium does not rescue Phytophthora; drainage is the dominant lever.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Dark girdling lesion at the soil line; white mould in humid weather.",
+    "Saturated soil and water moving across the block."
+  ],
+  "actions": [
+    "Raised beds and drainage; never irrigate across a slope.",
+    "Remove infected plants with roots; stop moving water through the block.",
+    "Rotate at least 3 years with cereals/non-hosts; clean equipment.",
+    "Trichoderma/compost amendments are suppressive at best."
+  ],
+  "avoid": [
+    "Over-irrigation.",
+    "Moving water or soil between beds.",
+    "Replanting susceptible crops on the same low spot."
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/animal-and-crops/plant-health/disease-factsheets/field-vegetables/phytophthora_blight_of_cucurbits_and_pepper.pdf"
+  ]
+}

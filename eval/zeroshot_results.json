@@ -1,0 +1,1186 @@
+{
+ "summary": {
+  "n": 40,
+  "direct_accuracy": 0.2,
+  "engine_accuracy": 0.4,
+  "conditions": 20,
+  "per_class": {
+   "apple_black_rot": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "apple_scab": {
+    "n": 2,
+    "direct": 1,
+    "engine": 2
+   },
+   "bacterial_spot": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "cedar_apple_rust": {
+    "n": 2,
+    "direct": 2,
+    "engine": 2
+   },
+   "citrus_hlb": {
+    "n": 2,
+    "direct": 0,
+    "engine": 1
+   },
+   "early_blight": {
+    "n": 2,
+    "direct": 0,
+    "engine": 1
+   },
+   "grape_black_rot": {
+    "n": 2,
+    "direct": 1,
+    "engine": 0
+   },
+   "grape_esca": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "grape_leaf_blight": {
+    "n": 2,
+    "direct": 0,
+    "engine": 2
+   },
+   "healthy": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "late_blight": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "leaf_mold": {
+    "n": 2,
+    "direct": 2,
+    "engine": 1
+   },
+   "peach_bacterial_spot": {
+    "n": 2,
+    "direct": 0,
+    "engine": 2
+   },
+   "powdery_mildew": {
+    "n": 2,
+    "direct": 2,
+    "engine": 2
+   },
+   "septoria_leaf_spot": {
+    "n": 2,
+    "direct": 0,
+    "engine": 2
+   },
+   "spider_mites": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "strawberry_leaf_scorch": {
+    "n": 2,
+    "direct": 0,
+    "engine": 1
+   },
+   "tomato_target_spot": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "tylcv": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   },
+   "virus_mosaic": {
+    "n": 2,
+    "direct": 0,
+    "engine": 0
+   }
+  }
+ },
+ "results": [
+  {
+   "image": "data/processed/images/plantvillage/apple_black_rot/faf850d0d1fde68ca2.jpg",
+   "true": "apple_black_rot",
+   "crop": "apple",
+   "vision_cause": "Apple scab",
+   "vision_id": "apple_scab",
+   "vision_ok": false,
+   "engine_id": "apple_scab",
+   "engine_ok": false,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "oozing",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "corky blisters with no spores",
+    "likely_cause": "Apple scab",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/apple_black_rot/e5b0b91fafaadbe627.jpg",
+   "true": "apple_black_rot",
+   "crop": "apple",
+   "vision_cause": "Apple scab",
+   "vision_id": "apple_scab",
+   "vision_ok": false,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "oozing",
+     "rust_pustules",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "corky blisters with no spores",
+    "likely_cause": "Apple scab",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/apple_scab/e50945d6cb045b9b05.jpg",
+   "true": "apple_scab",
+   "crop": "apple",
+   "vision_cause": "Apple scab",
+   "vision_id": "apple_scab",
+   "vision_ok": true,
+   "engine_id": "apple_scab",
+   "engine_ok": true,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "dark brown to black spots with possible webbing",
+    "likely_cause": "Apple scab",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/apple_scab/be127a2ac211b482fb.jpg",
+   "true": "apple_scab",
+   "crop": "apple",
+   "vision_cause": "Powdery mildew",
+   "vision_id": "powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "apple_scab",
+   "engine_ok": true,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/bacterial_spot/cf146cfa8efeb87460.jpg",
+   "true": "bacterial_spot",
+   "crop": "pepper",
+   "vision_cause": "Aphids",
+   "vision_id": "aphids",
+   "vision_ok": false,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "pepper",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "downy_growth",
+     "frass",
+     "downy_growth"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown_and_yellow_spots_with_concentric_rings",
+    "likely_cause": "Aphids",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/bacterial_spot/a45726ad57439c30b1.jpg",
+   "true": "bacterial_spot",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "fusarium_wilt",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "webbing",
+     "silk",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/cedar_apple_rust/285e520d9d0e73f245.jpg",
+   "true": "cedar_apple_rust",
+   "crop": "apple",
+   "vision_cause": "Cedar apple rust",
+   "vision_id": "cedar_apple_rust",
+   "vision_ok": true,
+   "engine_id": "cedar_apple_rust",
+   "engine_ok": true,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "rust_pustules",
+     "sooty_mould"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "orange/brown rust pustules and scattered spots",
+    "likely_cause": "Cedar apple rust",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/cedar_apple_rust/9d1c1906201b59c974.jpg",
+   "true": "cedar_apple_rust",
+   "crop": "apple",
+   "vision_cause": "Cedar apple rust",
+   "vision_id": "cedar_apple_rust",
+   "vision_ok": true,
+   "engine_id": "cedar_apple_rust",
+   "engine_ok": true,
+   "obs": {
+    "crop": "apple",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "rust_pustules",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "orange/brown rust pustules scattered across leaf",
+    "likely_cause": "Cedar apple rust",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/citrus_hlb/b9f7603848db7467e5.jpg",
+   "true": "citrus_hlb",
+   "crop": "orange",
+   "vision_cause": "Magnesium deficiency",
+   "vision_id": "magnesium_deficiency",
+   "vision_ok": false,
+   "engine_id": "citrus_hlb",
+   "engine_ok": true,
+   "obs": {
+    "crop": "citrus",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "powdery_coating",
+     "none",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Magnesium deficiency",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/citrus_hlb/6ada45fbef883e488d.jpg",
+   "true": "citrus_hlb",
+   "crop": "orange",
+   "vision_cause": "unknown",
+   "vision_id": null,
+   "vision_ok": false,
+   "engine_id": "nitrogen_deficiency",
+   "engine_ok": false,
+   "obs": {
+    "crop": "citrus",
+    "affected_age": "old_leaves",
+    "pattern": "uniform_paling",
+    "signs": [
+     "none",
+     "none"
+    ],
+    "asymmetry": "symmetric",
+    "severity": "moderate",
+    "description": "green leaf with slight yellowing, no obvious pest or disease",
+    "likely_cause": "unknown",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/early_blight/adcd35ddc7a48440b7.jpg",
+   "true": "early_blight",
+   "crop": "potato",
+   "vision_cause": "Potato leafroll virus",
+   "vision_id": "potato_leafroll",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": true,
+   "obs": {
+    "crop": "potato",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Potato leafroll virus",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/early_blight/b8cc6a5cd00f70ad48.jpg",
+   "true": "early_blight",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "septoria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "yellowing with dark brown spots",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_black_rot/cf1011de11515ad2bc.jpg",
+   "true": "grape_black_rot",
+   "crop": "grape",
+   "vision_cause": "Grape powdery mildew",
+   "vision_id": "grape_powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown, necrotic spots with concentric rings",
+    "likely_cause": "Grape powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_black_rot/cf3a477a59a21a48ea.jpg",
+   "true": "grape_black_rot",
+   "crop": "grape",
+   "vision_cause": "Grape black rot",
+   "vision_id": "grape_black_rot",
+   "vision_ok": true,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "rust_pustules",
+     "rust_pustules",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown_pustules_with_rust",
+    "likely_cause": "Grape black rot",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_esca/06cd30b0288142ed56.jpg",
+   "true": "grape_esca",
+   "crop": "grape",
+   "vision_cause": "Rust",
+   "vision_id": "rust_generic",
+   "vision_ok": false,
+   "engine_id": "grape_leaf_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "rust_pustules",
+     "rust_pustules",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "red_brown_rust_spots_on_green_leaf",
+    "likely_cause": "Rust",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_esca/36c71a19d26a965041.jpg",
+   "true": "grape_esca",
+   "crop": "grape",
+   "vision_cause": "Grape powdery mildew",
+   "vision_id": "grape_powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "grape_powdery_mildew",
+   "engine_ok": false,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "rust_pustules",
+     "webbing",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "orange_brown_rust_on_edges_with_white_powder",
+    "likely_cause": "Grape powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_leaf_blight/fb9c343088facfabe7.jpg",
+   "true": "grape_leaf_blight",
+   "crop": "grape",
+   "vision_cause": "Grape powdery mildew",
+   "vision_id": "grape_powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "grape_leaf_blight",
+   "engine_ok": true,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "downy_growth"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Grape powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/grape_leaf_blight/bcf8393b416a601faa.jpg",
+   "true": "grape_leaf_blight",
+   "crop": "grape",
+   "vision_cause": "Grey mould / Botrytis",
+   "vision_id": "botrytis",
+   "vision_ok": false,
+   "engine_id": "grape_leaf_blight",
+   "engine_ok": true,
+   "obs": {
+    "crop": "grape",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "downy_growth",
+     "frass"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown spots with concentric rings",
+    "likely_cause": "Grey mould / Botrytis",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/healthy/8b07521af0dc5859ac.jpg",
+   "true": "healthy",
+   "crop": "peach",
+   "vision_cause": "Rust",
+   "vision_id": "rust_generic",
+   "vision_ok": false,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "peach",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "frass",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "possible rust or spider mite damage",
+    "likely_cause": "Rust",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/healthy/bcdd9bdad2fe1f830a.jpg",
+   "true": "healthy",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "silk",
+     "webbing",
+     "frass",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "leaf mold or mildew",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/late_blight/1488f183caa55f761f.jpg",
+   "true": "late_blight",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "septoria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "webbing",
+     "silk",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown, corky blotch with possible spore presence",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/late_blight/609448272212a51b4b.jpg",
+   "true": "late_blight",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "leaf_mold",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "powdery_coating",
+     "downy_growth"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/leaf_mold/869a0a15fc97824f96.jpg",
+   "true": "leaf_mold",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": true,
+   "engine_id": "fusarium_wilt",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "webbing",
+     "frass",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/leaf_mold/63f3679f401872e575.jpg",
+   "true": "leaf_mold",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": true,
+   "engine_id": "leaf_mold",
+   "engine_ok": true,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "powdery_coating",
+     "downy_growth"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/peach_bacterial_spot/7aa54c19bb0b31481c.jpg",
+   "true": "peach_bacterial_spot",
+   "crop": "peach",
+   "vision_cause": "Rust",
+   "vision_id": "rust_generic",
+   "vision_ok": false,
+   "engine_id": "peach_bacterial_spot",
+   "engine_ok": true,
+   "obs": {
+    "crop": "peach",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "downy_growth",
+     "frass",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown_and_orange_pustules",
+    "likely_cause": "Rust",
+    "confidence": 0.7,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/peach_bacterial_spot/8a143af979573d2c32.jpg",
+   "true": "peach_bacterial_spot",
+   "crop": "peach",
+   "vision_cause": "Rust",
+   "vision_id": "rust_generic",
+   "vision_ok": false,
+   "engine_id": "peach_bacterial_spot",
+   "engine_ok": true,
+   "obs": {
+    "crop": "peach",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "yellow_to_brown_with_brown_spots",
+    "likely_cause": "Rust",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/powdery_mildew/acbb03a05ebf3a14dd.jpg",
+   "true": "powdery_mildew",
+   "crop": "squash",
+   "vision_cause": "Powdery mildew",
+   "vision_id": "powdery_mildew",
+   "vision_ok": true,
+   "engine_id": "powdery_mildew",
+   "engine_ok": true,
+   "obs": {
+    "crop": "squash",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "powdery_coating",
+     "none",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/powdery_mildew/069eb594367ad4f247.jpg",
+   "true": "powdery_mildew",
+   "crop": "squash",
+   "vision_cause": "Powdery mildew",
+   "vision_id": "powdery_mildew",
+   "vision_ok": true,
+   "engine_id": "powdery_mildew",
+   "engine_ok": true,
+   "obs": {
+    "crop": "squash",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "powdery_coating",
+     "none",
+     "none"
+    ],
+    "asymmetry": "symmetric",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/septoria_leaf_spot/5d1be21fd7bc176391.jpg",
+   "true": "septoria_leaf_spot",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "septoria_leaf_spot",
+   "engine_ok": true,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "visible_powdered_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/septoria_leaf_spot/87ae5bb6c02c3a9697.jpg",
+   "true": "septoria_leaf_spot",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "septoria_leaf_spot",
+   "engine_ok": true,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown_orange_pustules_on_green_leaves",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/spider_mites/295ddf3db3cef98ded.jpg",
+   "true": "spider_mites",
+   "crop": "tomato",
+   "vision_cause": "Magnesium deficiency",
+   "vision_id": "magnesium_deficiency",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "frass",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white powder on upper surface, possible downy mildew or powdery mildew",
+    "likely_cause": "Magnesium deficiency",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/spider_mites/078a3706008479537c.jpg",
+   "true": "spider_mites",
+   "crop": "tomato",
+   "vision_cause": "Tomato leaf mold",
+   "vision_id": "leaf_mold",
+   "vision_ok": false,
+   "engine_id": "fusarium_wilt",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "powdery_coating",
+    "signs": [
+     "webbing",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "white_powder_on_upper_surface",
+    "likely_cause": "Tomato leaf mold",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/strawberry_leaf_scorch/30a4603be37ff3451d.jpg",
+   "true": "strawberry_leaf_scorch",
+   "crop": "strawberry",
+   "vision_cause": "Strawberry powdery mildew",
+   "vision_id": "strawberry_powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "alternaria_leaf_spot",
+   "engine_ok": false,
+   "obs": {
+    "crop": "strawberry",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "powdery_coating",
+     "frass",
+     "none"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "green_to-red_bulblet_with_powdered_mould",
+    "likely_cause": "Strawberry powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/strawberry_leaf_scorch/8e7da417b7be9f9d87.jpg",
+   "true": "strawberry_leaf_scorch",
+   "crop": "strawberry",
+   "vision_cause": "Strawberry powdery mildew",
+   "vision_id": "strawberry_powdery_mildew",
+   "vision_ok": false,
+   "engine_id": "strawberry_leaf_scorch",
+   "engine_ok": true,
+   "obs": {
+    "crop": "strawberry",
+    "affected_age": "old_leaves",
+    "pattern": "spots",
+    "signs": [
+     "powdery_coating",
+     "downy_growth"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "brown_spots_with_powder",
+    "likely_cause": "Strawberry powdery mildew",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/tomato_target_spot/166b40904c57ac01b1.jpg",
+   "true": "tomato_target_spot",
+   "crop": "tomato",
+   "vision_cause": "Spider mites",
+   "vision_id": "spider_mites",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "powdery_coating"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "leaf with visible vein patterns and possible spider mite webbing",
+    "likely_cause": "Spider mites",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/tomato_target_spot/a2f28e65afc6373662.jpg",
+   "true": "tomato_target_spot",
+   "crop": "tomato",
+   "vision_cause": "Fusarium wilt",
+   "vision_id": "fusarium_wilt",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "silk",
+     "frass",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "rust-colored pustules on leaf surface",
+    "likely_cause": "Fusarium wilt",
+    "confidence": 0.6,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/tylcv/45f4c765c2e79f0dd9.jpg",
+   "true": "tylcv",
+   "crop": "tomato",
+   "vision_cause": "Septoria leaf spot",
+   "vision_id": "septoria_leaf_spot",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "Alternaria-type leaf spot with concentric rings",
+    "likely_cause": "Septoria leaf spot",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/tylcv/1f99fc2566aff0b90e.jpg",
+   "true": "tylcv",
+   "crop": "tomato",
+   "vision_cause": "Septoria leaf spot",
+   "vision_id": "septoria_leaf_spot",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "Alternaria-type leaf spot with concentric rings",
+    "likely_cause": "Septoria leaf spot",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/virus_mosaic/a4a4f0d18904e2a10c.jpg",
+   "true": "virus_mosaic",
+   "crop": "tomato",
+   "vision_cause": "Septoria leaf spot",
+   "vision_id": "septoria_leaf_spot",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "Alternaria-type leaf spot with concentric rings",
+    "likely_cause": "Septoria leaf spot",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  },
+  {
+   "image": "data/processed/images/plantvillage/virus_mosaic/af7bf587d9ca75805b.jpg",
+   "true": "virus_mosaic",
+   "crop": "tomato",
+   "vision_cause": "Septoria leaf spot",
+   "vision_id": "septoria_leaf_spot",
+   "vision_ok": false,
+   "engine_id": "early_blight",
+   "engine_ok": false,
+   "obs": {
+    "crop": "tomato",
+    "affected_age": "old_leaves",
+    "pattern": "concentric_rings",
+    "signs": [
+     "webbing",
+     "silk",
+     "rust_pustules"
+    ],
+    "asymmetry": "patchy",
+    "severity": "moderate",
+    "description": "Alternaria-type leaf spot with concentric rings",
+    "likely_cause": "Septoria leaf spot",
+    "confidence": 0.8,
+    "error": null
+   },
+   "error": null
+  }
+ ]
+}

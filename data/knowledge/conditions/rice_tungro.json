@@ -1,0 +1,41 @@
+{
+  "id": "rice_tungro",
+  "name": "Rice tungro",
+  "sci": "Rice tungro bacilliform virus + spherical virus",
+  "type": "viral",
+  "crops": [
+    "rice"
+  ],
+  "summary": "Yellow-orange discolouration, stunting and reduced tillering; vectored by green leafhoppers and requiring both viruses.",
+  "tags": {
+    "uniform_chlorosis": 4,
+    "stunting": 4,
+    "marginal_necrosis": 2,
+    "young_leaves_first": 2
+  },
+  "context": {
+    "warm_wet": 2
+  },
+  "confused_with": [
+    "nitrogen_deficiency",
+    "rice_brown_spot",
+    "bacterial_leaf_blight"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Yellow-orange leaves, stunting, leafhoppers present",
+    "Lab test for tungro viruses"
+  ],
+  "actions": [
+    "Use resistant varieties and clean seed.",
+    "Manage green leafhoppers; avoid overlapping rice crops.",
+    "Rogue infected plants; synchronise planting in the area."
+  ],
+  "avoid": [
+    "Overlapping crops.",
+    "Saving seed from affected fields."
+  ],
+  "sources": [
+    "https://www.lsuagcenter.com/topics/crops/rice/diseases"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "strawberry_powdery_mildew",
+  "name": "Strawberry powdery mildew",
+  "sci": "Podosphaera aphanis",
+  "type": "fungal",
+  "crops": [
+    "strawberry"
+  ],
+  "summary": "White patches on the underside, upward-curling leaf margins and purple blotching; fruit can be coated.",
+  "tags": {
+    "powdery_white": 3,
+    "downy_underside": 2,
+    "curl_distortion": 3,
+    "purple_tint": 2,
+    "fruit_damage": 2
+  },
+  "context": {
+    "humid": 3,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "botrytis",
+    "downy_mildew",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense foliage increase severity.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "White powder mainly on the underside; leaves curl upward",
+    "Purple blotching on the upper surface"
+  ],
+  "actions": [
+    "Open the canopy; remove old leaves.",
+    "Sulfur where temperature allows; potassium bicarbonate; oils.",
+    "Avoid overhead irrigation and high N."
+  ],
+  "avoid": [
+    "Sulfur in hot weather.",
+    "Dense, unpruned beds."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/strawberry/powdery-mildew/"
+  ]
+}

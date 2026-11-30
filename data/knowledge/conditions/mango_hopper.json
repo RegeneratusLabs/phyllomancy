@@ -1,0 +1,45 @@
+{
+  "id": "mango_hopper",
+  "name": "Mango hopper",
+  "sci": "Idioscopus spp.",
+  "type": "pest",
+  "crops": [
+    "mango"
+  ],
+  "summary": "Nymphs and adults suck sap from inflorescences and young leaves; honeydew, sooty mould, flower drop.",
+  "tags": {
+    "visible_insects": 3,
+    "honeydew": 3,
+    "sooty_mold": 3,
+    "flower_damage": 4,
+    "curl_distortion": 2,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_dry": 3,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "thrips",
+    "aphids",
+    "whitefly"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Hoppers on the panicle; honeydew and sooty mould; flower drop.",
+    "Nymphs hide in bark crevices and leaf whorls."
+  ],
+  "actions": [
+    "Prune for airflow; remove weeds and bark debris.",
+    "Conserve predators; avoid broad-spectrum sprays.",
+    "Oils/soaps on nymphs; monitor at panicle emergence.",
+    "Sanitation around the tree base."
+  ],
+  "avoid": [
+    "Dense canopy.",
+    "Broad-spectrum sprays."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/mango/"
+  ]
+}

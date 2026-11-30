@@ -1,0 +1,47 @@
+{
+  "id": "frogeye_leaf_spot",
+  "name": "Frogeye leaf spot (soybean)",
+  "sci": "Cercospora sojina",
+  "type": "fungal",
+  "crops": [
+    "soybean"
+  ],
+  "summary": "Circular spots with light grey centres and reddish-brown margins; warm humid weather and residue-borne.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 2,
+    "premature_drop": 1
+  },
+  "context": {
+    "warm_wet": 3,
+    "humid": 3,
+    "monoculture": 2
+  },
+  "confused_with": [
+    "soybean_rust",
+    "bacterial_blight_soy",
+    "potassium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "K sufficiency is associated with lower severity.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Grey centre with a reddish-brown margin",
+    "Spots more circular than rust pustules"
+  ],
+  "actions": [
+    "Rotate, use clean seed, choose resistant varieties.",
+    "Balanced K."
+  ],
+  "avoid": [
+    "Continuous soybean.",
+    "Saving seed from affected fields."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/frogeye-leaf-spot-of-soybean"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "sclerotinia_white_mold",
+  "name": "White mould / Sclerotinia",
+  "sci": "Sclerotinia spp.",
+  "type": "fungal",
+  "crops": [
+    "lettuce",
+    "bean",
+    "sunflower",
+    "*"
+  ],
+  "summary": "Water-soaked soft rot with white cottony mould and hard black sclerotia; cool wet conditions.",
+  "tags": {
+    "soft_rot": 4,
+    "white_fuzz": 4,
+    "water_soaked": 2,
+    "wilting": 3,
+    "dieback": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 4,
+    "dense_canopy": 3
+  },
+  "confused_with": [
+    "botrytis",
+    "bacterial_soft_rot",
+    "damping_off"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Dense N-driven canopy holds the humidity Sclerotinia needs.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "White cottony mould with hard black sclerotia.",
+    "Cool wet weather; plants collapse."
+  ],
+  "actions": [
+    "Rotate with cereals for 3+ years; bury sclerotia.",
+    "Improve airflow; avoid dense canopy; remove infected plants with surrounding soil.",
+    "Avoid overhead irrigation; control weeds."
+  ],
+  "avoid": [
+    "Composting infected material.",
+    "Dense canopy and overhead water."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/lettuce/lettuce-drop/"
+  ]
+}

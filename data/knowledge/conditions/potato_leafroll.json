@@ -1,0 +1,49 @@
+{
+  "id": "potato_leafroll",
+  "name": "Potato leafroll virus",
+  "sci": "PLRV",
+  "type": "viral",
+  "crops": [
+    "potato"
+  ],
+  "summary": "Upward rolling of lower leaves, pale and brittle foliage, stunting; transmitted by aphids and infected tubers.",
+  "tags": {
+    "leaf_roll": 5,
+    "uniform_chlorosis": 2,
+    "stunting": 3,
+    "old_leaves_first": 2,
+    "purple_tint": 1
+  },
+  "context": {
+    "warm_dry": 1
+  },
+  "confused_with": [
+    "drought",
+    "psyllid_yellows",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "High N can support larger aphid populations that vector the virus.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Leaves roll upward, feel leathery, and the plant is stunted",
+    "Aphids present; lab test for PLRV"
+  ],
+  "actions": [
+    "Plant certified virus-free seed tubers.",
+    "Rogue and destroy infected plants.",
+    "Manage aphids early with oils/soaps and predator conservation.",
+    "Do not save seed from affected crops."
+  ],
+  "avoid": [
+    "Saving tubers from a affected crop.",
+    "Late planting next to infected volunteers."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/potato/potato-leafroll/"
+  ]
+}

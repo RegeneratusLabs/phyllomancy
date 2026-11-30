@@ -1,0 +1,50 @@
+{
+  "id": "tea_blister_blight",
+  "name": "Tea blister blight",
+  "sci": "Exobasidium vexans",
+  "type": "fungal",
+  "crops": [
+    "tea"
+  ],
+  "summary": "Pale translucent blisters on the leaf that rupture into orange-brown powdery lesions; humid weather.",
+  "tags": {
+    "water_soaked": 4,
+    "rust_pustules": 3,
+    "necrotic_spots": 2,
+    "curl_distortion": 1,
+    "premature_drop": 2
+  },
+  "context": {
+    "cool_wet": 3,
+    "humid": 4,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "rust_generic",
+    "manganese_toxicity",
+    "thrips"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Balanced nutrition supports recovery; humidity and shade are the drivers.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Translucent blisters that rupture to orange powder on the underside.",
+    "Humid, shaded conditions."
+  ],
+  "actions": [
+    "Improve airflow and plucking standards; remove infected leaves.",
+    "Copper where permitted; avoid dense shade.",
+    "Balanced nutrition, especially K."
+  ],
+  "avoid": [
+    "Dense shade and poor airflow.",
+    "Ignoring the underside."
+  ],
+  "sources": [
+    "https://www.upasi.org/"
+  ]
+}

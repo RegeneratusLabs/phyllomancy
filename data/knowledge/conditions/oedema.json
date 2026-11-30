@@ -1,0 +1,49 @@
+{
+  "id": "oedema",
+  "name": "Oedema (edema)",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Corky, wart-like blisters on the underside of leaves, caused by water uptake outstripping transpiration; not a disease.",
+  "tags": {
+    "oedema": 5,
+    "galls": 2,
+    "stippling": 1,
+    "curl_distortion": 1
+  },
+  "context": {
+    "humid": 4,
+    "cool_wet": 2,
+    "low_om": 1
+  },
+  "confused_with": [
+    "rust_generic",
+    "spider_mites",
+    "galls"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium nutrition and water relations are involved, but oedema is an environment problem, not a simple Ca deficiency.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Corky blisters, no spores; rub test does not release orange/brown spores.",
+    "Common indoors or in cool humid weather with wet soil."
+  ],
+  "actions": [
+    "Improve airflow, light and temperature.",
+    "Water less in cool humid weather; avoid wetting foliage.",
+    "Do not apply fungicide — it is not a pathogen."
+  ],
+  "avoid": [
+    "Fungicide sprays.",
+    "Overwatering in cool weather."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

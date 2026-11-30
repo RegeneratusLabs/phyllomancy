@@ -1,0 +1,51 @@
+{
+  "id": "sudden_death_syndrome",
+  "name": "Sudden death syndrome (soybean)",
+  "sci": "Fusarium virguliforme",
+  "type": "fungal",
+  "crops": [
+    "soybean"
+  ],
+  "summary": "Interveinal chlorosis and necrosis with green veins starting at flowering; root rot and leaf drop with petioles attached.",
+  "tags": {
+    "interveinal_chlorosis": 5,
+    "necrotic_spots": 2,
+    "premature_drop": 3,
+    "wilting": 2,
+    "stunting": 1
+  },
+  "context": {
+    "cool_wet": 3,
+    "compacted": 3,
+    "waterlogged": 2
+  },
+  "confused_with": [
+    "potassium_deficiency",
+    "soybean_rust",
+    "brown_stem_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "K deficiency can mimic the leaf pattern; both can occur together.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Green veins with interveinal necrosis",
+    "Brown roots; leaves drop but petioles stay",
+    "Soil compaction or SCN history"
+  ],
+  "actions": [
+    "Reduce compaction and improve drainage.",
+    "Rotate with maize; manage soybean cyst nematode.",
+    "Choose resistant varieties; avoid early planting into cold wet soil."
+  ],
+  "avoid": [
+    "Traffic on wet soil.",
+    "Early planting into cold, saturated ground."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/sudden-death-syndrome-of-soybean"
+  ]
+}

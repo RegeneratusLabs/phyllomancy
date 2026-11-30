@@ -1,0 +1,55 @@
+{
+  "id": "boron_deficiency",
+  "name": "Boron deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Distorted growing points, hollow stems, cracked fruit and brittle new growth. The safe range is narrow — never guess.",
+  "tags": {
+    "curl_distortion": 4,
+    "young_leaves_first": 4,
+    "stunting": 3,
+    "canker_": 0,
+    "cankers": 2,
+    "fruit_damage": 3
+  },
+  "context": {
+    "high_ph": 2,
+    "sandy": 2,
+    "drought": 2
+  },
+  "confused_with": [
+    "calcium_deficiency",
+    "boron_toxicity",
+    "herbicide_drift",
+    "zinc_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "B",
+      "relation": "Deficiency distorts growing points; toxicity causes marginal burn and can kill. Do not apply without a test.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Distorted, brittle new growth; hollow stem or corky fruit.",
+    "Soil hot-water B and leaf B tests are required before any application."
+  ],
+  "actions": [
+    "Test first. Bone-meal/compost and balanced organic matter are slow, safe sources.",
+    "For a confirmed soil deficiency, incorporate borax pre-plant at a tested rate; foliar only for a confirmed in-season shortage.",
+    "Never side-dress borax by eye.",
+    "Check pH and drought, which reduce B availability."
+  ],
+  "avoid": [
+    "Applying boron without a soil/tissue test.",
+    "Boric acid as a crop spray (structural use only in the US).",
+    "Foliar B as a routine tonic."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "B"
+}

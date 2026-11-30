@@ -1,0 +1,53 @@
+{
+  "id": "thrips",
+  "name": "Thrips",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Silvery scarring, black faecal flecks, distorted flowers and fruit; thrips hide in flowers and axils and vector tospoviruses.",
+  "tags": {
+    "silvering": 5,
+    "stippling": 2,
+    "visible_insects": 1,
+    "flower_damage": 4,
+    "fruit_damage": 3,
+    "curl_distortion": 2
+  },
+  "context": {
+    "warm_dry": 3,
+    "dense_canopy": 1
+  },
+  "confused_with": [
+    "spider_mites",
+    "aphids",
+    "whitefly",
+    "manganese_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Lush flowers and excess N can concentrate thrips; drought stress worsens damage.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Blue sticky traps; tap flowers over white paper.",
+    "10x lens: slender insects and black faecal flecks."
+  ],
+  "actions": [
+    "Blue sticky traps for monitoring; remove weed hosts.",
+    "Screen greenhouses; avoid moving infested plants.",
+    "Conserve Orius bugs and predatory mites; entomopathogenic fungi in humid conditions.",
+    "Oils/soaps into flowers and axils; coverage is the limiting factor."
+  ],
+  "avoid": [
+    "Ignoring flowers and leaf axils.",
+    "Moving infested transplants.",
+    "Broad-spectrum sprays."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7429.html"
+  ]
+}

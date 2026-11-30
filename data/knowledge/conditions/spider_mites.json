@@ -1,0 +1,54 @@
+{
+  "id": "spider_mites",
+  "name": "Spider mites",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Fine pale stippling, bronzing and silk webbing on undersides; hot dry weather and dusty conditions drive outbreaks.",
+  "tags": {
+    "stippling": 5,
+    "bronzing": 3,
+    "webbing": 4,
+    "visible_insects": 1,
+    "premature_drop": 2,
+    "old_leaves_first": 1
+  },
+  "context": {
+    "warm_dry": 4,
+    "drought": 3,
+    "low_k": 2
+  },
+  "confused_with": [
+    "thrips",
+    "leafhoppers",
+    "manganese_toxicity",
+    "oedema"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Water stress and low K are consistently associated with worse mite damage; supra-optimal K is not a miticide.",
+      "grade": "L-M"
+    }
+  ],
+  "confirm": [
+    "10x lens: mites, eggs and webbing on the underside.",
+    "Tap a leaf over white paper: moving specks."
+  ],
+  "actions": [
+    "Keep irrigation steady; reduce dust on edges and roads.",
+    "Horticultural oil or soap, underside coverage, repeated at 5-7 days.",
+    "Release or conserve Phytoseiulus/Neoseiulus predatory mites.",
+    "Avoid broad-spectrum insecticides that flare mites."
+  ],
+  "avoid": [
+    "Dusty edges and drought stress.",
+    "Broad-spectrum sprays.",
+    "Assuming one oil spray will end it."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7405.html"
+  ]
+}

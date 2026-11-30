@@ -1,0 +1,54 @@
+{
+  "id": "whitefly",
+  "name": "Whiteflies",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Tiny white adults that fly up when disturbed, nymphs on undersides, honeydew, sooty mould and yellowing; virus vectors.",
+  "tags": {
+    "visible_insects": 4,
+    "honeydew": 3,
+    "sooty_mold": 3,
+    "uniform_chlorosis": 2,
+    "stunting": 2,
+    "young_leaves_first": 1
+  },
+  "context": {
+    "warm_dry": 2,
+    "greenhouse": 3,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "aphids",
+    "thrips",
+    "scale_insects",
+    "mealybugs"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N supports larger whitefly populations.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Yellow sticky traps; disturb the plant and watch for a white cloud.",
+    "10x lens: oval nymphs and eggs on the underside."
+  ],
+  "actions": [
+    "Exclusion mesh in tunnels/greenhouses; yellow sticky traps for monitoring.",
+    "Remove crop debris promptly; avoid overlapping susceptible crops.",
+    "Conserve/release Encarsia and Eretmocerus parasitoids; Beauveria in humid conditions.",
+    "Soap/oil against nymphs, repeated at 5-7 days."
+  ],
+  "avoid": [
+    "Overlapping crops.",
+    "Moving infested plants.",
+    "Broad-spectrum sprays."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7409.html"
+  ]
+}

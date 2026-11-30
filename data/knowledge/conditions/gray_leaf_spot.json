@@ -1,0 +1,55 @@
+{
+  "id": "gray_leaf_spot",
+  "name": "Gray leaf spot (maize)",
+  "sci": "Cercospora zeae-maydis",
+  "type": "fungal",
+  "crops": [
+    "corn"
+  ],
+  "summary": "Long rectangular grey-tan lesions running parallel to the veins; residue-borne and favoured by humidity.",
+  "tags": {
+    "rectangular_lesion": 5,
+    "necrotic_spots": 2,
+    "dark_spots": 2,
+    "old_leaves_first": 2
+  },
+  "context": {
+    "warm_wet": 2,
+    "humid": 3,
+    "monoculture": 2
+  },
+  "confused_with": [
+    "northern_corn_leaf_blight",
+    "common_rust",
+    "potassium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Low soil K is associated with greater gray leaf spot severity in some trials.",
+      "grade": "L-M"
+    },
+    {
+      "nutrient": "N",
+      "relation": "Excess N with low K can worsen it.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Lesions are rectangular and bounded by veins",
+    "Grey-tan colour with a narrow yellow halo"
+  ],
+  "actions": [
+    "Rotate away from maize and manage residue.",
+    "Choose resistant hybrids.",
+    "Wider rows and balanced K improve airflow and resilience.",
+    "No reliable organic input — genetics and rotation are the levers."
+  ],
+  "avoid": [
+    "Continuous no-till maize with residue on the surface.",
+    "Heavy N without K."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/gray-leaf-spot-of-corn"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "verticillium_wilt",
+  "name": "Verticillium wilt",
+  "sci": "Verticillium spp.",
+  "type": "fungal",
+  "crops": [
+    "tomato",
+    "potato",
+    "eggplant",
+    "strawberry",
+    "*"
+  ],
+  "summary": "One-sided yellowing and wilting, often starting on lower leaves; vascular discolouration. Soil-borne and persistent.",
+  "tags": {
+    "wilting": 4,
+    "uniform_chlorosis": 3,
+    "old_leaves_first": 3,
+    "asymmetric": 3,
+    "dieback": 2,
+    "stunting": 2
+  },
+  "context": {
+    "cool_wet": 1,
+    "monoculture": 2
+  },
+  "confused_with": [
+    "fusarium_wilt",
+    "bacterial_wilt_cucurbit",
+    "root_rot",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Balanced K improves resilience but does not control the pathogen.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Cut stem: discoloured vascular tissue, often one-sided.",
+    "Symptoms often follow a cool period then heat."
+  ],
+  "actions": [
+    "Remove infected plants; do not compost.",
+    "Rotate with non-hosts; choose resistant varieties.",
+    "Solarisation and biofumigation as part of an integrated plan.",
+    "Avoid root injury and stress."
+  ],
+  "avoid": [
+    "Replanting susceptible crops.",
+    "Composting diseased roots."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/verticillium-wilt/"
+  ]
+}

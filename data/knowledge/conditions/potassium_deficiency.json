@@ -1,0 +1,54 @@
+{
+  "id": "potassium_deficiency",
+  "name": "Potassium deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "*"
+  ],
+  "summary": "Brown, scorched margins and tips on older leaves; weak stems and poor fruit fill.",
+  "tags": {
+    "marginal_necrosis": 5,
+    "old_leaves_first": 4,
+    "stunting": 2,
+    "bilateral_symmetry": 3,
+    "premature_drop": 1
+  },
+  "context": {
+    "saline": 3,
+    "drought": 2,
+    "low_om": 1
+  },
+  "confused_with": [
+    "salt_toxicity",
+    "leafhoppers",
+    "drought",
+    "manganese_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Deficiency causes marginal burn; salinity can look identical. Check EC.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Marginal burn on older leaves, both sides of the midrib.",
+    "Soil exchangeable K low and EC normal; leaf K test."
+  ],
+  "actions": [
+    "Check EC first: if saline, adding K salts makes it worse.",
+    "Compost, wood ash (only if pH is low), greensand (slow), kelp (small amounts).",
+    "Avoid heavy K chloride on saline soils; use sulfate forms where appropriate.",
+    "Fix irrigation and root health."
+  ],
+  "avoid": [
+    "Adding K without checking EC.",
+    "Wood ash on already-alkaline soil.",
+    "Assuming every marginal burn is K."
+  ],
+  "sources": [
+    "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+  ],
+  "nutrient": "K"
+}

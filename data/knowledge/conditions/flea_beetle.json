@@ -1,0 +1,48 @@
+{
+  "id": "flea_beetle",
+  "name": "Flea beetles",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "brassica",
+    "eggplant",
+    "tomato",
+    "potato",
+    "bean",
+    "corn"
+  ],
+  "summary": "Small shot-holes in leaves, especially on seedlings; tiny jumping beetles.",
+  "tags": {
+    "holes": 4,
+    "skeletonized": 2,
+    "visible_insects": 2,
+    "stunting": 2,
+    "young_leaves_first": 2
+  },
+  "context": {
+    "warm_dry": 2
+  },
+  "confused_with": [
+    "caterpillars",
+    "beetles_epilachna",
+    "grasshoppers"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Small round shot-holes; disturb the plant and watch for jumping beetles.",
+    "Seedlings can be killed outright."
+  ],
+  "actions": [
+    "Row covers on seedlings; trap crops (radish, mustard).",
+    "Delay planting until seedlings are vigorous.",
+    "Kaolin clay or diatomaceous earth as a repellent; keep plants well watered.",
+    "Remove brassica weeds and debris."
+  ],
+  "avoid": [
+    "Thin, stressed seedlings.",
+    "Leaving brassica weeds nearby."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7439.html"
+  ]
+}

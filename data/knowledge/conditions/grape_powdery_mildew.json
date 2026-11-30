@@ -1,0 +1,56 @@
+{
+  "id": "grape_powdery_mildew",
+  "name": "Grape powdery mildew",
+  "sci": "Erysiphe necator",
+  "type": "fungal",
+  "crops": [
+    "grape"
+  ],
+  "summary": "Ash-grey powdery coating on leaves and berries; berries crack and rot. Does not need free water.",
+  "tags": {
+    "powdery_white": 5,
+    "dark_spots": 1,
+    "fruit_damage": 3,
+    "curl_distortion": 1
+  },
+  "context": {
+    "warm_wet": 1,
+    "humid": 3,
+    "dense_canopy": 3
+  },
+  "confused_with": [
+    "grape_downy_mildew",
+    "botrytis",
+    "dust"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense shade increase severity.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "Si",
+      "relation": "Silicon is not a major lever in grape.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Powdery growth rubs off on the upper surface",
+    "No free water required; worse in shade"
+  ],
+  "actions": [
+    "Shoot-thin and leaf-pluck around the fruit zone for light and airflow.",
+    "Remove flag shoots in spring.",
+    "Sulfur is the backbone of organic control; watch phytotoxicity above 30 C.",
+    "Rotate with potassium bicarbonate, oils and Ampelomyces quisqualis."
+  ],
+  "avoid": [
+    "Dense, shaded canopies.",
+    "Sulfur in high heat.",
+    "Applying oil and sulfur together."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/powdery-mildew/"
+  ]
+}

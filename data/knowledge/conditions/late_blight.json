@@ -1,0 +1,63 @@
+{
+  "id": "late_blight",
+  "name": "Late blight",
+  "sci": "Phytophthora infestans",
+  "type": "oomycete",
+  "crops": [
+    "tomato",
+    "potato"
+  ],
+  "summary": "Fast-spreading greasy grey-green lesions with white fuzzy growth underneath in humid weather. A crop can collapse in days.",
+  "tags": {
+    "water_soaked": 5,
+    "dark_spots": 3,
+    "white_fuzz": 3,
+    "downy_underside": 4,
+    "wilting": 1,
+    "fruit_damage": 2
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "dense_canopy": 2,
+    "overhead_irrigation": 2
+  },
+  "confused_with": [
+    "early_blight",
+    "bacterial_spot",
+    "late_blight_lookalike"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and a dense canopy raise humidity; nutrition does not stop an epidemic.",
+      "grade": "L"
+    },
+    {
+      "nutrient": "Ca",
+      "relation": "Calcium and potassium affect tissue robustness at the margin only.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "White sporulation on the underside in a humid bag overnight",
+    "Lesions cross veins freely, unlike early blight",
+    "Ask extension: it is a regulated/notifiable disease in many regions"
+  ],
+  "actions": [
+    "Remove and destroy infected plants; do not compost.",
+    "Stop overhead irrigation, increase airflow, harvest promptly.",
+    "Destroy cull piles and volunteer potatoes.",
+    "Copper protectants only before infection events and only where permitted; they are partially effective.",
+    "Report suspected late blight to your local extension service — do not rely on a photo diagnosis."
+  ],
+  "avoid": [
+    "Composting infected material.",
+    "Saving seed potatoes from an affected crop.",
+    "Waiting for a confirmed diagnosis before removing hotspots."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+    "https://ipm.ucanr.edu/agriculture/potato/late-blight/"
+  ]
+}

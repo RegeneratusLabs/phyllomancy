@@ -1,0 +1,44 @@
+{
+  "id": "bacterial_wilt_cucurbit",
+  "name": "Bacterial wilt (cucurbits)",
+  "sci": "",
+  "type": "bacterial",
+  "crops": [
+    "cucumber",
+    "squash"
+  ],
+  "summary": "Sudden wilting of vines with no root rot, transmitted by cucumber beetles; sticky sap strands from a cut stem.",
+  "tags": {
+    "wilting": 5,
+    "dieback": 3,
+    "uniform_chlorosis": 2,
+    "stunting": 1,
+    "visible_insects": 1
+  },
+  "context": {
+    "warm_wet": 2
+  },
+  "confused_with": [
+    "fusarium_wilt",
+    "root_rot",
+    "drought",
+    "waterlogging"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Cut a wilted stem: sticky bacterial strands in the sap.",
+    "Cucumber beetles present; wilting starts on a few vines."
+  ],
+  "actions": [
+    "Remove wilted vines immediately (they are sources).",
+    "Control cucumber beetles: row covers until flowering, trap crops, kaolin, neem.",
+    "Rotate; clean debris; avoid working wet."
+  ],
+  "avoid": [
+    "Leaving wilted vines in the row.",
+    "Ignoring cucumber beetles."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/cucurbits/cucumber-beetles/"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mealybugs",
+  "name": "Mealybugs",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "White cottony insects in leaf axils and undersides, honeydew, sooty mould, stunting.",
+  "tags": {
+    "visible_insects": 3,
+    "honeydew": 3,
+    "sooty_mold": 3,
+    "stunting": 2,
+    "curl_distortion": 1
+  },
+  "context": {
+    "warm_dry": 2,
+    "greenhouse": 2,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "scale_insects",
+    "whitefly",
+    "aphids"
+  ],
+  "mineral": [],
+  "confirm": [
+    "White cottony clusters in axils and roots; sticky honeydew.",
+    "Ants attending."
+  ],
+  "actions": [
+    "Remove heavily infested shoots; bin them.",
+    "Horticultural oil or soap, repeated; target hidden axils.",
+    "Conserve mealybug destroyers (Cryptolaemus) and parasitoids; control ants.",
+    "Avoid excess N."
+  ],
+  "avoid": [
+    "Broad-spectrum sprays.",
+    "Ignoring ants."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7416.html"
+  ]
+}

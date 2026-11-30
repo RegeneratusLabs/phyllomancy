@@ -1,0 +1,46 @@
+{
+  "id": "common_rust",
+  "name": "Common rust (maize)",
+  "sci": "Puccinia sorghi",
+  "type": "fungal",
+  "crops": [
+    "corn"
+  ],
+  "summary": "Cinnamon-brown pustules on both leaf surfaces that rupture the epidermis; cool moist weather.",
+  "tags": {
+    "rust_pustules": 5,
+    "necrotic_spots": 1,
+    "old_leaves_first": 2
+  },
+  "context": {
+    "cool_wet": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "southern_rust",
+    "gray_leaf_spot",
+    "manganese_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and late planting can increase severity.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Pustules on both surfaces, cinnamon-brown, rub off orange spores",
+    "Oedema does not release spores"
+  ],
+  "actions": [
+    "Choose resistant hybrids and plant early.",
+    "No practical organic field-scale input; rely on resistance."
+  ],
+  "avoid": [
+    "Late planting.",
+    "Excess N."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/common-rust-of-corn"
+  ]
+}

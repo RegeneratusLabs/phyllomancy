@@ -1,0 +1,53 @@
+{
+  "id": "citrus_hlb",
+  "name": "Citrus greening (HLB)",
+  "sci": "Candidatus Liberibacter asiaticus",
+  "type": "bacterial",
+  "crops": [
+    "citrus"
+  ],
+  "summary": "Blotchy asymmetric mottle, yellow shoots, lopsided bitter fruit and dieback; vectored by the Asian citrus psyllid.",
+  "tags": {
+    "blotchy_mottle": 5,
+    "uniform_chlorosis": 2,
+    "dieback": 2,
+    "fruit_damage": 3,
+    "stunting": 2,
+    "asymmetric": 4
+  },
+  "context": {
+    "warm_wet": 1
+  },
+  "confused_with": [
+    "magnesium_deficiency",
+    "zinc_deficiency",
+    "citrus_greasy_spot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Mg",
+      "relation": "HLB mottle is blotchy and asymmetric, unlike the symmetrical interveinal pattern of Mg deficiency.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Blotchy mottle crosses veins and is asymmetric",
+    "Psyllids present on new flush",
+    "Lab PCR is the only confirmation"
+  ],
+  "actions": [
+    "Report suspected HLB to the state agriculture authority; removal may be legally required.",
+    "Use clean certified nursery stock.",
+    "Monitor psyllids on new flush; conserve Tamarixia radiata.",
+    "Horticultural oil or soap against nymphs; kaolin as a repellent.",
+    "Balanced nutrition reduces deficiency-like symptoms but does not cure HLB."
+  ],
+  "avoid": [
+    "Moving citrus plant material between regions.",
+    "Assuming a foliar feed will cure it.",
+    "Ignoring the psyllid."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/citrus/asian-citrus-psyllid/"
+  ]
+}

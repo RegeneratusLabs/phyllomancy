@@ -1,0 +1,49 @@
+{
+  "id": "soybean_rust",
+  "name": "Soybean rust",
+  "sci": "Phakopsora pachyrhizi",
+  "type": "fungal",
+  "crops": [
+    "soybean"
+  ],
+  "summary": "Tiny tan to reddish-brown pustules on the underside, yellowing and early defoliation.",
+  "tags": {
+    "rust_pustules": 5,
+    "uniform_chlorosis": 2,
+    "premature_drop": 3,
+    "old_leaves_first": 1
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 4
+  },
+  "confused_with": [
+    "frogeye_leaf_spot",
+    "bacterial_blight_soy",
+    "manganese_toxicity"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "Adequate K is associated with lower severity; it is not a cure.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Pustules mainly on the underside, tan to reddish-brown",
+    "10x lens shows spores"
+  ],
+  "actions": [
+    "Choose resistant/tolerant varieties where available.",
+    "Monitor early; consult local forecasts.",
+    "Improve airflow; avoid excess N.",
+    "No reliable organic fungicide at field scale."
+  ],
+  "avoid": [
+    "Late planting.",
+    "Ignoring the underside."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/soybean-rust"
+  ]
+}

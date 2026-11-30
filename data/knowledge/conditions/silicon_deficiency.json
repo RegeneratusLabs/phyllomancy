@@ -1,0 +1,52 @@
+{
+  "id": "silicon_deficiency",
+  "name": "Silicon deficiency",
+  "sci": "",
+  "type": "nutrient",
+  "crops": [
+    "rice",
+    "wheat",
+    "cucumber",
+    "sugarcane"
+  ],
+  "summary": "Weakened epidermal tissue and higher susceptibility to mildew/blast in Si-accumulating crops; most soils supply enough for dicots.",
+  "tags": {
+    "powdery_white": 1,
+    "necrotic_spots": 2,
+    "wilting": 2,
+    "stunting": 2
+  },
+  "context": {
+    "low_om": 1,
+    "sandy": 2
+  },
+  "confused_with": [
+    "powdery_mildew",
+    "rice_blast",
+    "drought"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Si",
+      "relation": "Silicon strengthens the epidermis and primes defence in rice, wheat, cucumber and sugarcane; most dicots accumulate little.",
+      "grade": "S"
+    }
+  ],
+  "confirm": [
+    "Known Si-responsive crop plus repeated mildew/blast pressure.",
+    "Soil/plant Si test where available."
+  ],
+  "actions": [
+    "Apply potassium silicate or slag-based Si early and repeatedly for responsive crops.",
+    "Do not treat Si as a universal fungicide for tomato or brassica.",
+    "Combine with resistant varieties and canopy management."
+  ],
+  "avoid": [
+    "Si on non-responsive crops.",
+    "Expecting Si to replace sanitation or resistance."
+  ],
+  "sources": [
+    "https://doi.org/10.1093/jxb/ers329"
+  ],
+  "nutrient": "Si"
+}

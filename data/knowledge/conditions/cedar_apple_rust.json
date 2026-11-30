@@ -1,0 +1,43 @@
+{
+  "id": "cedar_apple_rust",
+  "name": "Cedar apple rust",
+  "sci": "Gymnosporangium juniperi-virginianae",
+  "type": "fungal",
+  "crops": [
+    "apple"
+  ],
+  "summary": "Bright orange-yellow spots on the upper leaf with orange pustules underneath; requires a juniper/cedar alternate host nearby.",
+  "tags": {
+    "rust_pustules": 5,
+    "necrotic_spots": 2,
+    "yellow_halo": 3,
+    "fruit_damage": 1
+  },
+  "context": {
+    "cool_wet": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "apple_scab",
+    "powdery_mildew",
+    "manganese_deficiency"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Orange gelatinous pustules on the underside in spring",
+    "A juniper or cedar within a few hundred metres"
+  ],
+  "actions": [
+    "Remove nearby juniper/cedar galls where practical.",
+    "Plant resistant apple cultivars.",
+    "Sulfur or copper protectants during the spring infection window.",
+    "Improve airflow and avoid overhead irrigation."
+  ],
+  "avoid": [
+    "Planting apples next to heavily infected junipers.",
+    "Spraying after the infection period has passed."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/apple/cedar-apple-rust/"
+  ]
+}

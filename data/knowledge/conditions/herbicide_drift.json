@@ -1,0 +1,52 @@
+{
+  "id": "herbicide_drift",
+  "name": "Herbicide drift / residue",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Distorted, strapped or cupped new growth, often with a sharp edge gradient or after contaminated compost/manure/straw.",
+  "tags": {
+    "curl_distortion": 4,
+    "stunting": 3,
+    "uniform_chlorosis": 2,
+    "marginal_necrosis": 1,
+    "young_leaves_first": 3
+  },
+  "context": {
+    "warm_dry": 1,
+    "recent_manure": 3
+  },
+  "confused_with": [
+    "zinc_deficiency",
+    "virus_mosaic",
+    "boron_deficiency",
+    "cold_soil"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Zn",
+      "relation": "Zn deficiency distorts new growth uniformly across a block; herbicide damage is often directional or edge-biased.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Edge gradient or a recent compost/manure/straw application.",
+    "Uniformly affected block vs. directional pattern.",
+    "Bioassay the suspect material with beans/peas/tomato."
+  ],
+  "actions": [
+    "Stop importing the suspect compost/manure/straw.",
+    "Bioassay new material before spreading.",
+    "There is no reliable soil amendment that removes aminopyralid/clopyralid — time and microbial breakdown only.",
+    "Record and report drift incidents."
+  ],
+  "avoid": [
+    "Spreading suspect manure/compost.",
+    "Assuming a virus or deficiency."
+  ],
+  "sources": [
+    "https://extension.psu.edu/diagnosing-poor-plant-health"
+  ]
+}

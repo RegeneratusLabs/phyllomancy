@@ -1,0 +1,47 @@
+{
+  "id": "caterpillars",
+  "name": "Caterpillars / armyworms / loopers",
+  "sci": "",
+  "type": "pest",
+  "crops": [
+    "*"
+  ],
+  "summary": "Chewed holes, skeletonised leaves, frass and silk; larvae may hide in rolled leaves or fruit.",
+  "tags": {
+    "holes": 5,
+    "skeletonized": 3,
+    "frass": 4,
+    "visible_insects": 3,
+    "webbing": 2,
+    "fruit_damage": 2
+  },
+  "context": {
+    "warm_wet": 1
+  },
+  "confused_with": [
+    "slugs_snails",
+    "flea_beetle",
+    "beetles_epilachna",
+    "grasshoppers"
+  ],
+  "mineral": [],
+  "confirm": [
+    "Look for frass and feeding damage; check under leaves and in fruit.",
+    "Night inspection with a torch for cutworms and armyworms."
+  ],
+  "actions": [
+    "Handpick on small plots; check nightly during outbreaks.",
+    "Bt (Bacillus thuringiensis kurstaki) for young larvae; Trichogramma releases.",
+    "Row covers on young transplants; encourage birds and ground beetles.",
+    "Pheromone traps for monitoring and timing.",
+    "Remove crop residue where larvae pupate."
+  ],
+  "avoid": [
+    "Spraying Bt on older larvae (less effective).",
+    "Leaving residue as a pupation site.",
+    "Ignoring night-feeding cutworms."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/PMG/PESTNOTES/pn7404.html"
+  ]
+}

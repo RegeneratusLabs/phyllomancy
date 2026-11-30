@@ -1,0 +1,52 @@
+{
+  "id": "salt_toxicity",
+  "name": "Salt / EC toxicity",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Marginal burn and stunted growth from high soil or irrigation EC; looks like K deficiency but the EC is high.",
+  "tags": {
+    "marginal_necrosis": 5,
+    "stunting": 3,
+    "uniform_chlorosis": 2,
+    "wilting": 1,
+    "bilateral_symmetry": 3
+  },
+  "context": {
+    "saline": 5,
+    "drought": 2,
+    "low_om": 1
+  },
+  "confused_with": [
+    "potassium_deficiency",
+    "drought",
+    "fertilizer_burn",
+    "root_rot"
+  ],
+  "mineral": [
+    {
+      "nutrient": "K",
+      "relation": "High Na/EC can induce K deficiency and also mimic it. Measure EC before adding K.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Soil/water EC high; margin burn on many plants uniformly.",
+    "No pathogen signs; often worse near irrigation lines."
+  ],
+  "actions": [
+    "Leach with good-quality water where drainage allows; improve drainage.",
+    "Switch to less salty inputs; stop manure until EC is back in range.",
+    "Mulch to reduce evaporation; avoid over-fertilizing.",
+    "Choose tolerant crops/varieties."
+  ],
+  "avoid": [
+    "Adding K or fertilizer without measuring EC.",
+    "Leaching on poorly drained soil (can waterlog the root zone)."
+  ],
+  "sources": [
+    "https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/soil-nutrients/nutrient_ratios.pdf"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "grape_esca",
+  "name": "Grape esca / black measles",
+  "sci": "Phaeomoniella/Phaeoacremonium complex",
+  "type": "fungal",
+  "crops": [
+    "grape"
+  ],
+  "summary": "Interveinal yellowing and tiger-stripe necrosis, often on one side of the vine; fruit spotting; chronic wood disease.",
+  "tags": {
+    "interveinal_chlorosis": 4,
+    "necrotic_spots": 3,
+    "marginal_necrosis": 3,
+    "dieback": 2,
+    "fruit_damage": 2
+  },
+  "context": {
+    "warm_dry": 2,
+    "drought": 2
+  },
+  "confused_with": [
+    "grape_downy_mildew",
+    "magnesium_deficiency",
+    "potassium_deficiency",
+    "grape_leaf_blight"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Mg",
+      "relation": "Tiger-stripe yellowing can resemble Mg deficiency; esca is a wood disease.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Tiger-stripe pattern on one side of the vine; chronic decline.",
+    "Wood symptoms/cross-sections; no cure once established."
+  ],
+  "actions": [
+    "Remove severely affected vines; prune late in dry weather.",
+    "Do not replant into the same spot without a break.",
+    "Maintain vine vigour; avoid drought stress."
+  ],
+  "avoid": [
+    "Replanting immediately into affected spots.",
+    "Confusing with Mg deficiency."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/grape/esca/"
+  ]
+}

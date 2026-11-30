@@ -1,0 +1,52 @@
+{
+  "id": "lettuce_downy_mildew",
+  "name": "Lettuce downy mildew",
+  "sci": "Bremia lactucae",
+  "type": "oomycete",
+  "crops": [
+    "lettuce"
+  ],
+  "summary": "Pale yellow angular lesions bounded by veins, white sporulation underneath; a cool wet-weather disease.",
+  "tags": {
+    "angular_lesion": 4,
+    "yellow_halo": 2,
+    "downy_underside": 4,
+    "white_fuzz": 2,
+    "uniform_chlorosis": 1
+  },
+  "context": {
+    "cool_wet": 4,
+    "humid": 3,
+    "overhead_irrigation": 3,
+    "dense_canopy": 2
+  },
+  "confused_with": [
+    "lettuce_tipburn",
+    "magnesium_deficiency",
+    "botrytis"
+  ],
+  "mineral": [
+    {
+      "nutrient": "Ca",
+      "relation": "Tipburn often occurs alongside downy mildew but is a separate calcium-delivery disorder.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Angular lesions limited by veins",
+    "White sporulation on the underside in the morning"
+  ],
+  "actions": [
+    "Use resistant varieties and rotate resistance genes.",
+    "Drip irrigation, morning watering, wider spacing.",
+    "Remove infected outer leaves; improve airflow.",
+    "Copper is limited; potassium bicarbonate for suppression."
+  ],
+  "avoid": [
+    "Overhead irrigation in cool weather.",
+    "Dense plantings."
+  ],
+  "sources": [
+    "https://ipm.ucanr.edu/agriculture/lettuce/downy-mildew/"
+  ]
+}

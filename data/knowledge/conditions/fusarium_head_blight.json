@@ -1,0 +1,52 @@
+{
+  "id": "fusarium_head_blight",
+  "name": "Fusarium head blight (wheat)",
+  "sci": "Fusarium graminearum",
+  "type": "fungal",
+  "crops": [
+    "wheat",
+    "barley"
+  ],
+  "summary": "Bleached spikelets with pink-orange sporulation at the glume base; shrivelled grey kernels and DON mycotoxin risk.",
+  "tags": {
+    "necrotic_spots": 2,
+    "uniform_chlorosis": 2,
+    "grey_fuzz": 2,
+    "premature_drop": 2
+  },
+  "context": {
+    "warm_wet": 4,
+    "humid": 3,
+    "monoculture": 2
+  },
+  "confused_with": [
+    "take_all",
+    "glume_blotch",
+    "frost_damage"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N and dense stands raise humidity; minerals do not prevent infection.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Bleached spikelets partway up the head",
+    "Pink-orange sporulation at the glume base",
+    "Test grain for DON before any use"
+  ],
+  "actions": [
+    "Rotate away from maize, bury residue.",
+    "Choose moderately resistant varieties; time flowering away from wet weather.",
+    "Harvest and store grain separately if affected.",
+    "No reliable organic fungicide — rotation, variety and hygiene."
+  ],
+  "avoid": [
+    "Feeding visibly scabby grain without a DON test.",
+    "Maize-wheat continuous rotation."
+  ],
+  "sources": [
+    "https://cropprotectionnetwork.org/encyclopedia/fusarium-head-blight-of-wheat"
+  ]
+}

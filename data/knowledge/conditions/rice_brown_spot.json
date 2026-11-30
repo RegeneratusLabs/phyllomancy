@@ -1,0 +1,60 @@
+{
+  "id": "rice_brown_spot",
+  "name": "Rice brown spot",
+  "sci": "Bipolaris oryzae",
+  "type": "fungal",
+  "crops": [
+    "rice"
+  ],
+  "summary": "Oval brown lesions with grey centres on leaves and glumes; associated with nutrient-poor soil and stress.",
+  "tags": {
+    "necrotic_spots": 4,
+    "dark_spots": 2,
+    "uniform_chlorosis": 2,
+    "stunting": 2
+  },
+  "context": {
+    "low_om": 3,
+    "drought": 2,
+    "low_ph": 2
+  },
+  "confused_with": [
+    "rice_blast",
+    "bacterial_leaf_blight",
+    "nitrogen_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Brown spot is worse on nutrient-poor, N-deficient soil.",
+      "grade": "M"
+    },
+    {
+      "nutrient": "K",
+      "relation": "Low K and poor soil fertility increase severity.",
+      "grade": "L"
+    },
+    {
+      "nutrient": "Si",
+      "relation": "Silicon reduces brown spot in some trials.",
+      "grade": "L"
+    }
+  ],
+  "confirm": [
+    "Oval brown lesions with grey centres, often on older leaves.",
+    "Poor fertility, drought stress or low organic matter."
+  ],
+  "actions": [
+    "Improve soil fertility and organic matter; balanced N/K.",
+    "Use clean seed and resistant varieties.",
+    "Silicon where the crop responds.",
+    "Avoid drought stress."
+  ],
+  "avoid": [
+    "Blaming only a pathogen on poor soil.",
+    "Heavy N without K."
+  ],
+  "sources": [
+    "https://www.lsuagcenter.com/topics/crops/rice/diseases"
+  ]
+}

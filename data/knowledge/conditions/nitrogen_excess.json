@@ -1,0 +1,52 @@
+{
+  "id": "nitrogen_excess",
+  "name": "Nitrogen excess",
+  "sci": "",
+  "type": "abiotic",
+  "crops": [
+    "*"
+  ],
+  "summary": "Dark, thick, succulent leaves; delayed maturity; dense canopy and soft growth that attracts aphids and mildew.",
+  "tags": {
+    "thick_green": 4,
+    "uniform_chlorosis": 0,
+    "stunting": 0,
+    "curl_distortion": 1,
+    "flower_damage": 1,
+    "soft_rot": 1
+  },
+  "context": {
+    "high_n": 5,
+    "dense_canopy": 3,
+    "humid": 2
+  },
+  "confused_with": [
+    "nitrogen_deficiency",
+    "potassium_deficiency",
+    "magnesium_deficiency"
+  ],
+  "mineral": [
+    {
+      "nutrient": "N",
+      "relation": "Excess N makes soft tissue, raises phloem amino acids and increases aphid and mildew pressure.",
+      "grade": "M"
+    }
+  ],
+  "confirm": [
+    "Recent high N application; dark thick canopy; little fruit set.",
+    "Soil nitrate high or EC elevated."
+  ],
+  "actions": [
+    "Stop N immediately; do not 'balance' with more fertilizer.",
+    "Leach only if EC is high and drainage allows; otherwise let the crop grow out.",
+    "Increase airflow and fruit load; avoid further growth flushes.",
+    "Monitor aphids and mildew closely."
+  ],
+  "avoid": [
+    "Adding more N to fix soft growth.",
+    "Heavy irrigation to 'flush' without checking EC."
+  ],
+  "sources": [
+    "https://doi.org/10.3389/fpls.2022.883970"
+  ]
+}

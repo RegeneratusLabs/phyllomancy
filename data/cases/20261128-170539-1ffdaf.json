@@ -1,0 +1,308 @@
+{
+ "crop": "apple",
+ "tier": "A",
+ "observations": {
+  "vision_tags": {
+   "necrotic_spots": 1.0,
+   "dark_spots": 1.0,
+   "downy_underside": 1.0,
+   "powdery_white": 1.0,
+   "old_leaves_first": 1.0,
+   "asymmetric": 1.0
+  },
+  "answer_tags": {},
+  "tier": "A"
+ },
+ "context": {},
+ "hypotheses": [
+  {
+   "id": "apple_scab",
+   "name": "Apple scab",
+   "sci": "Venturia inaequalis",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.",
+   "confidence": 0.342,
+   "confidence_label": "Moderate lead",
+   "matched": [
+    "Dark spots or blotches",
+    "Dead brown or black spots"
+   ],
+   "missing": [
+    "Premature leaf or fruit drop",
+    "Fruit lesions or damage",
+    "Same pattern on both sides of the midrib and many leaves"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "apple_black_rot",
+   "name": "Apple black rot / frogeye leaf spot",
+   "sci": "Botryosphaeria obtusa",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Frogeye leaf spots (grey centre, purple margin) and firm brown fruit rot with concentric rings; dead wood is the reservoir.",
+   "confidence": 0.154,
+   "confidence_label": "Possible",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Concentric rings inside a lesion",
+    "Fruit lesions or damage",
+    "Sunken cankers on stems or fruit"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "manganese_toxicity",
+   "name": "Manganese toxicity",
+   "sci": "",
+   "type": "abiotic",
+   "type_label": "Environmental / abiotic",
+   "summary": "Brown speckling and chlorosis on older leaves, usually on very acid or waterlogged soil.",
+   "confidence": 0.143,
+   "confidence_label": "Possible",
+   "matched": [
+    "Dead brown or black spots",
+    "Worst on older, lower leaves"
+   ],
+   "missing": [
+    "Fine pale dots or stippling",
+    "Even yellowing or paling of the whole leaf"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "cercospora_leaf_spot",
+   "name": "Cercospora leaf spot",
+   "sci": "Cercospora spp.",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Circular spots with grey centres and dark margins; warm humid weather and residue-borne.",
+   "confidence": 0.141,
+   "confidence_label": "Possible",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Premature leaf or fruit drop"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "anthracnose",
+   "name": "Anthracnose",
+   "sci": "Colletotrichum spp.",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "Sunken dark lesions with black pinhead acervuli, often on fruit and stems; warm wet weather.",
+   "confidence": 0.112,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Dead brown or black spots",
+    "Dark spots or blotches"
+   ],
+   "missing": [
+    "Soft, mushy rot",
+    "Fruit lesions or damage",
+    "Sunken cankers on stems or fruit",
+    "Water-soaked, greasy or translucent lesions"
+   ],
+   "nutrient": null
+  },
+  {
+   "id": "verticillium_wilt",
+   "name": "Verticillium wilt",
+   "sci": "Verticillium spp.",
+   "type": "fungal",
+   "type_label": "Fungal disease",
+   "summary": "One-sided yellowing and wilting, often starting on lower leaves; vascular discolouration. Soil-borne and persistent.",
+   "confidence": 0.107,
+   "confidence_label": "Low confidence",
+   "matched": [
+    "Worst on older, lower leaves",
+    "Affects one side of the leaf or scattered plants"
+   ],
+   "missing": [
+    "Wilting despite adequate water",
+    "Even yellowing or paling of the whole leaf",
+    "Shoot or twig dieback",
+    "Stunted growth"
+   ],
+   "nutrient": null
+  }
+ ],
+ "minerals": {
+  "nutrients": [
+   {
+    "nutrient": "K",
+    "links": [
+     {
+      "relation": "Potassium and calcium affect fruit skin quality, not scab infection.",
+      "grade": "L",
+      "condition": "Apple scab"
+     },
+     {
+      "relation": "K sufficiency is associated with lower severity.",
+      "grade": "L",
+      "condition": "Cercospora leaf spot"
+     }
+    ],
+    "weight": 0.42,
+    "name": "Potassium",
+    "role": "Turgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.",
+    "test": "Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.",
+    "mobile": true
+   },
+   {
+    "nutrient": "N",
+    "links": [
+     {
+      "relation": "Lush N-driven growth is more susceptible to scab.",
+      "grade": "L",
+      "condition": "Apple scab"
+     }
+    ],
+    "weight": 0.34,
+    "name": "Nitrogen",
+    "role": "Proteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.",
+    "test": "Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.",
+    "mobile": true
+   },
+   {
+    "nutrient": "Ca",
+    "links": [
+     {
+      "relation": "Bitter pit is a calcium delivery disorder and can be confused with fruit rots; it does not cause black rot.",
+      "grade": "L",
+      "condition": "Apple black rot / frogeye leaf spot"
+     }
+    ],
+    "weight": 0.08,
+    "name": "Calcium",
+    "role": "Cell walls and membranes. Deficiency distorts new growth and causes tipburn, blossom-end rot and bitter pit; it is usually a delivery problem, not a soil supply problem.",
+    "test": "Soil pH and Ca, plus fruit/tissue Ca. Check irrigation consistency and root health.",
+    "mobile": false
+   },
+   {
+    "nutrient": "Mn",
+    "links": [
+     {
+      "relation": "Acid, waterlogged soil increases Mn solubility to toxic levels.",
+      "grade": "S",
+      "condition": "Manganese toxicity"
+     }
+    ],
+    "weight": 0.07,
+    "name": "Manganese",
+    "role": "Water-splitting in photosystem II and defence enzymes. Deficiency is interveinal chlorosis on young leaves, often with necrotic flecks.",
+    "test": "Soil pH and leaf Mn; high pH and high organic matter reduce availability.",
+    "mobile": false
+   }
+  ],
+  "top": {
+   "nutrient": "K",
+   "links": [
+    {
+     "relation": "Potassium and calcium affect fruit skin quality, not scab infection.",
+     "grade": "L",
+     "condition": "Apple scab"
+    },
+    {
+     "relation": "K sufficiency is associated with lower severity.",
+     "grade": "L",
+     "condition": "Cercospora leaf spot"
+    }
+   ],
+   "weight": 0.42,
+   "name": "Potassium",
+   "role": "Turgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.",
+   "test": "Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.",
+   "mobile": true
+  }
+ },
+ "confirm": [
+  "Velvety olive-brown spots, not orange pustules",
+  "Fruit lesions become corky and cracked",
+  "Frogeye spots: grey centre with a purple halo",
+  "Fruit rot is firm with concentric rings, unlike soft rot",
+  "Soil pH low (below 5.5) and/or waterlogged; brown speckling on older leaves.",
+  "Leaf Mn high."
+ ],
+ "actions": [
+  "Rake and remove fallen leaves in autumn \u2014 this is the main inoculum source.",
+  "Prune for airflow and light; avoid overhead irrigation.",
+  "Choose scab-resistant cultivars where possible.",
+  "Apply sulfur or lime sulfur on a protectant schedule from bud break; copper only dormant.",
+  "Bacillus subtilis and Trichoderma can be part of a rotation.",
+  "Prune out dead wood and cankers in dry weather.",
+  "Remove mummified fruit from the tree and ground.",
+  "Improve tree vigour and airflow."
+ ],
+ "avoid": [
+  "Leaving infected leaf litter under the tree.",
+  "Excessive nitrogen.",
+  "Expecting a cure after symptoms appear.",
+  "Leaving mummies and dead spurs in the canopy.",
+  "Over-fertilising with N.",
+  "Adding Mn for speckling."
+ ],
+ "safe_anyway": [
+  "Remove and bin badly affected leaves or fruit; do not compost diseased material.",
+  "Improve airflow and stop overhead irrigation while you confirm the cause.",
+  "Check the underside of a few leaves with a hand lens before spraying anything."
+ ],
+ "hard_blocks": [],
+ "sources": [
+  "https://ipm.ucanr.edu/agriculture/apple/apple-scab/",
+  "https://ipm.ucanr.edu/agriculture/apple/black-rot/",
+  "https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf"
+ ],
+ "tier_note": "Photo and description only. This is a ranked differential, not a confirmed diagnosis.",
+ "crop_name": "Apple",
+ "image": {
+  "ok": false,
+  "width": 256,
+  "height": 256,
+  "brightness": 123.1,
+  "contrast": 39.1,
+  "sharpness": 25.8,
+  "issues": [
+   "Low resolution \u2014 a close-up of at least 800 px helps."
+  ]
+ },
+ "filename": "apple_scab.jpg",
+ "elapsed_s": 11.0,
+ "vision": {
+  "crop": "apple",
+  "affected_age": "old_leaves",
+  "pattern": "spots",
+  "signs": [
+   "downy_growth",
+   "powdery_coating"
+  ],
+  "asymmetry": "patchy",
+  "severity": "moderate",
+  "description": "brown spots with concentric rings",
+  "likely_cause": "Apple scab",
+  "confidence": 0.8,
+  "error": null
+ },
+ "model": "MiniCPM-V 4.7 1B (Q4_K_M, llama.cpp)",
+ "shortlist": [
+  "Apple scab",
+  "Apple black rot / frogeye leaf spot",
+  "Cedar apple rust",
+  "Fire blight",
+  "Powdery mildew",
+  "Aphids",
+  "Scale insects",
+  "Calcium deficiency",
+  "No problem detected"
+ ],
+ "markdown": "# Leaf diagnosis \u2014 Apple\n\n*Image: `apple_scab.jpg`*\n*Evidence tier A: Photo and description only. This is a ranked differential, not a confirmed diagnosis.*\n\n## Most consistent with: Apple scab\n**Fungal disease** \u00b7 Moderate lead (34% relative) \u00b7 Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.\n\n## Ranked differential\n\n1. **Apple scab** \u2014 Fungal disease \u2014 Moderate lead (34%)\n   - Olive-green to black velvety spots on leaves and fruit; scabby, cracked fruit. Driven by spring leaf wetness.\n   - Supports: Dark spots or blotches; Dead brown or black spots\n   - Not seen (would strengthen): Premature leaf or fruit drop; Fruit lesions or damage; Same pattern on both sides of the midrib and many leaves\n2. **Apple black rot / frogeye leaf spot** \u2014 Fungal disease \u2014 Possible (15%)\n   - Frogeye leaf spots (grey centre, purple margin) and firm brown fruit rot with concentric rings; dead wood is the reservoir.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Concentric rings inside a lesion; Fruit lesions or damage; Sunken cankers on stems or fruit\n3. **Manganese toxicity** \u2014 Environmental / abiotic \u2014 Possible (14%)\n   - Brown speckling and chlorosis on older leaves, usually on very acid or waterlogged soil.\n   - Supports: Dead brown or black spots; Worst on older, lower leaves\n   - Not seen (would strengthen): Fine pale dots or stippling; Even yellowing or paling of the whole leaf\n4. **Cercospora leaf spot** \u2014 Fungal disease \u2014 Possible (14%)\n   - Circular spots with grey centres and dark margins; warm humid weather and residue-borne.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Premature leaf or fruit drop\n5. **Anthracnose** \u2014 Fungal disease \u2014 Low confidence (11%)\n   - Sunken dark lesions with black pinhead acervuli, often on fruit and stems; warm wet weather.\n   - Supports: Dead brown or black spots; Dark spots or blotches\n   - Not seen (would strengthen): Soft, mushy rot; Fruit lesions or damage; Sunken cankers on stems or fruit; Water-soaked, greasy or translucent lesions\n6. **Verticillium wilt** \u2014 Fungal disease \u2014 Low confidence (11%)\n   - One-sided yellowing and wilting, often starting on lower leaves; vascular discolouration. Soil-borne and persistent.\n   - Supports: Worst on older, lower leaves; Affects one side of the leaf or scattered plants\n   - Not seen (would strengthen): Wilting despite adequate water; Even yellowing or paling of the whole leaf; Shoot or twig dieback; Stunted growth\n\n## Mineral / soil angle\n\n### Potassium (K)\nTurgor, water regulation, enzyme activation, phenolic defence. Deficiency burns leaf margins on older leaves and weakens stems.\n- Potassium and calcium affect fruit skin quality, not scab infection. (evidence L) \u2014 linked via Apple scab\n- K sufficiency is associated with lower severity. (evidence L) \u2014 linked via Cercospora leaf spot\n- **Test:** Exchangeable soil K and EC. High sodium or salinity can mimic K deficiency.\n\n### Nitrogen (N)\nProteins, chlorophyll, growth. Deficiency pales older leaves first; excess makes soft, lush growth that favours aphids and mildews.\n- Lush N-driven growth is more susceptible to scab. (evidence L) \u2014 linked via Apple scab\n- **Test:** Soil nitrate (or leaf total N) plus organic matter; check drainage and root health before adding more.\n\n### Calcium (Ca)\nCell walls and membranes. Deficiency distorts new growth and causes tipburn, blossom-end rot and bitter pit; it is usually a delivery problem, not a soil supply problem.\n- Bitter pit is a calcium delivery disorder and can be confused with fruit rots; it does not cause black rot. (evidence L) \u2014 linked via Apple black rot / frogeye leaf spot\n- **Test:** Soil pH and Ca, plus fruit/tissue Ca. Check irrigation consistency and root health.\n\n## Confirm before you treat\n- Velvety olive-brown spots, not orange pustules\n- Fruit lesions become corky and cracked\n- Frogeye spots: grey centre with a purple halo\n- Fruit rot is firm with concentric rings, unlike soft rot\n- Soil pH low (below 5.5) and/or waterlogged; brown speckling on older leaves.\n- Leaf Mn high.\n\n## Organic / regenerative plan\n1. Rake and remove fallen leaves in autumn \u2014 this is the main inoculum source.\n2. Prune for airflow and light; avoid overhead irrigation.\n3. Choose scab-resistant cultivars where possible.\n4. Apply sulfur or lime sulfur on a protectant schedule from bud break; copper only dormant.\n5. Bacillus subtilis and Trichoderma can be part of a rotation.\n6. Prune out dead wood and cankers in dry weather.\n7. Remove mummified fruit from the tree and ground.\n8. Improve tree vigour and airflow.\n\n## Do not\n- Leaving infected leaf litter under the tree.\n- Excessive nitrogen.\n- Expecting a cure after symptoms appear.\n- Leaving mummies and dead spurs in the canopy.\n- Over-fertilising with N.\n- Adding Mn for speckling.\n\n## Safe anyway\n- Remove and bin badly affected leaves or fruit; do not compost diseased material.\n- Improve airflow and stop overhead irrigation while you confirm the cause.\n- Check the underside of a few leaves with a hand lens before spraying anything.\n\n## Sources\n- https://ipm.ucanr.edu/agriculture/apple/apple-scab/\n- https://ipm.ucanr.edu/agriculture/apple/black-rot/\n- https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1609.pdf\n\n---\nThis is a local, offline decision aid. A photograph shows a pattern, not a cause. Confirm with a soil/tissue test, a hand lens, or your local extension service before spending money or using any input. Organic rules differ by jurisdiction.",
+ "case_id": "20261128-170539-1ffdaf"
+}
