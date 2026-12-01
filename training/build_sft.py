@@ -145,34 +145,32 @@ def main() -> None:
     train, val = [], []
     for cid, rows in buckets.items():
         cond = conds[cid]
-        random.shuffle(rows)
         cap = args.per_class
         if cid in ("healthy", "phosphorus_deficiency"):
             cap = min(cap, 500)
-        seen = 0
-        for row in rows:
-            if seen >= cap + args.val_per_class:
-                break
-            crop = pick_crop(row, cond)
-            # Keep the target cause inside the model's allowed enum.
-            base = [conds[i].name for i in kb.SHORTLIST.get(crop, kb.GENERIC_SHORTLIST) if i in conds]
-            shortlist = [cond.name] + [n for n in base if n != cond.name]
-            shortlist = shortlist[:11]
-            target = target_for(cond, crop, row["source"], shortlist)
-            rec = {
-                "id": f"{cid}-{seen:05d}",
-                "image": row["image"],
-                "crop": crop,
-                "condition": cid,
-                "source": row["source"],
-                "prompt": _prompt(crop if crop != "unknown" else None, shortlist),
-                "response": json.dumps(target, ensure_ascii=False, separators=(",", ":")),
-            }
-            if seen < cap:
-                train.append(rec)
-            else:
-                val.append(rec)
-            seen += 1
+        # Honour the group-aware split that ingest.py computed. Rows never cross
+        # it, so the same leaf cannot sit in both train and val. The test split
+        # is never touched here: it is what eval_zeroshot.py measures against,
+        # and training on it would turn the benchmark into a memory test.
+        for split, out, limit in (("train", train, cap), ("val", val, args.val_per_class)):
+            pool = [r for r in rows if r.get("split") == split]
+            random.shuffle(pool)
+            for seen, row in enumerate(pool[:limit]):
+                crop = pick_crop(row, cond)
+                # Keep the target cause inside the model's allowed enum.
+                base = [conds[i].name for i in kb.SHORTLIST.get(crop, kb.GENERIC_SHORTLIST) if i in conds]
+                shortlist = [cond.name] + [n for n in base if n != cond.name]
+                shortlist = shortlist[:11]
+                target = target_for(cond, crop, row["source"], shortlist)
+                out.append({
+                    "id": f"{cid}-{split}-{seen:05d}",
+                    "image": row["image"],
+                    "crop": crop,
+                    "condition": cid,
+                    "source": row["source"],
+                    "prompt": _prompt(crop if crop != "unknown" else None, shortlist),
+                    "response": json.dumps(target, ensure_ascii=False, separators=(",", ":")),
+                })
     random.shuffle(train)
     random.shuffle(val)
     for name, rows in (("train", train), ("val", val)):
